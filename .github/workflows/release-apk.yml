@@ -137,26 +137,12 @@ jobs:
             || { echo "the speech model is missing from the APK"; exit 1; }
           "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --min-sdk-version 24 --verbose "$APK" | head -6
 
-      - name: Sync main with the source that built this APK
-        if: success()
-        run: |
-          set -euo pipefail
-          rm -rf work/.github
-          cp -r "$GITHUB_WORKSPACE/repo/.github" work/.github
-          cd work
-          git init -q -b main
-          git config user.name "release-bot"
-          git config user.email "release-bot@users.noreply.github.com"
-          git add -A
-          git commit -qm "Sync main with the source that built $TAG"
-          git push --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" main
-
       - name: Attach the APK to the release and publish it
         run: |
           set -euo pipefail
           APK="$RUNNER_TEMP/out/MY-ENGLISH-JOURNEY-$TAG.apk"
           cp "$RUNNER_TEMP/out/MY-ENGLISH-JOURNEY-debug.apk" "$APK"
-          NOTES="Offline Android English course for a beginner Arabic speaker. Everything runs on the phone: no account, no cloud, no network. This APK bundles the Qwen3 1.7B and Qwen3 0.6B tutor models and the Vosk small English speech model, with the 45-day curriculum, the path and lesson screens, and a word bank of 2,148 words and growing. Install: download the APK, open it on the phone, and allow installs from this source when Android asks. Android 9 or newer, about 3 GB free storage. Debug-signed build, so Android shows it as an app from an unknown source; that is expected."
+          NOTES="Offline Android English course for a beginner Arabic speaker. Everything runs on the phone: no account, no cloud, no network. This APK bundles the Qwen3 1.7B and Qwen3 0.6B tutor models and the Vosk small English speech model, with the 45-day curriculum, the path and lesson screens, a placement test on first open, Explore and Profile screens, and a word bank of 5,000 words. Install: download the APK, open it on the phone, and allow installs from this source when Android asks. Android 9 or newer, about 3 GB free storage. Debug-signed build, so Android shows it as an app from an unknown source; that is expected."
           if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
             gh release upload "$TAG" "$APK" --clobber --repo "$GITHUB_REPOSITORY"
             gh release edit "$TAG" --draft=false --repo "$GITHUB_REPOSITORY"
