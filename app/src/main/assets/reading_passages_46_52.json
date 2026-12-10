@@ -1,0 +1,163 @@
+{
+ "46": {
+  "text": "I want to speak English better. My friend says I should practice every day. I should not waste time. I should focus. This is a good habit.",
+  "questions": [
+   {
+    "q_en": "What should he do every day?",
+    "options": [
+     "Practice",
+     "Sleep late",
+     "Waste time"
+    ],
+    "answer": "Practice"
+   },
+   {
+    "q_en": "What is a good habit?",
+    "options": [
+     "To focus",
+     "To rest all day",
+     "To lose"
+    ],
+    "answer": "To focus"
+   }
+  ]
+ },
+ "47": {
+  "text": "I have to study tonight. I have an exam. I do not have to study all night. Only two hours. Then I will be free at ten.",
+  "questions": [
+   {
+    "q_en": "Why does he have to study?",
+    "options": [
+     "He has an exam",
+     "He has a match",
+     "He is tired"
+    ],
+    "answer": "He has an exam"
+   },
+   {
+    "q_en": "When will he be free?",
+    "options": [
+     "At ten",
+     "At two",
+     "At five"
+    ],
+    "answer": "At ten"
+   }
+  ]
+ },
+ "48": {
+  "text": "Yesterday I was playing chess online. My brother was watching me. Suddenly, the power went out. I was not happy.",
+  "questions": [
+   {
+    "q_en": "What was he doing?",
+    "options": [
+     "Playing chess",
+     "Studying",
+     "Eating"
+    ],
+    "answer": "Playing chess"
+   },
+   {
+    "q_en": "What happened suddenly?",
+    "options": [
+     "The power went out",
+     "The rain came",
+     "The wind came"
+    ],
+    "answer": "The power went out"
+   }
+  ]
+ },
+ "49": {
+  "text": "I have just started my homework. I have not finished yet. I have already eaten koshary. So far, English is easy.",
+  "questions": [
+   {
+    "q_en": "Has he finished his homework?",
+    "options": [
+     "No, not yet",
+     "Yes, already",
+     "He did not start"
+    ],
+    "answer": "No, not yet"
+   },
+   {
+    "q_en": "What has he already eaten?",
+    "options": [
+     "Koshary",
+     "Rice",
+     "Chicken"
+    ],
+    "answer": "Koshary"
+   }
+  ]
+ },
+ "50": {
+  "text": "If I study, I will pass the exam. If I pass, I will play FIFA all day. If I do not study, I will not pass. I will study every day.",
+  "questions": [
+   {
+    "q_en": "What will he do if he passes?",
+    "options": [
+     "Play FIFA all day",
+     "Sleep",
+     "Study more"
+    ],
+    "answer": "Play FIFA all day"
+   },
+   {
+    "q_en": "What will he do every day?",
+    "options": [
+     "Study",
+     "Play",
+     "Sleep"
+    ],
+    "answer": "Study"
+   }
+  ]
+ },
+ "51": {
+  "text": "Omar is the best chess player I know. He is not the fastest, but he is the most careful. Football is the most popular game in Egypt.",
+  "questions": [
+   {
+    "q_en": "Who is the best player?",
+    "options": [
+     "Omar",
+     "His brother",
+     "His mother"
+    ],
+    "answer": "Omar"
+   },
+   {
+    "q_en": "What is the most popular game?",
+    "options": [
+     "Football",
+     "Chess",
+     "FIFA"
+    ],
+    "answer": "Football"
+   }
+  ]
+ },
+ "52": {
+  "text": "I have too much homework. I do not have enough time. I should rest, but I have to finish. I need a balance.",
+  "questions": [
+   {
+    "q_en": "What does he have too much of?",
+    "options": [
+     "Homework",
+     "Money",
+     "Tea"
+    ],
+    "answer": "Homework"
+   },
+   {
+    "q_en": "What does he need?",
+    "options": [
+     "A balance",
+     "A phone",
+     "A chair"
+    ],
+    "answer": "A balance"
+   }
+  ]
+ }
+}

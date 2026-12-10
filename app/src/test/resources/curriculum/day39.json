@@ -1,0 +1,155 @@
+{
+ "day": 39,
+ "stage": 6,
+ "title_ar": "تحدي 4: وصف الفيوم",
+ "goals_ar": [
+  "تراجع الروتين",
+  "توصف مدينتك لشخص مش عارفها"
+ ],
+ "vocab": [
+  {
+   "en": "city",
+   "ar": "مدينة",
+   "example_en": "Fayoum is a city.",
+   "example_ar": "الفيوم مدينة."
+  },
+  {
+   "en": "lake",
+   "ar": "بحيرة",
+   "example_en": "There is a big lake near Fayoum.",
+   "example_ar": "فيه بحيرة كبيرة جنب الفيوم."
+  },
+  {
+   "en": "famous",
+   "ar": "مشهور",
+   "example_en": "It is famous for its lake.",
+   "example_ar": "مشهورة ببحيرتها."
+  },
+  {
+   "en": "quiet",
+   "ar": "هادي",
+   "example_en": "My street is quiet.",
+   "example_ar": "شارعي هادي."
+  },
+  {
+   "en": "crowded",
+   "ar": "زحمة",
+   "example_en": "The market is crowded.",
+   "example_ar": "السوق زحمة."
+  },
+  {
+   "en": "beautiful",
+   "ar": "جميل",
+   "example_en": "It is a beautiful place.",
+   "example_ar": "مكان جميل."
+  },
+  {
+   "en": "bridge",
+   "ar": "كوبري",
+   "example_en": "There is an old bridge.",
+   "example_ar": "فيه كوبري قديم."
+  },
+  {
+   "en": "weather",
+   "ar": "جو",
+   "example_en": "The weather is nice.",
+   "example_ar": "الجو حلو."
+  },
+  {
+   "en": "people",
+   "ar": "ناس",
+   "example_en": "The people are kind.",
+   "example_ar": "الناس طيبين."
+  },
+  {
+   "en": "tourist",
+   "ar": "سائح",
+   "example_en": "Many tourists visit it.",
+   "example_ar": "سياح كتير بيزوروها."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "There is / There are وصفة بعدها لوصف مكان.",
+  "why_ar": "عشان توصف مكان بوضوح.",
+  "structure": "There is/are + حاجة + صفة",
+  "positive": "There is a big lake near Fayoum.",
+  "negative": "There are not many tall buildings.",
+  "question": "Is Fayoum a quiet city?",
+  "common_mistake_ar": "متقولش There is many. مع الجمع There are."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "Challenge: describe Fayoum to a visitor.",
+   "ar": "تحدي: وصّف الفيوم لزائر."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Fayoum is a beautiful city in Egypt.",
+   "ar": "الفيوم مدينة جميلة في مصر."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "There is a big lake near it, and many tourists visit it.",
+   "ar": "فيه بحيرة كبيرة جنبها وسياح كتير بيزوروها."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "The people are kind and the weather is nice.",
+   "ar": "الناس طيبين والجو حلو."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "My street is quiet, but the market is crowded.",
+   "ar": "شارعي هادي بس السوق زحمة."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Great description!",
+   "ar": "وصف رائع!"
+  }
+ ],
+ "tasks_ar": [
+  "وصّف مدينتك بـ 6 جمل",
+  "استخدم There is وThere are 3 مرات",
+  "راجع الصفات من اليوم 9"
+ ],
+ "quiz": [
+  {
+   "q_ar": "معنى crowded؟",
+   "options": [
+    "زحمة",
+    "هادي",
+    "جميل"
+   ],
+   "answer": "زحمة"
+  },
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "There are many tourists.",
+    "There is many tourists.",
+    "There are a tourists."
+   ],
+   "answer": "There are many tourists."
+  },
+  {
+   "q_ar": "معنى famous؟",
+   "options": [
+    "مشهور",
+    "هادي",
+    "كبير"
+   ],
+   "answer": "مشهور"
+  },
+  {
+   "q_ar": "معنى weather؟",
+   "options": [
+    "جو",
+    "ناس",
+    "مدينة"
+   ],
+   "answer": "جو"
+  }
+ ]
+}

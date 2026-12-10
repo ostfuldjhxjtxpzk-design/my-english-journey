@@ -1,0 +1,131 @@
+{
+ "day": 6,
+ "stage": 1,
+ "title_ar": "الأرقام والساعة",
+ "goals_ar": [
+  "تراجع Can I have",
+  "تعد من 1 لـ 10 وتسأل عن الساعة"
+ ],
+ "vocab": [
+  {
+   "en": "one",
+   "ar": "واحد",
+   "example_en": "One book.",
+   "example_ar": "كتاب واحد."
+  },
+  {
+   "en": "two",
+   "ar": "اتنين",
+   "example_en": "Two chairs.",
+   "example_ar": "كرسيين."
+  },
+  {
+   "en": "three",
+   "ar": "تلاتة",
+   "example_en": "Three pounds.",
+   "example_ar": "تلات جنيه."
+  },
+  {
+   "en": "five",
+   "ar": "خمسة",
+   "example_en": "Five minutes.",
+   "example_ar": "خمس دقايق."
+  },
+  {
+   "en": "ten",
+   "ar": "عشرة",
+   "example_en": "Ten pounds.",
+   "example_ar": "عشر جنيه."
+  },
+  {
+   "en": "time",
+   "ar": "وقت",
+   "example_en": "What time is it?",
+   "example_ar": "الساعة كام؟"
+  }
+ ],
+ "grammar": {
+  "rule_ar": "It is + الساعة عشان تقول الوقت.",
+  "why_ar": "عشان تعرف وتقول الساعة كام.",
+  "structure": "It is + رقم + o'clock",
+  "positive": "It is three o'clock.",
+  "negative": "It is not five o'clock.",
+  "question": "What time is it?",
+  "common_mistake_ar": "متقولش This is three o'clock. للوقت بنقول It is."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "What time is it?",
+   "ar": "الساعة كام؟"
+  },
+  {
+   "speaker": "Student",
+   "en": "It is three o'clock.",
+   "ar": "الساعة تلاتة."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Is it five o'clock?",
+   "ar": "هي خمسة؟"
+  },
+  {
+   "speaker": "Student",
+   "en": "No, it is not five o'clock.",
+   "ar": "لأ، مش خمسة."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Count to five.",
+   "ar": "عد لخمسة."
+  },
+  {
+   "speaker": "Student",
+   "en": "One, two, three, four, five.",
+   "ar": "واحد، اتنين، تلاتة، أربعة، خمسة."
+  }
+ ],
+ "tasks_ar": [
+  "عد من 1 لـ 10 بصوت عالي",
+  "بص على الساعة وقول It is ... o'clock",
+  "اطلب 2 أو 3 حاجات بـ Can I have"
+ ],
+ "quiz": [
+  {
+   "q_ar": "معنى ten؟",
+   "options": [
+    "عشرة",
+    "خمسة",
+    "تلاتة"
+   ],
+   "answer": "عشرة"
+  },
+  {
+   "q_ar": "إزاي تسأل عن الساعة؟",
+   "options": [
+    "What time is it?",
+    "How much time?",
+    "Time what?"
+   ],
+   "answer": "What time is it?"
+  },
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "It is three o'clock.",
+    "This is three o'clock.",
+    "I am three o'clock."
+   ],
+   "answer": "It is three o'clock."
+  },
+  {
+   "q_ar": "معنى two؟",
+   "options": [
+    "اتنين",
+    "واحد",
+    "أربعة"
+   ],
+   "answer": "اتنين"
+  }
+ ]
+}

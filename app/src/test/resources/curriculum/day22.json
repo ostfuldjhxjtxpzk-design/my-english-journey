@@ -1,0 +1,155 @@
+{
+ "day": 22,
+ "stage": 4,
+ "title_ar": "رأيي إيه: I think وI agree",
+ "goals_ar": [
+  "تراجع المقارنة وgoing to",
+  "تقول رأيك وتوافق أو ترفض"
+ ],
+ "vocab": [
+  {
+   "en": "think",
+   "ar": "أظن",
+   "example_en": "I think chess is fun.",
+   "example_ar": "أظن الشطرنج ممتع."
+  },
+  {
+   "en": "agree",
+   "ar": "يوافق",
+   "example_en": "I agree with you.",
+   "example_ar": "أنا موافقك."
+  },
+  {
+   "en": "disagree",
+   "ar": "يختلف",
+   "example_en": "I disagree.",
+   "example_ar": "أنا مش موافق."
+  },
+  {
+   "en": "opinion",
+   "ar": "رأي",
+   "example_en": "What is your opinion?",
+   "example_ar": "إيه رأيك؟"
+  },
+  {
+   "en": "maybe",
+   "ar": "يمكن",
+   "example_en": "Maybe he is right.",
+   "example_ar": "يمكن هو معاه حق."
+  },
+  {
+   "en": "right",
+   "ar": "صح",
+   "example_en": "You are right.",
+   "example_ar": "إنت صح."
+  },
+  {
+   "en": "wrong",
+   "ar": "غلط",
+   "example_en": "I think this is wrong.",
+   "example_ar": "أظن ده غلط."
+  },
+  {
+   "en": "fun",
+   "ar": "ممتع",
+   "example_en": "FIFA is fun.",
+   "example_ar": "فيفا ممتع."
+  },
+  {
+   "en": "boring",
+   "ar": "ممل",
+   "example_en": "This game is boring.",
+   "example_ar": "اللعبة دي مملة."
+  },
+  {
+   "en": "best",
+   "ar": "الأحسن",
+   "example_en": "Chess is the best game.",
+   "example_ar": "الشطرنج أحسن لعبة."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "I think + جملة بتقول رأيك. وI agree أو I don't agree بتقول موافق ولا لأ.",
+  "why_ar": "عشان تتكلم في أي محادثة وتقول رأيك.",
+  "structure": "I think + جملة",
+  "positive": "I think chess is fun.",
+  "negative": "I do not think FIFA is boring.",
+  "question": "What do you think?",
+  "common_mistake_ar": "متقولش I am think. بنقول I think."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "Izzayak, Mahmoud! What do you think about chess?",
+   "ar": "إزيك يا محمود! رأيك إيه في الشطرنج؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I think chess is fun.",
+   "ar": "أظن الشطرنج ممتع."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Do you think it is easy?",
+   "ar": "تفتكره سهل؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "No, I do not think it is easy. It is hard.",
+   "ar": "لأ، مش سهل. هو صعب."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "I think FIFA is better.",
+   "ar": "أنا أظن فيفا أحسن."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I disagree. Chess is the best.",
+   "ar": "مش موافق. الشطرنج الأحسن."
+  }
+ ],
+ "tasks_ar": [
+  "قول رأيك في 5 حاجات بـ I think",
+  "قول I agree وI disagree على 3 جمل",
+  "راجع المقارنة من اليوم 20"
+ ],
+ "quiz": [
+  {
+   "q_ar": "معنى agree؟",
+   "options": [
+    "يوافق",
+    "يرفض",
+    "يظن"
+   ],
+   "answer": "يوافق"
+  },
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "I think chess is fun.",
+    "I think chess fun.",
+    "I am think chess is fun."
+   ],
+   "answer": "I think chess is fun."
+  },
+  {
+   "q_ar": "إزاي تسأل 'رأيك إيه؟'",
+   "options": [
+    "What do you think?",
+    "What you think?",
+    "How think you?"
+   ],
+   "answer": "What do you think?"
+  },
+  {
+   "q_ar": "معنى boring؟",
+   "options": [
+    "ممل",
+    "ممتع",
+    "صعب"
+   ],
+   "answer": "ممل"
+  }
+ ]
+}

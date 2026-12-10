@@ -1,0 +1,155 @@
+{
+ "day": 64,
+ "stage": 8,
+ "title_ar": "أفعال مركبة يومية",
+ "goals_ar": [
+  "تراجع الاستنتاج",
+  "تستخدم أفعال مركبة كتير بتتقال"
+ ],
+ "vocab": [
+  {
+   "en": "look up",
+   "ar": "يدور على (كلمة)",
+   "example_en": "I look up a word.",
+   "example_ar": "بدور على كلمة."
+  },
+  {
+   "en": "find out",
+   "ar": "يعرف",
+   "example_en": "I find out the answer.",
+   "example_ar": "بعرف الإجابة."
+  },
+  {
+   "en": "work out",
+   "ar": "يتمرن / يتحل",
+   "example_en": "I work out every day.",
+   "example_ar": "بتمرن كل يوم."
+  },
+  {
+   "en": "figure out",
+   "ar": "يفهم",
+   "example_en": "I figure out the problem.",
+   "example_ar": "بفهم المشكلة."
+  },
+  {
+   "en": "run out of",
+   "ar": "يخلص من",
+   "example_en": "I run out of money.",
+   "example_ar": "فلوسي بتخلص."
+  },
+  {
+   "en": "get along",
+   "ar": "يتفق",
+   "example_en": "I get along with my friend.",
+   "example_ar": "بتفق مع صاحبي."
+  },
+  {
+   "en": "hang out",
+   "ar": "يقعد مع",
+   "example_en": "I hang out with friends.",
+   "example_ar": "بقعد مع صحابي."
+  },
+  {
+   "en": "set up",
+   "ar": "يظبط",
+   "example_en": "I set up the app.",
+   "example_ar": "بظبط التطبيق."
+  },
+  {
+   "en": "sign up",
+   "ar": "يسجل",
+   "example_en": "I sign up for a course.",
+   "example_ar": "بسجل في كورس."
+  },
+  {
+   "en": "carry on",
+   "ar": "يكمل",
+   "example_en": "Carry on, please.",
+   "example_ar": "كمل لو سمحت."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "فعل + كلمة صغيرة (up، out، on) بتغير المعنى. بنحفظها كوحدة.",
+  "why_ar": "عشان تفهم وتتكلم زي الناطقين.",
+  "structure": "فعل + up/out/on/along",
+  "positive": "I look up new words.",
+  "negative": "I do not run out of time.",
+  "question": "Do you work out every day?",
+  "common_mistake_ar": "متترجمش كل كلمة لوحدها. look up معناها يدور على، مش يبص فوق."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "What do you do when you do not know a word?",
+   "ar": "بتعمل إيه لما متعرفش كلمة؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I look it up in the dictionary.",
+   "ar": "بدور عليها في القاموس."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Do you work out?",
+   "ar": "بتتمرن؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Yes, I work out three times a week.",
+   "ar": "أيوه، بتمرن تلات مرات في الأسبوع."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Do you hang out with friends?",
+   "ar": "بتقعد مع صحابك؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Yes, we get along very well.",
+   "ar": "أيوه، بنتفق أوي."
+  }
+ ],
+ "tasks_ar": [
+  "اكتب جملة لكل فعل مركب من اليوم",
+  "احفظ 5 أفعال مركبة",
+  "راجع الأفعال المركبة في البنك"
+ ],
+ "quiz": [
+  {
+   "q_ar": "معنى look up؟",
+   "options": [
+    "يدور على",
+    "يبص فوق",
+    "يرفع"
+   ],
+   "answer": "يدور على"
+  },
+  {
+   "q_ar": "معنى run out of؟",
+   "options": [
+    "يخلص من",
+    "يجري برا",
+    "يهرب"
+   ],
+   "answer": "يخلص من"
+  },
+  {
+   "q_ar": "معنى get along؟",
+   "options": [
+    "يتفق",
+    "يمشي",
+    "يجيب"
+   ],
+   "answer": "يتفق"
+  },
+  {
+   "q_ar": "معنى hang out؟",
+   "options": [
+    "يقعد مع",
+    "يعلق",
+    "يخرج"
+   ],
+   "answer": "يقعد مع"
+  }
+ ]
+}

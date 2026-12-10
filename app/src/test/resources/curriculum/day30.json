@@ -1,0 +1,155 @@
+{
+ "day": 30,
+ "stage": 5,
+ "title_ar": "في محل الموبايلات",
+ "goals_ar": [
+  "تراجع الطلب في المطعم",
+  "تسأل عن منتج وسعره وضمانه"
+ ],
+ "vocab": [
+  {
+   "en": "charger",
+   "ar": "شاحن",
+   "example_en": "I need a charger.",
+   "example_ar": "محتاج شاحن."
+  },
+  {
+   "en": "screen",
+   "ar": "شاشة",
+   "example_en": "The screen is broken.",
+   "example_ar": "الشاشة مكسورة."
+  },
+  {
+   "en": "case",
+   "ar": "جراب",
+   "example_en": "I want a phone case.",
+   "example_ar": "عاوز جراب موبايل."
+  },
+  {
+   "en": "price",
+   "ar": "سعر",
+   "example_en": "What is the price?",
+   "example_ar": "السعر كام؟"
+  },
+  {
+   "en": "discount",
+   "ar": "خصم",
+   "example_en": "Is there a discount?",
+   "example_ar": "فيه خصم؟"
+  },
+  {
+   "en": "warranty",
+   "ar": "ضمان",
+   "example_en": "Does it have a warranty?",
+   "example_ar": "عليه ضمان؟"
+  },
+  {
+   "en": "broken",
+   "ar": "مكسور",
+   "example_en": "My phone is broken.",
+   "example_ar": "موبايلي مكسور."
+  },
+  {
+   "en": "fix",
+   "ar": "يصلح",
+   "example_en": "Can you fix it?",
+   "example_ar": "تقدر تصلحه؟"
+  },
+  {
+   "en": "cash",
+   "ar": "كاش",
+   "example_en": "I will pay cash.",
+   "example_ar": "هدفع كاش."
+  },
+  {
+   "en": "receipt",
+   "ar": "فاتورة",
+   "example_en": "Can I have a receipt?",
+   "example_ar": "ممكن فاتورة؟"
+  }
+ ],
+ "grammar": {
+  "rule_ar": "Do you have + حاجة؟ وHow much is + حاجة؟ لسؤال المحلات.",
+  "why_ar": "عشان تشتري من غير ما تتلخبط.",
+  "structure": "Do you have + حاجة؟ / How much is + حاجة؟",
+  "positive": "I need a charger.",
+  "negative": "This charger is not cheap.",
+  "question": "How much is this case?",
+  "common_mistake_ar": "متقولش How much this case. لازم is."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "Hello! How can I help you?",
+   "ar": "أهلا! أقدر أساعدك إزاي؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "My phone screen is broken. Can you fix it?",
+   "ar": "شاشة موبايلي مكسورة. تقدر تصلحها؟"
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Yes, I can fix it.",
+   "ar": "أيوه أقدر."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "How much is it?",
+   "ar": "كام الحساب؟"
+  },
+  {
+   "speaker": "Tutor",
+   "en": "It is five hundred pounds.",
+   "ar": "خمسمية جنيه."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Is there a discount? I will pay cash.",
+   "ar": "فيه خصم؟ هدفع كاش."
+  }
+ ],
+ "tasks_ar": [
+  "اتدرب تسأل How much is ...? عن 5 حاجات",
+  "اسأل Do you have a charger?",
+  "راجع Can you + فعل"
+ ],
+ "quiz": [
+  {
+   "q_ar": "معنى warranty؟",
+   "options": [
+    "ضمان",
+    "خصم",
+    "سعر"
+   ],
+   "answer": "ضمان"
+  },
+  {
+   "q_ar": "إزاي تسأل عن السعر؟",
+   "options": [
+    "How much is this?",
+    "How is much this?",
+    "What much this?"
+   ],
+   "answer": "How much is this?"
+  },
+  {
+   "q_ar": "معنى broken؟",
+   "options": [
+    "مكسور",
+    "جديد",
+    "رخيص"
+   ],
+   "answer": "مكسور"
+  },
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "Do you have a charger?",
+    "You have charger?",
+    "Have you charger do?"
+   ],
+   "answer": "Do you have a charger?"
+  }
+ ]
+}

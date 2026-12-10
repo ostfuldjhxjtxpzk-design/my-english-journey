@@ -1,0 +1,155 @@
+{
+ "day": 17,
+ "stage": 3,
+ "title_ar": "لعبت وذاكرت: الماضي بـ ed",
+ "goals_ar": [
+  "تراجع was وwere",
+  "تحكي أفعال الماضي المنتظمة"
+ ],
+ "vocab": [
+  {
+   "en": "played",
+   "ar": "لعب",
+   "example_en": "I played chess yesterday.",
+   "example_ar": "لعبت شطرنج امبارح."
+  },
+  {
+   "en": "watched",
+   "ar": "اتفرج",
+   "example_en": "I watched a match.",
+   "example_ar": "اتفرجت على ماتش."
+  },
+  {
+   "en": "studied",
+   "ar": "ذاكر",
+   "example_en": "I studied English.",
+   "example_ar": "ذاكرت إنجليزي."
+  },
+  {
+   "en": "walked",
+   "ar": "مشي",
+   "example_en": "I walked to the shop.",
+   "example_ar": "مشيت للمحل."
+  },
+  {
+   "en": "talked",
+   "ar": "اتكلم",
+   "example_en": "We talked about football.",
+   "example_ar": "اتكلمنا عن الكورة."
+  },
+  {
+   "en": "cooked",
+   "ar": "طبخ",
+   "example_en": "My mother cooked rice.",
+   "example_ar": "أمي طبخت رز."
+  },
+  {
+   "en": "listened",
+   "ar": "سمع",
+   "example_en": "I listened to music.",
+   "example_ar": "سمعت موسيقى."
+  },
+  {
+   "en": "worked",
+   "ar": "اشتغل",
+   "example_en": "My father worked.",
+   "example_ar": "أبويا اشتغل."
+  },
+  {
+   "en": "helped",
+   "ar": "ساعد",
+   "example_en": "I helped my friend.",
+   "example_ar": "ساعدت صاحبي."
+  },
+  {
+   "en": "ago",
+   "ar": "من",
+   "example_en": "I played two hours ago.",
+   "example_ar": "لعبت من ساعتين."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "للماضي بنضيف ed للفعل. وفي النفي والسؤال بنستخدم did والفعل يرجع زي ما هو.",
+  "why_ar": "عشان تحكي اللي عملته.",
+  "structure": "فعل + ed",
+  "positive": "I played chess.",
+  "negative": "I did not play chess.",
+  "question": "Did you play chess?",
+  "common_mistake_ar": "في did متضيفش ed: Did you play، مش Did you played."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "What did you do yesterday, Mahmoud?",
+   "ar": "عملت إيه امبارح يا محمود؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I played chess with my friend.",
+   "ar": "لعبت شطرنج مع صاحبي."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Did you study?",
+   "ar": "ذاكرت؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Yes, I studied English for one hour.",
+   "ar": "أيوه، ذاكرت إنجليزي ساعة."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Did you watch the match?",
+   "ar": "اتفرجت على الماتش؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "No, I did not watch it.",
+   "ar": "لأ، ماتفرجتش."
+  }
+ ],
+ "tasks_ar": [
+  "اكتب 5 جمل عن امبارح بفعل + ed",
+  "اسأل Did you study yesterday?",
+  "راجع was وwere"
+ ],
+ "quiz": [
+  {
+   "q_ar": "ماضي play؟",
+   "options": [
+    "played",
+    "plays",
+    "playing"
+   ],
+   "answer": "played"
+  },
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "I did not play.",
+    "I did not played.",
+    "I not play."
+   ],
+   "answer": "I did not play."
+  },
+  {
+   "q_ar": "إزاي تسأل 'ذاكرت؟'",
+   "options": [
+    "Did you study?",
+    "Did you studied?",
+    "You did study?"
+   ],
+   "answer": "Did you study?"
+  },
+  {
+   "q_ar": "معنى ago؟",
+   "options": [
+    "من (زمان)",
+    "بعد",
+    "دلوقتي"
+   ],
+   "answer": "من (زمان)"
+  }
+ ]
+}

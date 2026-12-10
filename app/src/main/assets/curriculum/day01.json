@@ -1,0 +1,126 @@
+{
+ "day": 1,
+ "stage": 1,
+ "title_ar": "التحية وتعريف نفسك",
+ "goals_ar": [
+  "تسلّم على حد بالإنجليزي",
+  "تقول اسمك وإنت عامل إيه"
+ ],
+ "vocab": [
+  {
+   "en": "hello",
+   "ar": "مرحبا",
+   "example_en": "Hello, I am Ali.",
+   "example_ar": "مرحبا، أنا علي."
+  },
+  {
+   "en": "good morning",
+   "ar": "صباح الخير",
+   "example_en": "Good morning, teacher.",
+   "example_ar": "صباح الخير يا مدرس."
+  },
+  {
+   "en": "name",
+   "ar": "اسم",
+   "example_en": "My name is Ali.",
+   "example_ar": "اسمي علي."
+  },
+  {
+   "en": "fine",
+   "ar": "كويس",
+   "example_en": "I am fine.",
+   "example_ar": "أنا كويس."
+  },
+  {
+   "en": "tired",
+   "ar": "تعبان",
+   "example_en": "I am tired.",
+   "example_ar": "أنا تعبان."
+  },
+  {
+   "en": "thank you",
+   "ar": "شكرا",
+   "example_en": "Thank you.",
+   "example_ar": "شكرا."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "بنقول I am عشان نعرّف نفسنا أو نقول حالتنا.",
+  "why_ar": "ده أبسط تركيب في الإنجليزي، وبتستخدمه في كل تعارف.",
+  "structure": "I am + اسم أو حالة",
+  "positive": "I am fine.",
+  "negative": "I am not tired.",
+  "question": "Are you fine?",
+  "common_mistake_ar": "متقولش I fine. لازم am بين I وfine."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "Hello! What is your name?",
+   "ar": "مرحبا! اسمك إيه؟"
+  },
+  {
+   "speaker": "Student",
+   "en": "Hello. My name is Ali.",
+   "ar": "مرحبا. اسمي علي."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Nice to meet you, Ali. Are you fine?",
+   "ar": "اتشرفت يا علي. إنت كويس؟"
+  },
+  {
+   "speaker": "Student",
+   "en": "Yes, I am fine. Thank you.",
+   "ar": "أيوه، أنا كويس. شكرا."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Great!",
+   "ar": "ممتاز!"
+  }
+ ],
+ "tasks_ar": [
+  "قول اسمك بالإنجليزي 3 مرات بصوت عالي",
+  "قول I am fine وI am tired واختار الأنسب لحالتك النهارده",
+  "سلّم على نفسك في المراية بـ Good morning"
+ ],
+ "quiz": [
+  {
+   "q_ar": "إزاي تقول 'اسمي علي'؟",
+   "options": [
+    "My name is Ali.",
+    "I name Ali.",
+    "Name my Ali."
+   ],
+   "answer": "My name is Ali."
+  },
+  {
+   "q_ar": "معنى tired؟",
+   "options": [
+    "تعبان",
+    "كويس",
+    "شكرا"
+   ],
+   "answer": "تعبان"
+  },
+  {
+   "q_ar": "اختار الجملة الصح:",
+   "options": [
+    "I am fine.",
+    "I fine.",
+    "Me am fine."
+   ],
+   "answer": "I am fine."
+  },
+  {
+   "q_ar": "معنى good morning؟",
+   "options": [
+    "صباح الخير",
+    "مع السلامة",
+    "شكرا"
+   ],
+   "answer": "صباح الخير"
+  }
+ ]
+}

@@ -1,0 +1,1091 @@
+{
+ "1": {
+  "text": "Hello. My name is Ali. I am fine. I am not tired. Thank you.",
+  "questions": [
+   {
+    "q_en": "What is his name?",
+    "options": [
+     "Ali",
+     "Hello",
+     "Fine"
+    ],
+    "answer": "Ali"
+   },
+   {
+    "q_en": "How is Ali?",
+    "options": [
+     "Fine",
+     "Tired",
+     "Hello"
+    ],
+    "answer": "Fine"
+   }
+  ]
+ },
+ "2": {
+  "text": "I am at home. I have a mother and a father. I have one brother. I have a phone. My brother is at home too.",
+  "questions": [
+   {
+    "q_en": "Where is he?",
+    "options": [
+     "At home",
+     "With my mother",
+     "With my father"
+    ],
+    "answer": "At home"
+   },
+   {
+    "q_en": "Does he have a brother?",
+    "options": [
+     "Yes",
+     "No",
+     "Home"
+    ],
+    "answer": "Yes"
+   },
+   {
+    "q_en": "What does he have?",
+    "options": [
+     "A phone",
+     "A sister",
+     "Two sisters"
+    ],
+    "answer": "A phone"
+   }
+  ]
+ },
+ "3": {
+  "text": "This is my book. That is a table. This is a chair. This is water. Is that a door? No, that is a table.",
+  "questions": [
+   {
+    "q_en": "What is this?",
+    "options": [
+     "A book",
+     "A phone",
+     "A door"
+    ],
+    "answer": "A book"
+   },
+   {
+    "q_en": "Is that a door?",
+    "options": [
+     "No",
+     "Yes",
+     "Water"
+    ],
+    "answer": "No"
+   }
+  ]
+ },
+ "4": {
+  "text": "I like rice. I like chicken. I do not like tea. I eat bread and chicken. My mother likes rice too.",
+  "questions": [
+   {
+    "q_en": "What does he like?",
+    "options": [
+     "Rice",
+     "Tea",
+     "Water"
+    ],
+    "answer": "Rice"
+   },
+   {
+    "q_en": "Does he like tea?",
+    "options": [
+     "No",
+     "Yes",
+     "Rice"
+    ],
+    "answer": "No"
+   },
+   {
+    "q_en": "What does he eat?",
+    "options": [
+     "Bread and chicken",
+     "Rice and tea",
+     "Tea and water"
+    ],
+    "answer": "Bread and chicken"
+   }
+  ]
+ },
+ "5": {
+  "text": "I want to buy bread. Can I have bread, please? How much is this? It is five pounds. I want tea. Thank you.",
+  "questions": [
+   {
+    "q_en": "What does he want to buy?",
+    "options": [
+     "Bread",
+     "Tea",
+     "Water"
+    ],
+    "answer": "Bread"
+   },
+   {
+    "q_en": "How much is the bread?",
+    "options": [
+     "Five pounds",
+     "Ten pounds",
+     "Two pounds"
+    ],
+    "answer": "Five pounds"
+   }
+  ]
+ },
+ "6": {
+  "text": "It is three o'clock. I have two books. I have five pounds. I want ten books. What time is it? It is three o'clock.",
+  "questions": [
+   {
+    "q_en": "What time is it?",
+    "options": [
+     "Three o'clock",
+     "Five o'clock",
+     "Ten o'clock"
+    ],
+    "answer": "Three o'clock"
+   },
+   {
+    "q_en": "What does he want?",
+    "options": [
+     "Ten books",
+     "Two books",
+     "Five pounds"
+    ],
+    "answer": "Ten books"
+   }
+  ]
+ },
+ "7": {
+  "text": "I wake up at seven. I study English every day. I go to school. I eat at two. I sleep at ten.",
+  "questions": [
+   {
+    "q_en": "When does he wake up?",
+    "options": [
+     "At seven",
+     "At two",
+     "At ten"
+    ],
+    "answer": "At seven"
+   },
+   {
+    "q_en": "What does he study?",
+    "options": [
+     "English",
+     "Books",
+     "Water"
+    ],
+    "answer": "English"
+   },
+   {
+    "q_en": "When does he sleep?",
+    "options": [
+     "At ten",
+     "At seven",
+     "At two"
+    ],
+    "answer": "At ten"
+   }
+  ]
+ },
+ "8": {
+  "text": "I can play chess. I can play football. My friend plays FIFA. I play well. I am very good at chess. I do not want to lose.",
+  "questions": [
+   {
+    "q_en": "What does his friend play?",
+    "options": [
+     "FIFA",
+     "Rice",
+     "Book"
+    ],
+    "answer": "FIFA"
+   },
+   {
+    "q_en": "What can he play?",
+    "options": [
+     "Chess and football",
+     "Rice",
+     "Water"
+    ],
+    "answer": "Chess and football"
+   }
+  ]
+ },
+ "9": {
+  "text": "He is my friend. He is tall. He is very funny. She is my sister. She is kind. He is a student.",
+  "questions": [
+   {
+    "q_en": "Who is tall?",
+    "options": [
+     "His friend",
+     "His sister",
+     "His mother"
+    ],
+    "answer": "His friend"
+   },
+   {
+    "q_en": "Is his sister kind?",
+    "options": [
+     "Yes",
+     "No",
+     "Tall"
+    ],
+    "answer": "Yes"
+   }
+  ]
+ },
+ "10": {
+  "text": "My friend plays FIFA. He watches football. He makes videos. He lives in Fayoum. He learns English. He does not play chess.",
+  "questions": [
+   {
+    "q_en": "What does his friend make?",
+    "options": [
+     "Videos",
+     "Books",
+     "Chairs"
+    ],
+    "answer": "Videos"
+   },
+   {
+    "q_en": "Where does he live?",
+    "options": [
+     "In Fayoum",
+     "At home",
+     "At school"
+    ],
+    "answer": "In Fayoum"
+   },
+   {
+    "q_en": "Does he play chess?",
+    "options": [
+     "No",
+     "Yes",
+     "Videos"
+    ],
+    "answer": "No"
+   }
+  ]
+ },
+ "11": {
+  "text": "I am in my room. My phone is on the table. My mother is in the kitchen. My friend is at the phone shop. I am not at school.",
+  "questions": [
+   {
+    "q_en": "Where is the phone?",
+    "options": [
+     "On the table",
+     "In the kitchen",
+     "At school"
+    ],
+    "answer": "On the table"
+   },
+   {
+    "q_en": "Where is his mother?",
+    "options": [
+     "In the kitchen",
+     "In his room",
+     "At the shop"
+    ],
+    "answer": "In the kitchen"
+   }
+  ]
+ },
+ "12": {
+  "text": "There is a shop near my house. There is a koshary shop. There are two shops in the street. There is not a park here. The school is far.",
+  "questions": [
+   {
+    "q_en": "Is there a koshary shop?",
+    "options": [
+     "Yes",
+     "No",
+     "Park"
+    ],
+    "answer": "Yes"
+   },
+   {
+    "q_en": "How many shops are in the street?",
+    "options": [
+     "Two",
+     "One",
+     "Five"
+    ],
+    "answer": "Two"
+   },
+   {
+    "q_en": "Is the school near?",
+    "options": [
+     "No, it is far",
+     "Yes, it is near",
+     "Two shops"
+    ],
+    "answer": "No, it is far"
+   }
+  ]
+ },
+ "13": {
+  "text": "What is your name? Where do you live? I live in Fayoum. Who is your friend? Why do you learn English? Because I like it.",
+  "questions": [
+   {
+    "q_en": "Where does he live?",
+    "options": [
+     "In Fayoum",
+     "At home",
+     "At school"
+    ],
+    "answer": "In Fayoum"
+   },
+   {
+    "q_en": "Why does he learn English?",
+    "options": [
+     "Because he likes it",
+     "Because he is far",
+     "Because he is tired"
+    ],
+    "answer": "Because he likes it"
+   }
+  ]
+ },
+ "14": {
+  "text": "I want to learn English. I want to speak English. I like history. I want to make a video. This is my goal.",
+  "questions": [
+   {
+    "q_en": "What does he want to learn?",
+    "options": [
+     "English",
+     "Chess",
+     "Football"
+    ],
+    "answer": "English"
+   },
+   {
+    "q_en": "What does he like?",
+    "options": [
+     "History",
+     "Rice",
+     "Tea"
+    ],
+    "answer": "History"
+   }
+  ]
+ },
+ "15": {
+  "text": "I am studying English now. I am not playing. I am busy. My friend is playing FIFA. My mother is eating rice.",
+  "questions": [
+   {
+    "q_en": "What is he doing?",
+    "options": [
+     "Studying English",
+     "Playing FIFA",
+     "Eating rice"
+    ],
+    "answer": "Studying English"
+   },
+   {
+    "q_en": "Who is playing FIFA?",
+    "options": [
+     "His friend",
+     "His mother",
+     "His father"
+    ],
+    "answer": "His friend"
+   }
+  ]
+ },
+ "16": {
+  "text": "I was at home yesterday. I was tired. I was not late. The match was great. I was very happy.",
+  "questions": [
+   {
+    "q_en": "Where was he yesterday?",
+    "options": [
+     "At home",
+     "At school",
+     "At the shop"
+    ],
+    "answer": "At home"
+   },
+   {
+    "q_en": "How was the match?",
+    "options": [
+     "Great",
+     "Funny",
+     "Tired"
+    ],
+    "answer": "Great"
+   }
+  ]
+ },
+ "17": {
+  "text": "I played chess yesterday. I studied English. I walked to the shop. I did not watch the match. I listened to music.",
+  "questions": [
+   {
+    "q_en": "What did he play?",
+    "options": [
+     "Chess",
+     "FIFA",
+     "Football"
+    ],
+    "answer": "Chess"
+   },
+   {
+    "q_en": "Did he watch the match?",
+    "options": [
+     "No",
+     "Yes",
+     "Music"
+    ],
+    "answer": "No"
+   }
+  ]
+ },
+ "18": {
+  "text": "I went to the shop. I ate koshary. I saw my friend. I took the microbus. I came home late. I slept at ten.",
+  "questions": [
+   {
+    "q_en": "What did he eat?",
+    "options": [
+     "Koshary",
+     "Chicken",
+     "Bread"
+    ],
+    "answer": "Koshary"
+   },
+   {
+    "q_en": "What did he take?",
+    "options": [
+     "The microbus",
+     "The book",
+     "The phone"
+    ],
+    "answer": "The microbus"
+   },
+   {
+    "q_en": "When did he sleep?",
+    "options": [
+     "At ten",
+     "At two",
+     "At seven"
+    ],
+    "answer": "At ten"
+   }
+  ]
+ },
+ "19": {
+  "text": "I am hungry. I want some bread. I want some eggs. I do not have any milk. I have a lot of friends.",
+  "questions": [
+   {
+    "q_en": "What does he want?",
+    "options": [
+     "Bread and eggs",
+     "Milk",
+     "Tea"
+    ],
+    "answer": "Bread and eggs"
+   },
+   {
+    "q_en": "Does he have milk?",
+    "options": [
+     "No",
+     "Yes",
+     "Bread"
+    ],
+    "answer": "No"
+   }
+  ]
+ },
+ "20": {
+  "text": "This phone is bigger. That phone is more expensive. My room is smaller. The microbus is faster. English is harder than chess.",
+  "questions": [
+   {
+    "q_en": "Which phone is bigger?",
+    "options": [
+     "This phone",
+     "That phone",
+     "His phone"
+    ],
+    "answer": "This phone"
+   },
+   {
+    "q_en": "What is faster?",
+    "options": [
+     "The microbus",
+     "The shop",
+     "The phone"
+    ],
+    "answer": "The microbus"
+   }
+  ]
+ },
+ "21": {
+  "text": "I am going to study tonight. I am going to play chess next week. I am going to meet my friend. I am ready. This is my plan.",
+  "questions": [
+   {
+    "q_en": "What is he going to do tonight?",
+    "options": [
+     "Study",
+     "Play FIFA",
+     "Sleep"
+    ],
+    "answer": "Study"
+   },
+   {
+    "q_en": "Who is he going to meet?",
+    "options": [
+     "His friend",
+     "His brother",
+     "His mother"
+    ],
+    "answer": "His friend"
+   }
+  ]
+ },
+ "22": {
+  "text": "I think chess is fun. I agree with you. I do not think FIFA is boring. Maybe he is right. Chess is the best game.",
+  "questions": [
+   {
+    "q_en": "What does he think of chess?",
+    "options": [
+     "It is fun",
+     "It is boring",
+     "It is hard"
+    ],
+    "answer": "It is fun"
+   },
+   {
+    "q_en": "Is FIFA boring?",
+    "options": [
+     "No",
+     "Yes",
+     "Chess"
+    ],
+    "answer": "No"
+   }
+  ]
+ },
+ "23": {
+  "text": "I study because I want to speak English. I was tired, so I slept. I like FIFA, but I like chess more. It is hot today.",
+  "questions": [
+   {
+    "q_en": "Why does he study?",
+    "options": [
+     "He wants to speak English",
+     "He is tired",
+     "It is hot"
+    ],
+    "answer": "He wants to speak English"
+   },
+   {
+    "q_en": "Why did he sleep?",
+    "options": [
+     "He was tired",
+     "He was happy",
+     "He was hungry"
+    ],
+    "answer": "He was tired"
+   }
+  ]
+ },
+ "24": {
+  "text": "Let's play chess. Sorry, I am busy tonight. Why don't we play tomorrow? Sure! Would you like some tea? Yes, please.",
+  "questions": [
+   {
+    "q_en": "Is he busy tonight?",
+    "options": [
+     "Yes",
+     "No",
+     "Maybe"
+    ],
+    "answer": "Yes"
+   },
+   {
+    "q_en": "What does he want?",
+    "options": [
+     "Some tea",
+     "Some rice",
+     "Some milk"
+    ],
+    "answer": "Some tea"
+   }
+  ]
+ },
+ "25": {
+  "text": "Sorry, I do not understand. Can you repeat that? Please speak slowly. What does this word mean? Oh, I understand. Thank you.",
+  "questions": [
+   {
+    "q_en": "What does he ask?",
+    "options": [
+     "To repeat",
+     "To go",
+     "To eat"
+    ],
+    "answer": "To repeat"
+   },
+   {
+    "q_en": "Does he understand now?",
+    "options": [
+     "Yes",
+     "No",
+     "Slowly"
+    ],
+    "answer": "Yes"
+   }
+  ]
+ },
+ "26": {
+  "text": "I have been to Cairo twice. I have tried koshary. I have never made a video in English. It is my first time. Have you ever played chess?",
+  "questions": [
+   {
+    "q_en": "How many times did he go to Cairo?",
+    "options": [
+     "Twice",
+     "Once",
+     "Never"
+    ],
+    "answer": "Twice"
+   },
+   {
+    "q_en": "Did he make a video in English?",
+    "options": [
+     "No",
+     "Yes",
+     "Twice"
+    ],
+    "answer": "No"
+   }
+  ]
+ },
+ "27": {
+  "text": "I always study at night. I usually play chess. I sometimes play FIFA at the weekend. I never sleep late. I play twice a week.",
+  "questions": [
+   {
+    "q_en": "When does he study?",
+    "options": [
+     "At night",
+     "In the morning",
+     "At two"
+    ],
+    "answer": "At night"
+   },
+   {
+    "q_en": "Does he sleep late?",
+    "options": [
+     "No",
+     "Yes",
+     "Maybe"
+    ],
+    "answer": "No"
+   }
+  ]
+ },
+ "28": {
+  "text": "My hobby is chess. I play in my free time. I live in Fayoum. By the way, I make videos. How about you?",
+  "questions": [
+   {
+    "q_en": "What is his hobby?",
+    "options": [
+     "Chess",
+     "Tea",
+     "School"
+    ],
+    "answer": "Chess"
+   },
+   {
+    "q_en": "Where does he live?",
+    "options": [
+     "In Fayoum",
+     "In Cairo",
+     "At home"
+    ],
+    "answer": "In Fayoum"
+   }
+  ]
+ },
+ "29": {
+  "text": "I am at a restaurant. A table for two, please. I would like a large koshary and a small juice. Is it spicy? Can I have the bill, please?",
+  "questions": [
+   {
+    "q_en": "What does he order?",
+    "options": [
+     "Koshary and juice",
+     "Rice and tea",
+     "Bread and milk"
+    ],
+    "answer": "Koshary and juice"
+   },
+   {
+    "q_en": "What does he ask for?",
+    "options": [
+     "The bill",
+     "The menu",
+     "The waiter"
+    ],
+    "answer": "The bill"
+   }
+  ]
+ },
+ "30": {
+  "text": "My phone screen is broken. Can you fix it? How much is it? It is five hundred pounds. Is there a discount? I will pay cash.",
+  "questions": [
+   {
+    "q_en": "What is broken?",
+    "options": [
+     "The screen",
+     "The case",
+     "The charger"
+    ],
+    "answer": "The screen"
+   },
+   {
+    "q_en": "How will he pay?",
+    "options": [
+     "Cash",
+     "By phone",
+     "Later"
+    ],
+    "answer": "Cash"
+   }
+  ]
+ },
+ "31": {
+  "text": "Excuse me, I am lost. Where is the bus stop? Go straight and turn left. It is five minutes away. It is next to the market.",
+  "questions": [
+   {
+    "q_en": "Where does he want to go?",
+    "options": [
+     "To the bus stop",
+     "To the shop",
+     "To the school"
+    ],
+    "answer": "To the bus stop"
+   },
+   {
+    "q_en": "Where is it?",
+    "options": [
+     "Next to the market",
+     "In the park",
+     "At home"
+    ],
+    "answer": "Next to the market"
+   }
+  ]
+ },
+ "32": {
+  "text": "Excuse me, how much is the fare? It is ten pounds. Do you have change? I have only twenty. I want to get off at the next stop.",
+  "questions": [
+   {
+    "q_en": "How much is the fare?",
+    "options": [
+     "Ten pounds",
+     "Twenty pounds",
+     "Five pounds"
+    ],
+    "answer": "Ten pounds"
+   },
+   {
+    "q_en": "What does he have?",
+    "options": [
+     "Twenty pounds",
+     "Ten pounds",
+     "Change"
+    ],
+    "answer": "Twenty pounds"
+   }
+  ]
+ },
+ "33": {
+  "text": "Hello, can I speak to Omar? Hold on, please. Sorry, he is busy. Can I leave a message? I am going to call back later.",
+  "questions": [
+   {
+    "q_en": "Who does he want to speak to?",
+    "options": [
+     "Omar",
+     "Ali",
+     "Sam"
+    ],
+    "answer": "Omar"
+   },
+   {
+    "q_en": "Is Omar busy?",
+    "options": [
+     "Yes",
+     "No",
+     "Maybe"
+    ],
+    "answer": "Yes"
+   }
+  ]
+ },
+ "34": {
+  "text": "I have a headache. I have a cough. I do not have a fever. I need medicine. I hope I feel better.",
+  "questions": [
+   {
+    "q_en": "What does he have?",
+    "options": [
+     "A headache",
+     "A fever",
+     "A chair"
+    ],
+    "answer": "A headache"
+   },
+   {
+    "q_en": "What does he not have?",
+    "options": [
+     "A fever",
+     "A cough",
+     "A headache"
+    ],
+    "answer": "A fever"
+   }
+  ]
+ },
+ "35": {
+  "text": "First, I went to the phone shop. Then I took the microbus. After that I ate koshary. Finally, I studied English at home.",
+  "questions": [
+   {
+    "q_en": "What did he do first?",
+    "options": [
+     "Went to the shop",
+     "Ate koshary",
+     "Studied"
+    ],
+    "answer": "Went to the shop"
+   },
+   {
+    "q_en": "What did he do last?",
+    "options": [
+     "Studied English",
+     "Ate koshary",
+     "Took the microbus"
+    ],
+    "answer": "Studied English"
+   }
+  ]
+ },
+ "36": {
+  "text": "My name is Mahmoud. I am nineteen years old. I am from Egypt. I live in Fayoum. I play chess. My goal is to speak English.",
+  "questions": [
+   {
+    "q_en": "How old is he?",
+    "options": [
+     "Nineteen",
+     "Twenty",
+     "Ten"
+    ],
+    "answer": "Nineteen"
+   },
+   {
+    "q_en": "Where is he from?",
+    "options": [
+     "Egypt",
+     "Cairo",
+     "School"
+    ],
+    "answer": "Egypt"
+   }
+  ]
+ },
+ "37": {
+  "text": "I have a mother, a father, and a brother. My brother is older than me. He works in Cairo. My mother cooks delicious rice. We eat together on Friday.",
+  "questions": [
+   {
+    "q_en": "Who is older?",
+    "options": [
+     "His brother",
+     "His mother",
+     "His father"
+    ],
+    "answer": "His brother"
+   },
+   {
+    "q_en": "Where does his brother work?",
+    "options": [
+     "In Cairo",
+     "In Fayoum",
+     "At home"
+    ],
+    "answer": "In Cairo"
+   }
+  ]
+ },
+ "38": {
+  "text": "I usually get up at seven. I have breakfast. Then I study English for one hour. I have dinner at nine. I go to bed at eleven.",
+  "questions": [
+   {
+    "q_en": "When does he get up?",
+    "options": [
+     "At seven",
+     "At nine",
+     "At eleven"
+    ],
+    "answer": "At seven"
+   },
+   {
+    "q_en": "When does he go to bed?",
+    "options": [
+     "At eleven",
+     "At seven",
+     "At nine"
+    ],
+    "answer": "At eleven"
+   }
+  ]
+ },
+ "39": {
+  "text": "Fayoum is a beautiful city in Egypt. There is a big lake near it. Many tourists visit it. The people are kind. The weather is nice.",
+  "questions": [
+   {
+    "q_en": "Is Fayoum a city?",
+    "options": [
+     "Yes",
+     "No",
+     "Maybe"
+    ],
+    "answer": "Yes"
+   },
+   {
+    "q_en": "What is near Fayoum?",
+    "options": [
+     "A lake",
+     "A bridge",
+     "A park"
+    ],
+    "answer": "A lake"
+   }
+  ]
+ },
+ "40": {
+  "text": "I enjoy playing chess because it needs strategy. I also play FIFA with my friends. I practice every day. I want to improve. Last week I played in a tournament.",
+  "questions": [
+   {
+    "q_en": "What does he enjoy?",
+    "options": [
+     "Playing chess",
+     "Eating",
+     "Watching"
+    ],
+    "answer": "Playing chess"
+   },
+   {
+    "q_en": "When did he play in a tournament?",
+    "options": [
+     "Last week",
+     "Today",
+     "Tomorrow"
+    ],
+    "answer": "Last week"
+   }
+  ]
+ },
+ "41": {
+  "text": "Long ago, a famous battle happened. First, the army walked for many days. Then the leader made a smart plan. Finally, the army won.",
+  "questions": [
+   {
+    "q_en": "What walked for many days?",
+    "options": [
+     "The army",
+     "The leader",
+     "The people"
+    ],
+    "answer": "The army"
+   },
+   {
+    "q_en": "What did the leader make?",
+    "options": [
+     "A plan",
+     "A video",
+     "A book"
+    ],
+    "answer": "A plan"
+   }
+  ]
+ },
+ "42": {
+  "text": "I am going to finish this course next month. Then I will start a video channel. I will upload one video every week. I will not give up. This is my dream.",
+  "questions": [
+   {
+    "q_en": "What will he start?",
+    "options": [
+     "A video channel",
+     "A shop",
+     "A school"
+    ],
+    "answer": "A video channel"
+   },
+   {
+    "q_en": "How often will he upload a video?",
+    "options": [
+     "Every week",
+     "Every day",
+     "Every month"
+    ],
+    "answer": "Every week"
+   }
+  ]
+ },
+ "43": {
+  "text": "In my opinion, chess is better because it needs strategy. FIFA is faster. However, chess teaches patience. I like both.",
+  "questions": [
+   {
+    "q_en": "What is better in his opinion?",
+    "options": [
+     "Chess",
+     "FIFA",
+     "Tea"
+    ],
+    "answer": "Chess"
+   },
+   {
+    "q_en": "What does chess teach?",
+    "options": [
+     "Patience",
+     "Rice",
+     "Tea"
+    ],
+    "answer": "Patience"
+   }
+  ]
+ },
+ "44": {
+  "text": "I lost my phone. Can you help me? I saw it here one hour ago. It is black, with a blue case. My number is on the paper.",
+  "questions": [
+   {
+    "q_en": "What did he lose?",
+    "options": [
+     "His phone",
+     "His bag",
+     "His book"
+    ],
+    "answer": "His phone"
+   },
+   {
+    "q_en": "What color is the phone?",
+    "options": [
+     "Black",
+     "Big",
+     "Small"
+    ],
+    "answer": "Black"
+   }
+  ]
+ },
+ "45": {
+  "text": "My name is Mahmoud. I live in Fayoum and I play chess. Yesterday I studied English. Next month I am going to start a video channel. I am proud of myself. I will keep going.",
+  "questions": [
+   {
+    "q_en": "Where does he live?",
+    "options": [
+     "In Fayoum",
+     "In Cairo",
+     "In Egypt city"
+    ],
+    "answer": "In Fayoum"
+   },
+   {
+    "q_en": "What is he going to start next month?",
+    "options": [
+     "A video channel",
+     "A chess game",
+     "A school"
+    ],
+    "answer": "A video channel"
+   }
+  ]
+ }
+}

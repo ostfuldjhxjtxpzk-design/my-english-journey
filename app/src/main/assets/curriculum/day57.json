@@ -1,0 +1,155 @@
+{
+ "day": 57,
+ "stage": 7,
+ "title_ar": "أنا كمان وأنا لأ: so وneither",
+ "goals_ar": [
+  "تراجع question tags",
+  "تتفق مع حد بـ So do I وNeither do I"
+ ],
+ "vocab": [
+  {
+   "en": "so do I",
+   "ar": "وأنا كمان",
+   "example_en": "I like chess. So do I.",
+   "example_ar": "بحب الشطرنج. وأنا كمان."
+  },
+  {
+   "en": "neither do I",
+   "ar": "وأنا كمان لأ",
+   "example_en": "I do not like tea. Neither do I.",
+   "example_ar": "مبحبش الشاي. وأنا كمان."
+  },
+  {
+   "en": "me too",
+   "ar": "وأنا كمان",
+   "example_en": "I am tired. Me too.",
+   "example_ar": "أنا تعبان. وأنا كمان."
+  },
+  {
+   "en": "me neither",
+   "ar": "وأنا لأ",
+   "example_en": "I cannot swim. Me neither.",
+   "example_ar": "معرفش أعوم. وأنا لأ."
+  },
+  {
+   "en": "same here",
+   "ar": "نفس الحاجة عندي",
+   "example_en": "I am bored. Same here.",
+   "example_ar": "أنا زهقان. نفس الحاجة."
+  },
+  {
+   "en": "likewise",
+   "ar": "بالمثل",
+   "example_en": "Likewise, I like it.",
+   "example_ar": "وأنا بالمثل بحبه."
+  },
+  {
+   "en": "equally",
+   "ar": "بنفس القدر",
+   "example_en": "We like it equally.",
+   "example_ar": "بنحبه بنفس القدر."
+  },
+  {
+   "en": "in common",
+   "ar": "مشترك",
+   "example_en": "We have a lot in common.",
+   "example_ar": "بينا حاجات كتير مشتركة."
+  },
+  {
+   "en": "similar",
+   "ar": "شبه",
+   "example_en": "Our phones are similar.",
+   "example_ar": "موبايلاتنا شبه بعض."
+  },
+  {
+   "en": "interest",
+   "ar": "اهتمام",
+   "example_en": "We share an interest.",
+   "example_ar": "بنتشارك اهتمام."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "So + do/am/can + I للإثبات، Neither + do/am/can + I للنفي، عشان توافق حد.",
+  "why_ar": "عشان تتكلم مع حد وتوافقه بشكل طبيعي.",
+  "structure": "So/Neither + مساعد + فاعل",
+  "positive": "I like chess. So do I.",
+  "negative": "I do not like tea. Neither do I.",
+  "question": "Do you like chess? So do I.",
+  "common_mistake_ar": "متقولش So I do not. للنفي بنقول Neither do I."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "I like chess.",
+   "ar": "بحب الشطرنج."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "So do I!",
+   "ar": "وأنا كمان!"
+  },
+  {
+   "speaker": "Tutor",
+   "en": "I do not like boring games.",
+   "ar": "مبحبش الألعاب المملة."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Neither do I.",
+   "ar": "وأنا كمان لأ."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "I am tired today.",
+   "ar": "أنا تعبان النهارده."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Me too. Let's rest.",
+   "ar": "وأنا كمان. تعالى نرتاح."
+  }
+ ],
+ "tasks_ar": [
+  "اتدرب على So do I وNeither do I مع 6 جمل",
+  "قول 3 حاجات بتحبها وشوف صاحبك يرد",
+  "راجع do وam"
+ ],
+ "quiz": [
+  {
+   "q_ar": "I like tea. ___",
+   "options": [
+    "So do I.",
+    "Neither do I.",
+    "So I like."
+   ],
+   "answer": "So do I."
+  },
+  {
+   "q_ar": "I do not like tea. ___",
+   "options": [
+    "Neither do I.",
+    "So do I.",
+    "Me not."
+   ],
+   "answer": "Neither do I."
+  },
+  {
+   "q_ar": "معنى in common؟",
+   "options": [
+    "مشترك",
+    "شبه",
+    "كمان"
+   ],
+   "answer": "مشترك"
+  },
+  {
+   "q_ar": "معنى similar؟",
+   "options": [
+    "شبه",
+    "مختلف",
+    "مشترك"
+   ],
+   "answer": "شبه"
+  }
+ ]
+}

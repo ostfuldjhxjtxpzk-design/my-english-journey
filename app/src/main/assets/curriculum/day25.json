@@ -1,0 +1,155 @@
+{
+ "day": 25,
+ "stage": 4,
+ "title_ar": "مفهمتش: اطلب إعادة وتوضيح",
+ "goals_ar": [
+  "تراجع Let's",
+  "تطلب إعادة الكلام وتوضيحه"
+ ],
+ "vocab": [
+  {
+   "en": "repeat",
+   "ar": "يعيد",
+   "example_en": "Can you repeat that?",
+   "example_ar": "ممكن تعيد؟"
+  },
+  {
+   "en": "slowly",
+   "ar": "ببطء",
+   "example_en": "Please speak slowly.",
+   "example_ar": "اتكلم ببطء لو سمحت."
+  },
+  {
+   "en": "understand",
+   "ar": "يفهم",
+   "example_en": "I understand.",
+   "example_ar": "أنا فاهم."
+  },
+  {
+   "en": "mean",
+   "ar": "يقصد",
+   "example_en": "What does this word mean?",
+   "example_ar": "الكلمة دي معناها إيه؟"
+  },
+  {
+   "en": "word",
+   "ar": "كلمة",
+   "example_en": "I do not know this word.",
+   "example_ar": "معرفش الكلمة دي."
+  },
+  {
+   "en": "again",
+   "ar": "تاني",
+   "example_en": "Say it again, please.",
+   "example_ar": "قولها تاني لو سمحت."
+  },
+  {
+   "en": "know",
+   "ar": "يعرف",
+   "example_en": "I do not know.",
+   "example_ar": "معرفش."
+  },
+  {
+   "en": "explain",
+   "ar": "يشرح",
+   "example_en": "Can you explain?",
+   "example_ar": "ممكن تشرح؟"
+  },
+  {
+   "en": "example",
+   "ar": "مثال",
+   "example_en": "Give me an example.",
+   "example_ar": "اديني مثال."
+  },
+  {
+   "en": "spell",
+   "ar": "يهجي",
+   "example_en": "How do you spell it?",
+   "example_ar": "بتتهجى إزاي؟"
+  }
+ ],
+ "grammar": {
+  "rule_ar": "Can you + فعل, please? بنطلب بيها حاجة بأدب. وI do not understand بتقول إنك مفهمتش.",
+  "why_ar": "عشان تكمل المحادثة حتى لو مفهمتش كل كلمة.",
+  "structure": "Can you + فعل, please?",
+  "positive": "Can you repeat that, please?",
+  "negative": "I do not understand.",
+  "question": "What does this word mean?",
+  "common_mistake_ar": "متقولش I not understand. لازم do not."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "The match was great. Did you watch it?",
+   "ar": "الماتش كان رائع. اتفرجت عليه؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Sorry, I do not understand. Can you repeat?",
+   "ar": "آسف مفهمتش. ممكن تعيد؟"
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Did you watch the match?",
+   "ar": "اتفرجت على الماتش؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "What does match mean?",
+   "ar": "كلمة match معناها إيه؟"
+  },
+  {
+   "speaker": "Tutor",
+   "en": "It means a football game.",
+   "ar": "معناها ماتش كورة."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Oh, I understand. Thank you.",
+   "ar": "آه، فهمت. شكرا."
+  }
+ ],
+ "tasks_ar": [
+  "اتدرب على Can you repeat that, please? و Can you speak slowly?",
+  "اسأل What does ... mean? عن 3 كلمات",
+  "راجع Let's وWould you like"
+ ],
+ "quiz": [
+  {
+   "q_ar": "إزاي تطلب إعادة؟",
+   "options": [
+    "Can you repeat that?",
+    "Repeat you?",
+    "Do you repeat?"
+   ],
+   "answer": "Can you repeat that?"
+  },
+  {
+   "q_ar": "معنى slowly؟",
+   "options": [
+    "ببطء",
+    "بسرعة",
+    "تاني"
+   ],
+   "answer": "ببطء"
+  },
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "I do not understand.",
+    "I not understand.",
+    "I am not understand."
+   ],
+   "answer": "I do not understand."
+  },
+  {
+   "q_ar": "إزاي تسأل عن معنى كلمة؟",
+   "options": [
+    "What does it mean?",
+    "What it means?",
+    "How mean it?"
+   ],
+   "answer": "What does it mean?"
+  }
+ ]
+}

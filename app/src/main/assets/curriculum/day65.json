@@ -1,0 +1,155 @@
+{
+ "day": 65,
+ "stage": 8,
+ "title_ar": "إبداء الرأي والتحفظ بأدب",
+ "goals_ar": [
+  "تراجع الأفعال المركبة",
+  "تعترض بأدب من غير ما تزعّل حد"
+ ],
+ "vocab": [
+  {
+   "en": "I see your point",
+   "ar": "فاهم وجهة نظرك",
+   "example_en": "I see your point, but I disagree.",
+   "example_ar": "فاهم وجهة نظرك بس مش موافق."
+  },
+  {
+   "en": "I'm afraid",
+   "ar": "للأسف",
+   "example_en": "I'm afraid I cannot come.",
+   "example_ar": "للأسف مقدرش آجي."
+  },
+  {
+   "en": "to be honest",
+   "ar": "بصراحة",
+   "example_en": "To be honest, I prefer chess.",
+   "example_ar": "بصراحة بفضل الشطرنج."
+  },
+  {
+   "en": "up to you",
+   "ar": "على كيفك",
+   "example_en": "It is up to you.",
+   "example_ar": "على كيفك."
+  },
+  {
+   "en": "fair enough",
+   "ar": "معاك حق",
+   "example_en": "Fair enough.",
+   "example_ar": "معاك حق."
+  },
+  {
+   "en": "I'd rather",
+   "ar": "أفضل",
+   "example_en": "I'd rather stay home.",
+   "example_ar": "أفضل أقعد في البيت."
+  },
+  {
+   "en": "polite",
+   "ar": "مؤدب",
+   "example_en": "Be polite.",
+   "example_ar": "كن مؤدب."
+  },
+  {
+   "en": "respect",
+   "ar": "احترام",
+   "example_en": "I respect your opinion.",
+   "example_ar": "بحترم رأيك."
+  },
+  {
+   "en": "viewpoint",
+   "ar": "وجهة نظر",
+   "example_en": "This is my viewpoint.",
+   "example_ar": "دي وجهة نظري."
+  },
+  {
+   "en": "compromise",
+   "ar": "حل وسط",
+   "example_en": "Let's find a compromise.",
+   "example_ar": "تعالى نلاقي حل وسط."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "I see your point, but ... بتخليك تعترض بأدب. I'd rather بتقول تفضيلك.",
+  "why_ar": "عشان تختلف مع حد من غير مشاكل.",
+  "structure": "I see your point, but + رأيك",
+  "positive": "I see your point, but I disagree.",
+  "negative": "I'd rather not play tonight.",
+  "question": "Would you rather play or study?",
+  "common_mistake_ar": "متقولش You are wrong مباشرة. استخدم عبارة ألطف."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "Let's play FIFA tonight.",
+   "ar": "تعالى نلعب فيفا الليلة."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I see your point, but I'd rather study.",
+   "ar": "فاهم، بس أفضل أذاكر."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "It is up to you.",
+   "ar": "على كيفك."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "To be honest, I have an exam tomorrow.",
+   "ar": "بصراحة عندي امتحان بكرة."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Fair enough.",
+   "ar": "معاك حق."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Let's find a compromise. We play after the exam.",
+   "ar": "تعالى نلاقي حل وسط. نلعب بعد الامتحان."
+  }
+ ],
+ "tasks_ar": [
+  "اعترض بأدب على 3 جمل بـ I see your point, but",
+  "قول I'd rather ... لـ 3 حاجات",
+  "راجع I think وI agree"
+ ],
+ "quiz": [
+  {
+   "q_ar": "معنى to be honest؟",
+   "options": [
+    "بصراحة",
+    "للأسف",
+    "معاك حق"
+   ],
+   "answer": "بصراحة"
+  },
+  {
+   "q_ar": "اختار الأدب:",
+   "options": [
+    "I see your point, but I disagree.",
+    "You are wrong.",
+    "No way."
+   ],
+   "answer": "I see your point, but I disagree."
+  },
+  {
+   "q_ar": "معنى compromise؟",
+   "options": [
+    "حل وسط",
+    "احترام",
+    "تفضيل"
+   ],
+   "answer": "حل وسط"
+  },
+  {
+   "q_ar": "معنى fair enough؟",
+   "options": [
+    "معاك حق",
+    "على كيفك",
+    "للأسف"
+   ],
+   "answer": "معاك حق"
+  }
+ ]
+}

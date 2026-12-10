@@ -1,0 +1,367 @@
+{
+ "batch": 16,
+ "batch_size": 40,
+ "cumulative_count": 2148,
+ "words": [
+  {
+   "en": "generally",
+   "ar": "عموماً",
+   "pos": "adverb",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "The weather is generally warm here.",
+   "example_ar": "الجو هنا عموماً دافي."
+  },
+  {
+   "en": "nor",
+   "ar": "ولا",
+   "pos": "conjunction",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "I eat neither meat nor fish.",
+   "example_ar": "أنا ماباكلش لا لحمة ولا سمك."
+  },
+  {
+   "en": "separate",
+   "ar": "يفصل",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Please separate the white clothes first.",
+   "example_ar": "لو سمحت افصل الهدوم البيضا الأول."
+  },
+  {
+   "en": "quarter",
+   "ar": "ربع",
+   "pos": "noun",
+   "category": "أرقام",
+   "level": 2,
+   "example_en": "It is a quarter past two.",
+   "example_ar": "الساعة اتنين وربع."
+  },
+  {
+   "en": "define",
+   "ar": "يحدّد معنى",
+   "pos": "verb",
+   "category": "لغة",
+   "level": 2,
+   "example_en": "Can you define this easy word?",
+   "example_ar": "تقدر توضح معنى الكلمة السهلة دي؟"
+  },
+  {
+   "en": "damage",
+   "ar": "يبوّظ",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Water can easily damage your phone.",
+   "example_ar": "الماية ممكن تبوّظ تليفونك بسهولة."
+  },
+  {
+   "en": "profit",
+   "ar": "مكسب",
+   "pos": "noun",
+   "category": "شغل",
+   "level": 2,
+   "example_en": "The small shop made a profit.",
+   "example_ar": "المحل الصغير عمل مكسب."
+  },
+  {
+   "en": "completely",
+   "ar": "تماماً",
+   "pos": "adverb",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "My room is now completely clean.",
+   "example_ar": "أوضتي دلوقتي نضيفة تماماً."
+  },
+  {
+   "en": "pattern",
+   "ar": "نمط (أو نقشة)",
+   "pos": "noun",
+   "category": "حاجات",
+   "level": 2,
+   "example_en": "I like this blue shirt pattern.",
+   "example_ar": "عاجبني نقشة القميص الأزرق ده."
+  },
+  {
+   "en": "direction",
+   "ar": "اتجاه",
+   "pos": "noun",
+   "category": "أماكن",
+   "level": 2,
+   "example_en": "Please walk in the right direction.",
+   "example_ar": "لو سمحت امشي في الاتجاه الصح."
+  },
+  {
+   "en": "maintain",
+   "ar": "يحافظ على (أو يعمل صيانة)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "We must maintain this old house.",
+   "example_ar": "لازم نحافظ على البيت القديم ده."
+  },
+  {
+   "en": "associate",
+   "ar": "يربط بين",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "I associate summer with the beach.",
+   "example_ar": "أنا بربط الصيف بالشط."
+  },
+  {
+   "en": "speech",
+   "ar": "كلام (أو خطاب)",
+   "pos": "noun",
+   "category": "لغة",
+   "level": 2,
+   "example_en": "His short speech was very good.",
+   "example_ar": "كلمته القصيرة كانت كويسة جداً."
+  },
+  {
+   "en": "perform",
+   "ar": "يؤدي (أو يقدّم عرض)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "They perform a dance show tonight.",
+   "example_ar": "هما هيقدموا عرض رقص الليلة."
+  },
+  {
+   "en": "seat",
+   "ar": "كرسي",
+   "pos": "noun",
+   "category": "حاجات",
+   "level": 2,
+   "example_en": "This seat is near the window.",
+   "example_ar": "الكرسي ده جنب الشباك."
+  },
+  {
+   "en": "guess",
+   "ar": "يخمن",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Can you guess my age?",
+   "example_ar": "تقدر تخمن سني؟"
+  },
+  {
+   "en": "dress",
+   "ar": "فستان",
+   "pos": "noun",
+   "category": "لبس",
+   "level": 2,
+   "example_en": "She wears a nice red dress.",
+   "example_ar": "هي لابسة فستان أحمر حلو."
+  },
+  {
+   "en": "refer",
+   "ar": "يشير لـ (أو يحوّل لـ)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "These numbers refer to the cost.",
+   "example_ar": "الأرقام دي بتشير للتكلفة."
+  },
+  {
+   "en": "instance",
+   "ar": "مثال",
+   "pos": "noun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "For instance, I like green tea.",
+   "example_ar": "على سبيل المثال، أنا بحب الشاي الأخضر."
+  },
+  {
+   "en": "discover",
+   "ar": "يكتشف",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "We discover new places every summer.",
+   "example_ar": "إحنا بنكتشف أماكن جديدة كل صيف."
+  },
+  {
+   "en": "anyway",
+   "ar": "على العموم",
+   "pos": "adverb",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "Anyway, let us go home now.",
+   "example_ar": "على العموم، يلا نروح البيت دلوقتي."
+  },
+  {
+   "en": "debate",
+   "ar": "نقاش",
+   "pos": "noun",
+   "category": "لغة",
+   "level": 2,
+   "example_en": "We had a long debate.",
+   "example_ar": "عملنا نقاش طويل."
+  },
+  {
+   "en": "reflect",
+   "ar": "يعكس",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Clean mirrors reflect light very well.",
+   "example_ar": "المرايات النضيفة بتعكس النور كويس جداً."
+  },
+  {
+   "en": "assume",
+   "ar": "يفترض",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "I assume you are very hungry.",
+   "example_ar": "أنا بفترض إنك جعان جداً."
+  },
+  {
+   "en": "encourage",
+   "ar": "يشجع",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Parents always encourage their kids.",
+   "example_ar": "الأهل دايماً بيشجعوا ولادهم."
+  },
+  {
+   "en": "doubt",
+   "ar": "يشك",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "I doubt that story is true.",
+   "example_ar": "أشك إن القصة دي حقيقية."
+  },
+  {
+   "en": "earn",
+   "ar": "يكسب",
+   "pos": "verb",
+   "category": "شغل",
+   "level": 2,
+   "example_en": "People work hard to earn money.",
+   "example_ar": "الناس بتشتغل بجد عشان تكسب فلوس."
+  },
+  {
+   "en": "operate",
+   "ar": "يشغّل (أو يعمل عملية)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Can you operate this big machine?",
+   "example_ar": "تعرف تشغّل المكنة الكبيرة دي؟"
+  },
+  {
+   "en": "conclusion",
+   "ar": "خلاصة (أو نهاية)",
+   "pos": "noun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "That is my conclusion.",
+   "example_ar": "دي خلاصة كلامي."
+  },
+  {
+   "en": "imagine",
+   "ar": "يتخيل",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Just imagine a warm sunny day.",
+   "example_ar": "تخيل بس يوم دافي ومشمس."
+  },
+  {
+   "en": "possibility",
+   "ar": "احتمال",
+   "pos": "noun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "Rain is a strong possibility today.",
+   "example_ar": "في احتمال كبير تمطر النهاردة."
+  },
+  {
+   "en": "prefer",
+   "ar": "يفضّل",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "I prefer hot tea over coffee.",
+   "example_ar": "أنا بفضل الشاي السخن عن القهوة."
+  },
+  {
+   "en": "obviously",
+   "ar": "من الواضح",
+   "pos": "adverb",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "He is obviously very tired today.",
+   "example_ar": "واضح جداً إنه تعبان النهاردة."
+  },
+  {
+   "en": "okay",
+   "ar": "ماشي",
+   "pos": "interjection",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "Okay, let us start right now.",
+   "example_ar": "ماشي، يلا نبدأ دلوقتي حالاً."
+  },
+  {
+   "en": "extend",
+   "ar": "يطوّل (أو يمد)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Can we extend our family trip?",
+   "example_ar": "ممكن نطوّل رحلة العيلة بتاعتنا؟"
+  },
+  {
+   "en": "everybody",
+   "ar": "كل الناس",
+   "pos": "pronoun",
+   "category": "ناس",
+   "level": 2,
+   "example_en": "Everybody likes good food.",
+   "example_ar": "كل الناس بتحب الأكل الحلو."
+  },
+  {
+   "en": "tend",
+   "ar": "يميل لـ",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Cats tend to sleep a lot.",
+   "example_ar": "القطط متعودة تنام كتير."
+  },
+  {
+   "en": "suffer",
+   "ar": "يعاني",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "People suffer without clean water.",
+   "example_ar": "الناس بتعاني من غير ماية نضيفة."
+  },
+  {
+   "en": "propose",
+   "ar": "يقترح (أو يتقدم للجواز)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "I propose a new plan.",
+   "example_ar": "أنا بقترح خطة جديدة."
+  },
+  {
+   "en": "unclear",
+   "ar": "مش واضح",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "Your message is very unclear.",
+   "example_ar": "رسالتك مش واضحة خالص."
+  }
+ ]
+}

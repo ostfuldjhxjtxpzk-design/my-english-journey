@@ -1,0 +1,155 @@
+{
+ "day": 23,
+ "stage": 4,
+ "title_ar": "ليه؟ عشان: because وso",
+ "goals_ar": [
+  "تراجع I think",
+  "تشرح السبب والنتيجة بـ because وso"
+ ],
+ "vocab": [
+  {
+   "en": "sad",
+   "ar": "حزين",
+   "example_en": "I am sad.",
+   "example_ar": "أنا حزين."
+  },
+  {
+   "en": "so",
+   "ar": "فـ",
+   "example_en": "I was tired, so I slept.",
+   "example_ar": "كنت تعبان فنمت."
+  },
+  {
+   "en": "reason",
+   "ar": "سبب",
+   "example_en": "What is the reason?",
+   "example_ar": "إيه السبب؟"
+  },
+  {
+   "en": "but",
+   "ar": "بس",
+   "example_en": "I like FIFA, but I like chess more.",
+   "example_ar": "بحب فيفا بس بحب الشطرنج أكتر."
+  },
+  {
+   "en": "and",
+   "ar": "و",
+   "example_en": "I play and study.",
+   "example_ar": "بلعب وبذاكر."
+  },
+  {
+   "en": "or",
+   "ar": "أو",
+   "example_en": "Tea or juice?",
+   "example_ar": "شاي ولا عصير؟"
+  },
+  {
+   "en": "also",
+   "ar": "كمان",
+   "example_en": "I also like history.",
+   "example_ar": "وبحب التاريخ كمان."
+  },
+  {
+   "en": "too",
+   "ar": "كمان / أوي",
+   "example_en": "It is too hot.",
+   "example_ar": "الجو حر أوي."
+  },
+  {
+   "en": "hot",
+   "ar": "حر",
+   "example_en": "It is hot today.",
+   "example_ar": "الجو حر النهارده."
+  },
+  {
+   "en": "cold",
+   "ar": "برد",
+   "example_en": "It is cold in winter.",
+   "example_ar": "الجو برد في الشتا."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "because بتجاوب على ليه، وso بتقول النتيجة.",
+  "why_ar": "عشان تشرح اللي بتعمله وتربط الجمل.",
+  "structure": "جملة + because + سبب / سبب + so + نتيجة",
+  "positive": "I study because I want to speak English.",
+  "negative": "I did not play because I was tired.",
+  "question": "Why do you study English?",
+  "common_mistake_ar": "متبدأش الجملة بـ because لوحده. لازم جملة قبله."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "Why do you study English, Mahmoud?",
+   "ar": "بتذاكر إنجليزي ليه؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Because I want to talk with people.",
+   "ar": "عشان عاوز أتكلم مع ناس."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Why were you late yesterday?",
+   "ar": "إتأخرت ليه امبارح؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I was late because I missed the microbus.",
+   "ar": "اتأخرت عشان الميكروباص فاتني."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "What did you do?",
+   "ar": "عملت إيه؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I walked, so I was tired.",
+   "ar": "مشيت فتعبت."
+  }
+ ],
+ "tasks_ar": [
+  "اكتب 4 جمل بـ because و4 بـ so",
+  "جاوب Why do you play chess? بـ because",
+  "راجع I think وI agree"
+ ],
+ "quiz": [
+  {
+   "q_ar": "because بتستخدم عشان:",
+   "options": [
+    "السبب",
+    "النتيجة",
+    "الوقت"
+   ],
+   "answer": "السبب"
+  },
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "I was tired, so I slept.",
+    "I was tired, because I slept.",
+    "I tired so slept."
+   ],
+   "answer": "I was tired, so I slept."
+  },
+  {
+   "q_ar": "معنى but؟",
+   "options": [
+    "بس",
+    "و",
+    "أو"
+   ],
+   "answer": "بس"
+  },
+  {
+   "q_ar": "إزاي تسأل 'ليه؟'",
+   "options": [
+    "Why?",
+    "When?",
+    "Where?"
+   ],
+   "answer": "Why?"
+  }
+ ]
+}

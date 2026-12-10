@@ -1,0 +1,421 @@
+{
+ "batch": 9,
+ "batch_size": 46,
+ "cumulative_count": 1646,
+ "words": [
+  {
+   "en": "email",
+   "ar": "إيميل (بريد إلكتروني)",
+   "pos": "noun",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "I sent you an email now.",
+   "example_ar": "بعتلّك إيميل دلوقتي."
+  },
+  {
+   "en": "website",
+   "ar": "موقع على النت",
+   "pos": "noun",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "This website is very fast.",
+   "example_ar": "الموقع ده سريع جدًا."
+  },
+  {
+   "en": "structure",
+   "ar": "تركيب (بناء الجملة)",
+   "pos": "noun",
+   "category": "لغة",
+   "level": 4,
+   "example_en": "The structure of the sentence is simple.",
+   "example_ar": "تركيب الجملة بسيط."
+  },
+  {
+   "en": "fund",
+   "ar": "صندوق فلوس",
+   "pos": "noun",
+   "category": "شغل",
+   "level": 4,
+   "example_en": "The fund helps small shops.",
+   "example_ar": "الصندوق بيساعد المحلات الصغيرة."
+  },
+  {
+   "en": "allow",
+   "ar": "يسمح",
+   "pos": "verb",
+   "category": "أساسيات",
+   "level": 3,
+   "example_en": "They allow phones in class.",
+   "example_ar": "بيسيبوا الموبايل في الفصل."
+  },
+  {
+   "en": "degree",
+   "ar": "شهادة جامعية",
+   "pos": "noun",
+   "category": "مدرسة",
+   "level": 3,
+   "example_en": "She has a degree in English.",
+   "example_ar": "معاها شهادة في الإنجليزي."
+  },
+  {
+   "en": "contract",
+   "ar": "عقد",
+   "pos": "noun",
+   "category": "شغل",
+   "level": 4,
+   "example_en": "I signed the contract today.",
+   "example_ar": "وقّعت العقد النهاردة."
+  },
+  {
+   "en": "matter",
+   "ar": "موضوع (أو يهم)",
+   "pos": "noun",
+   "category": "أساسيات",
+   "level": 3,
+   "example_en": "This matter is very important.",
+   "example_ar": "الموضوع ده مهم جدًا."
+  },
+  {
+   "en": "custom",
+   "ar": "عادة (تقليد)",
+   "pos": "noun",
+   "category": "أساسيات",
+   "level": 4,
+   "example_en": "It is a nice local custom.",
+   "example_ar": "دي عادة محلية حلوة."
+  },
+  {
+   "en": "multiple",
+   "ar": "متعدد (أكتر من واحد)",
+   "pos": "adjective",
+   "category": "كميات",
+   "level": 3,
+   "example_en": "I have multiple questions.",
+   "example_ar": "عندي أكتر من سؤال."
+  },
+  {
+   "en": "editor",
+   "ar": "محرر",
+   "pos": "noun",
+   "category": "شغل",
+   "level": 3,
+   "example_en": "The editor fixed my text.",
+   "example_ar": "المحرر صلّح النص بتاعي."
+  },
+  {
+   "en": "cause",
+   "ar": "سبب",
+   "pos": "noun",
+   "category": "أساسيات",
+   "level": 3,
+   "example_en": "What is the cause of this?",
+   "example_ar": "إيه سبب ده؟"
+  },
+  {
+   "en": "potential",
+   "ar": "محتمل (ممكن يبقى كويس)",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 5,
+   "example_en": "He is a potential good teacher.",
+   "example_ar": "هو ممكن يبقى مدرس شاطر."
+  },
+  {
+   "en": "focus",
+   "ar": "يركز",
+   "pos": "verb",
+   "category": "مدرسة",
+   "level": 3,
+   "example_en": "Focus on one word only.",
+   "example_ar": "ركّز على كلمة واحدة بس."
+  },
+  {
+   "en": "female",
+   "ar": "أنثى (بنت أو ست)",
+   "pos": "adjective",
+   "category": "ناس",
+   "level": 2,
+   "example_en": "The female doctor is here.",
+   "example_ar": "الدكتورة موجودة."
+  },
+  {
+   "en": "responsible",
+   "ar": "مسؤول",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 4,
+   "example_en": "He is responsible for the keys.",
+   "example_ar": "هو مسؤول عن المفاتيح."
+  },
+  {
+   "en": "primary",
+   "ar": "أساسي (رئيسي)",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 4,
+   "example_en": "This is my primary goal.",
+   "example_ar": "ده هدفي الأساسي."
+  },
+  {
+   "en": "tool",
+   "ar": "أداة",
+   "pos": "noun",
+   "category": "حاجات",
+   "level": 2,
+   "example_en": "A pen is a useful tool.",
+   "example_ar": "القلم أداة مفيدة."
+  },
+  {
+   "en": "browser",
+   "ar": "متصفح (برنامج النت)",
+   "pos": "noun",
+   "category": "تكنولوجيا",
+   "level": 3,
+   "example_en": "Open the page in your browser.",
+   "example_ar": "افتح الصفحة في المتصفح."
+  },
+  {
+   "en": "spring",
+   "ar": "الربيع",
+   "pos": "noun",
+   "category": "طبيعة",
+   "level": 2,
+   "example_en": "Flowers grow in spring.",
+   "example_ar": "الورد بيطلع في الربيع."
+  },
+  {
+   "en": "foundation",
+   "ar": "أساس (قاعدة)",
+   "pos": "noun",
+   "category": "بيت",
+   "level": 4,
+   "example_en": "Reading is the foundation of learning.",
+   "example_ar": "القراية أساس التعلم."
+  },
+  {
+   "en": "friendly",
+   "ar": "ودود (لطيف)",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "My neighbour is very friendly.",
+   "example_ar": "جاري ودود جدًا."
+  },
+  {
+   "en": "schedule",
+   "ar": "جدول مواعيد",
+   "pos": "noun",
+   "category": "وقت",
+   "level": 3,
+   "example_en": "My schedule is full today.",
+   "example_ar": "جدول مواعيدي مليان النهاردة."
+  },
+  {
+   "en": "communication",
+   "ar": "تواصل",
+   "pos": "noun",
+   "category": "لغة",
+   "level": 4,
+   "example_en": "Good communication makes work easy.",
+   "example_ar": "التواصل الكويس بيسهّل الشغل."
+  },
+  {
+   "en": "purpose",
+   "ar": "غرض (هدف)",
+   "pos": "noun",
+   "category": "أساسيات",
+   "level": 3,
+   "example_en": "What is the purpose of this visit?",
+   "example_ar": "إيه غرض الزيارة دي؟"
+  },
+  {
+   "en": "feature",
+   "ar": "خاصية (ميزة)",
+   "pos": "noun",
+   "category": "تكنولوجيا",
+   "level": 4,
+   "example_en": "This app has a nice feature.",
+   "example_ar": "التطبيق ده فيه خاصية حلوة."
+  },
+  {
+   "en": "independent",
+   "ar": "مستقل",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 4,
+   "example_en": "She is an independent learner.",
+   "example_ar": "هي متعلمة مستقلة."
+  },
+  {
+   "en": "approach",
+   "ar": "طريقة (أسلوب)",
+   "pos": "noun",
+   "category": "أساسيات",
+   "level": 4,
+   "example_en": "This approach is easier for me.",
+   "example_ar": "الطريقة دي أسهل عليّا."
+  },
+  {
+   "en": "useful",
+   "ar": "مفيد",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "This app is useful for study.",
+   "example_ar": "التطبيق ده مفيد للمذاكرة."
+  },
+  {
+   "en": "interesting",
+   "ar": "مثير للاهتمام",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "The lesson was really interesting.",
+   "example_ar": "الدرس كان مشوّق جدًا."
+  },
+  {
+   "en": "serious",
+   "ar": "جاد (جدّي)",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 3,
+   "example_en": "He asked me a serious question.",
+   "example_ar": "سألني سؤال جاد."
+  },
+  {
+   "en": "healthy",
+   "ar": "صحي",
+   "pos": "adjective",
+   "category": "جسم",
+   "level": 2,
+   "example_en": "Fruit is a healthy food.",
+   "example_ar": "الفاكهة أكل صحي."
+  },
+  {
+   "en": "famous",
+   "ar": "مشهور",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "He is a famous football player.",
+   "example_ar": "هو لاعب كورة مشهور."
+  },
+  {
+   "en": "favourite",
+   "ar": "المفضل",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "My favourite colour is green.",
+   "example_ar": "لوني المفضل أخضر."
+  },
+  {
+   "en": "prepare",
+   "ar": "يجهّز",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "I prepare my bag every night.",
+   "example_ar": "بجهّز شنطتي كل ليلة."
+  },
+  {
+   "en": "strange",
+   "ar": "غريب",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "That sound is very strange.",
+   "example_ar": "الصوت ده غريب جدًا."
+  },
+  {
+   "en": "surprise",
+   "ar": "مفاجأة",
+   "pos": "noun",
+   "category": "مشاعر",
+   "level": 2,
+   "example_en": "I have a surprise for you.",
+   "example_ar": "عندي مفاجأة ليك."
+  },
+  {
+   "en": "weak",
+   "ar": "ضعيف",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "My voice is weak today.",
+   "example_ar": "صوتي ضعيف النهاردة."
+  },
+  {
+   "en": "worry",
+   "ar": "يقلق",
+   "pos": "verb",
+   "category": "مشاعر",
+   "level": 2,
+   "example_en": "Do not worry about the test.",
+   "example_ar": "ماتقلقش من الاختبار."
+  },
+  {
+   "en": "terrible",
+   "ar": "وحش (سيء جدًا)",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 3,
+   "example_en": "The weather was terrible yesterday.",
+   "example_ar": "الجو كان وحش امبارح."
+  },
+  {
+   "en": "nervous",
+   "ar": "متوتر",
+   "pos": "adjective",
+   "category": "مشاعر",
+   "level": 2,
+   "example_en": "I feel nervous before exams.",
+   "example_ar": "بحس إني متوتر قبل الامتحانات."
+  },
+  {
+   "en": "boring",
+   "ar": "ممل",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "The film was long and boring.",
+   "example_ar": "الفيلم كان طويل وممل."
+  },
+  {
+   "en": "noisy",
+   "ar": "دوشة (فيه صوت عالي)",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "This street is very noisy.",
+   "example_ar": "الشارع ده فيه دوشة كبيرة."
+  },
+  {
+   "en": "clever",
+   "ar": "شاطر (ذكي)",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "She is a clever student.",
+   "example_ar": "هي طالبة شاطرة."
+  },
+  {
+   "en": "crowded",
+   "ar": "زحمة",
+   "pos": "adjective",
+   "category": "أماكن",
+   "level": 2,
+   "example_en": "The bus is very crowded now.",
+   "example_ar": "الأتوبيس زحمة جدًا دلوقتي."
+  },
+  {
+   "en": "hurry",
+   "ar": "يستعجل",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "We must hurry to the bus.",
+   "example_ar": "لازم نستعجل على الأتوبيس."
+  }
+ ]
+}

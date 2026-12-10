@@ -1,0 +1,155 @@
+{
+ "day": 29,
+ "stage": 5,
+ "title_ar": "في المطعم: أطلب كشري",
+ "goals_ar": [
+  "تراجع المرحلة الرابعة",
+  "تطلب أكل وتدفع في مطعم"
+ ],
+ "vocab": [
+  {
+   "en": "menu",
+   "ar": "منيو",
+   "example_en": "Can I see the menu?",
+   "example_ar": "ممكن أشوف المنيو؟"
+  },
+  {
+   "en": "order",
+   "ar": "يطلب",
+   "example_en": "I want to order koshary.",
+   "example_ar": "عاوز أطلب كشري."
+  },
+  {
+   "en": "waiter",
+   "ar": "جرسون",
+   "example_en": "The waiter is kind.",
+   "example_ar": "الجرسون طيب."
+  },
+  {
+   "en": "bill",
+   "ar": "الحساب",
+   "example_en": "Can I have the bill?",
+   "example_ar": "ممكن الحساب؟"
+  },
+  {
+   "en": "large",
+   "ar": "كبير",
+   "example_en": "A large koshary, please.",
+   "example_ar": "كشري كبير لو سمحت."
+  },
+  {
+   "en": "small",
+   "ar": "صغير",
+   "example_en": "A small juice, please.",
+   "example_ar": "عصير صغير لو سمحت."
+  },
+  {
+   "en": "spicy",
+   "ar": "حار",
+   "example_en": "Is it spicy?",
+   "example_ar": "هو حار؟"
+  },
+  {
+   "en": "drink",
+   "ar": "مشروب",
+   "example_en": "What drink do you want?",
+   "example_ar": "عاوز تشرب إيه؟"
+  },
+  {
+   "en": "table for two",
+   "ar": "ترابيزة لاتنين",
+   "example_en": "A table for two, please.",
+   "example_ar": "ترابيزة لاتنين لو سمحت."
+  },
+  {
+   "en": "delicious",
+   "ar": "طعمه حلو",
+   "example_en": "It is delicious.",
+   "example_ar": "طعمه حلو."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "I would like + حاجة بتطلب بيها بأدب في المطعم.",
+  "why_ar": "عشان تطلب أكل من غير ما تتلخبط.",
+  "structure": "I would like + حاجة",
+  "positive": "I would like a large koshary.",
+  "negative": "I would not like it spicy.",
+  "question": "Can I have the bill, please?",
+  "common_mistake_ar": "متقولش I want koshary بس. I would like ألطف."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "Welcome! A table for how many?",
+   "ar": "أهلا! ترابيزة لكام؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "A table for two, please.",
+   "ar": "ترابيزة لاتنين لو سمحت."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "What would you like?",
+   "ar": "تحب تطلب إيه؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I would like a large koshary and a small juice.",
+   "ar": "أطلب كشري كبير وعصير صغير."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Anything else?",
+   "ar": "أي حاجة تانية؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "No, thank you. Can I have the bill, please?",
+   "ar": "لأ شكرا. ممكن الحساب؟"
+  }
+ ],
+ "tasks_ar": [
+  "اتدرب على طلب أكل بـ I would like 3 مرات",
+  "اسأل Is it spicy? عن 3 أكلات",
+  "راجع Let's وWould you like"
+ ],
+ "quiz": [
+  {
+   "q_ar": "إزاي تطلب الحساب؟",
+   "options": [
+    "Can I have the bill, please?",
+    "Bill me.",
+    "Give bill."
+   ],
+   "answer": "Can I have the bill, please?"
+  },
+  {
+   "q_ar": "معنى delicious؟",
+   "options": [
+    "طعمه حلو",
+    "حار",
+    "كبير"
+   ],
+   "answer": "طعمه حلو"
+  },
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "I would like a large koshary.",
+    "I would likes a large koshary.",
+    "I like would koshary."
+   ],
+   "answer": "I would like a large koshary."
+  },
+  {
+   "q_ar": "معنى waiter؟",
+   "options": [
+    "جرسون",
+    "منيو",
+    "حساب"
+   ],
+   "answer": "جرسون"
+  }
+ ]
+}

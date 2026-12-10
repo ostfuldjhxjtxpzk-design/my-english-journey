@@ -1,0 +1,155 @@
+{
+ "day": 51,
+ "stage": 7,
+ "title_ar": "الأحسن والأكتر: superlative",
+ "goals_ar": [
+  "تراجع if + will",
+  "تقول أحسن واحد وأسوأ واحد"
+ ],
+ "vocab": [
+  {
+   "en": "the best",
+   "ar": "الأحسن",
+   "example_en": "He is the best player.",
+   "example_ar": "هو أحسن لاعب."
+  },
+  {
+   "en": "the worst",
+   "ar": "الأسوأ",
+   "example_en": "This is the worst game.",
+   "example_ar": "دي أسوأ لعبة."
+  },
+  {
+   "en": "the biggest",
+   "ar": "الأكبر",
+   "example_en": "It is the biggest shop.",
+   "example_ar": "ده أكبر محل."
+  },
+  {
+   "en": "the fastest",
+   "ar": "الأسرع",
+   "example_en": "He is the fastest runner.",
+   "example_ar": "هو أسرع جري."
+  },
+  {
+   "en": "the most",
+   "ar": "الأكتر",
+   "example_en": "This is the most popular game.",
+   "example_ar": "دي أشهر لعبة."
+  },
+  {
+   "en": "popular",
+   "ar": "مشهور",
+   "example_en": "It is a popular game.",
+   "example_ar": "لعبة مشهورة."
+  },
+  {
+   "en": "player",
+   "ar": "لاعب",
+   "example_en": "He is a good player.",
+   "example_ar": "هو لاعب كويس."
+  },
+  {
+   "en": "league",
+   "ar": "دوري",
+   "example_en": "This is a big league.",
+   "example_ar": "ده دوري كبير."
+  },
+  {
+   "en": "champion",
+   "ar": "بطل",
+   "example_en": "He is the champion.",
+   "example_ar": "هو البطل."
+  },
+  {
+   "en": "rival",
+   "ar": "منافس",
+   "example_en": "He is my rival.",
+   "example_ar": "هو منافسي."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "the + صفة + est للصفات القصيرة، the most + صفة للطويلة.",
+  "why_ar": "عشان تحدد الأحسن أو الأسوأ.",
+  "structure": "the + صفة + est / the most + صفة",
+  "positive": "He is the best player.",
+  "negative": "He is not the fastest.",
+  "question": "Who is the best player?",
+  "common_mistake_ar": "متنساش the: He is the best، مش He is best."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "Who is the best chess player you know?",
+   "ar": "مين أحسن لاعب شطرنج تعرفه؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "My friend Omar is the best.",
+   "ar": "صاحبي عمر هو الأحسن."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Is he the fastest?",
+   "ar": "هو الأسرع؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "No, but he is the most careful.",
+   "ar": "لأ، بس هو الأكتر حرصا."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "And what is the most popular game in Egypt?",
+   "ar": "وإيه أشهر لعبة في مصر؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Football is the most popular.",
+   "ar": "الكورة هي الأشهر."
+  }
+ ],
+ "tasks_ar": [
+  "قول 5 جمل بـ the + est",
+  "اسأل Who is the best ...?",
+  "راجع المقارنة من يوم 20"
+ ],
+ "quiz": [
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "the best player",
+    "best the player",
+    "the most good player"
+   ],
+   "answer": "the best player"
+  },
+  {
+   "q_ar": "معنى the worst؟",
+   "options": [
+    "الأسوأ",
+    "الأحسن",
+    "الأكبر"
+   ],
+   "answer": "الأسوأ"
+  },
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "the most popular",
+    "the popularest",
+    "most the popular"
+   ],
+   "answer": "the most popular"
+  },
+  {
+   "q_ar": "معنى champion؟",
+   "options": [
+    "بطل",
+    "لاعب",
+    "فريق"
+   ],
+   "answer": "بطل"
+  }
+ ]
+}

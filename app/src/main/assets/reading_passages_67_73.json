@@ -1,0 +1,163 @@
+{
+ "67": {
+  "text": "Sara said that she was busy. Omar told me that he did not know. He suggested a walk. I promised to call him.",
+  "questions": [
+   {
+    "q_en": "What did Sara say?",
+    "options": [
+     "She was busy",
+     "She was sick",
+     "She was late"
+    ],
+    "answer": "She was busy"
+   },
+   {
+    "q_en": "What did Omar suggest?",
+    "options": [
+     "A walk",
+     "A game",
+     "A book"
+    ],
+    "answer": "A walk"
+   }
+  ]
+ },
+ "68": {
+  "text": "The teacher asked where I lived. He asked whether I had a phone. I was unsure, so I asked him to clarify.",
+  "questions": [
+   {
+    "q_en": "What did the teacher ask?",
+    "options": [
+     "Where I lived",
+     "What I ate",
+     "Why I was late"
+    ],
+    "answer": "Where I lived"
+   },
+   {
+    "q_en": "Why did he ask to clarify?",
+    "options": [
+     "He was unsure",
+     "He was happy",
+     "He was late"
+    ],
+    "answer": "He was unsure"
+   }
+  ]
+ },
+ "69": {
+  "text": "My mother reminded me to study. My friend encouraged me to try. She told me not to be late. They allowed me to enter.",
+  "questions": [
+   {
+    "q_en": "Who reminded him to study?",
+    "options": [
+     "His mother",
+     "His friend",
+     "His teacher"
+    ],
+    "answer": "His mother"
+   },
+   {
+    "q_en": "What did she tell him?",
+    "options": [
+     "Not to be late",
+     "To buy bread",
+     "To sleep"
+    ],
+    "answer": "Not to be late"
+   }
+  ]
+ },
+ "70": {
+  "text": "I enjoy reading. I decided to study more. I keep practicing. I cannot afford a new phone.",
+  "questions": [
+   {
+    "q_en": "What does he enjoy?",
+    "options": [
+     "Reading",
+     "Playing",
+     "Games"
+    ],
+    "answer": "Reading"
+   },
+   {
+    "q_en": "What did he decide?",
+    "options": [
+     "To study more",
+     "To sleep",
+     "To travel"
+    ],
+    "answer": "To study more"
+   }
+  ]
+ },
+ "71": {
+  "text": "I wish I had more time. Unfortunately, I am always busy. I am lucky, I have good friends. I dream big.",
+  "questions": [
+   {
+    "q_en": "What does he wish for?",
+    "options": [
+     "More time",
+     "A car",
+     "A house"
+    ],
+    "answer": "More time"
+   },
+   {
+    "q_en": "Why is he lucky?",
+    "options": [
+     "He has good friends",
+     "He has a car",
+     "He is rich"
+    ],
+    "answer": "He has good friends"
+   }
+  ]
+ },
+ "72": {
+  "text": "I did not study, so I failed. If I had studied, I would have passed. I should have started earlier. It was a lesson for me.",
+  "questions": [
+   {
+    "q_en": "Why did he fail?",
+    "options": [
+     "He did not study",
+     "He was sick",
+     "He was late"
+    ],
+    "answer": "He did not study"
+   },
+   {
+    "q_en": "What should he have done?",
+    "options": [
+     "Started earlier",
+     "Slept more",
+     "Played"
+    ],
+    "answer": "Started earlier"
+   }
+  ]
+ },
+ "73": {
+  "text": "Overall, I made steady progress. I told my friend that I was happy. I wish I had started earlier. I will keep going.",
+  "questions": [
+   {
+    "q_en": "How was his progress?",
+    "options": [
+     "Steady",
+     "Slow",
+     "None"
+    ],
+    "answer": "Steady"
+   },
+   {
+    "q_en": "What does he wish?",
+    "options": [
+     "He had started earlier",
+     "He had a car",
+     "He was rich"
+    ],
+    "answer": "He had started earlier"
+   }
+  ]
+ }
+}

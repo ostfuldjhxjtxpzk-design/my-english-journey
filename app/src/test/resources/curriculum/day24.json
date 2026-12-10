@@ -1,0 +1,155 @@
+{
+ "day": 24,
+ "stage": 4,
+ "title_ar": "تعالى نلعب: اقتراحات ودعوات",
+ "goals_ar": [
+  "تراجع because وso",
+  "تقترح وتقبل وترفض بأدب"
+ ],
+ "vocab": [
+  {
+   "en": "let's",
+   "ar": "تعالى نـ",
+   "example_en": "Let's play chess.",
+   "example_ar": "تعالى نلعب شطرنج."
+  },
+  {
+   "en": "why don't we",
+   "ar": "إيه رأيك نـ",
+   "example_en": "Why don't we watch a match?",
+   "example_ar": "إيه رأيك نتفرج على ماتش؟"
+  },
+  {
+   "en": "would like",
+   "ar": "يحب (بأدب)",
+   "example_en": "I would like some tea.",
+   "example_ar": "أحب شاي لو سمحت."
+  },
+  {
+   "en": "invite",
+   "ar": "يدعو",
+   "example_en": "I invite my friend.",
+   "example_ar": "بعزم صاحبي."
+  },
+  {
+   "en": "join",
+   "ar": "ينضم",
+   "example_en": "Can I join you?",
+   "example_ar": "ممكن أنضم ليكم؟"
+  },
+  {
+   "en": "sure",
+   "ar": "أكيد",
+   "example_en": "Sure, let's go.",
+   "example_ar": "أكيد، يلا بينا."
+  },
+  {
+   "en": "sorry",
+   "ar": "آسف",
+   "example_en": "Sorry, I am busy.",
+   "example_ar": "آسف، أنا مشغول."
+  },
+  {
+   "en": "maybe later",
+   "ar": "يمكن بعدين",
+   "example_en": "Maybe later.",
+   "example_ar": "يمكن بعدين."
+  },
+  {
+   "en": "come",
+   "ar": "يجي",
+   "example_en": "Can you come?",
+   "example_ar": "تقدر تيجي؟"
+  },
+  {
+   "en": "together",
+   "ar": "مع بعض",
+   "example_en": "Let's study together.",
+   "example_ar": "تعالى نذاكر مع بعض."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "Let's + فعل بتقترح بيها حاجة مع بعض. Would you like + حاجة بتعرض بيها بأدب.",
+  "why_ar": "عشان تعزم وتتفق مع صحابك.",
+  "structure": "Let's + فعل / Would you like + حاجة؟",
+  "positive": "Let's play chess.",
+  "negative": "Let's not play now.",
+  "question": "Would you like some tea?",
+  "common_mistake_ar": "متقولش Let's to play. بنقول Let's play."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "Mahmoud, let's play FIFA tonight.",
+   "ar": "يا محمود، تعالى نلعب فيفا الليلة."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Sorry, I am busy tonight.",
+   "ar": "آسف، مشغول الليلة."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Why don't we play tomorrow?",
+   "ar": "إيه رأيك نلعب بكرة؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Sure! Let's play at five.",
+   "ar": "أكيد! نلعب الساعة خمسة."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Would you like some tea?",
+   "ar": "تحب شاي؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Yes, please.",
+   "ar": "أيوه، لو سمحت."
+  }
+ ],
+ "tasks_ar": [
+  "اقترح 3 حاجات بـ Let's",
+  "اعزم حد بـ Would you like ...?",
+  "اتدرب على قبول بـ Sure ورفض بـ Sorry, I am busy"
+ ],
+ "quiz": [
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "Let's play chess.",
+    "Let's to play chess.",
+    "Let's plays chess."
+   ],
+   "answer": "Let's play chess."
+  },
+  {
+   "q_ar": "معنى sure؟",
+   "options": [
+    "أكيد",
+    "آسف",
+    "يمكن"
+   ],
+   "answer": "أكيد"
+  },
+  {
+   "q_ar": "إزاي تعرض شاي بأدب؟",
+   "options": [
+    "Would you like some tea?",
+    "You want tea?",
+    "Tea you like?"
+   ],
+   "answer": "Would you like some tea?"
+  },
+  {
+   "q_ar": "معنى together؟",
+   "options": [
+    "مع بعض",
+    "لوحدي",
+    "بعدين"
+   ],
+   "answer": "مع بعض"
+  }
+ ]
+}

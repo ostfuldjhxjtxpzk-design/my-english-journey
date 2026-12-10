@@ -1,0 +1,155 @@
+{
+ "day": 53,
+ "stage": 7,
+ "title_ar": "زمان كنت: used to",
+ "goals_ar": [
+  "تراجع أيام 46 لـ 52",
+  "تحكي عادات كانت زمان وبطلت"
+ ],
+ "vocab": [
+  {
+   "en": "used to",
+   "ar": "كنت (عادة قديمة)",
+   "example_en": "I used to play every day.",
+   "example_ar": "كنت بلعب كل يوم."
+  },
+  {
+   "en": "childhood",
+   "ar": "طفولة",
+   "example_en": "I loved my childhood.",
+   "example_ar": "حبيت طفولتي."
+  },
+  {
+   "en": "remember",
+   "ar": "يفتكر",
+   "example_en": "I remember my old school.",
+   "example_ar": "بفتكر مدرستي القديمة."
+  },
+  {
+   "en": "neighborhood",
+   "ar": "حي",
+   "example_en": "My neighborhood was quiet.",
+   "example_ar": "حينا كان هادي."
+  },
+  {
+   "en": "grow up",
+   "ar": "يكبر",
+   "example_en": "I grew up in Fayoum.",
+   "example_ar": "كبرت في الفيوم."
+  },
+  {
+   "en": "toy car",
+   "ar": "عربية لعبة",
+   "example_en": "I had a toy car.",
+   "example_ar": "كان عندي عربية لعبة."
+  },
+  {
+   "en": "playground",
+   "ar": "ملعب أطفال",
+   "example_en": "We played in the playground.",
+   "example_ar": "كنا بنلعب في الملعب."
+  },
+  {
+   "en": "different",
+   "ar": "مختلف",
+   "example_en": "Life was different.",
+   "example_ar": "الحياة كانت مختلفة."
+  },
+  {
+   "en": "miss",
+   "ar": "يوحشه",
+   "example_en": "I miss those days.",
+   "example_ar": "الأيام دي واحشاني."
+  },
+  {
+   "en": "yard",
+   "ar": "فناء",
+   "example_en": "We played in the yard.",
+   "example_ar": "كنا بنلعب في الفناء."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "used to + فعل لحاجة كنت بتعملها زمان ومبقتش.",
+  "why_ar": "عشان تحكي عاداتك القديمة.",
+  "structure": "I used to + فعل",
+  "positive": "I used to play football every day.",
+  "negative": "I did not use to wake up early.",
+  "question": "Did you use to play chess?",
+  "common_mistake_ar": "في النفي والسؤال بنقول use to من غير d."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "What did you use to do when you were a child?",
+   "ar": "كنت بتعمل إيه وإنت صغير؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I used to play football in the street.",
+   "ar": "كنت بلعب كورة في الشارع."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Did you use to play chess?",
+   "ar": "كنت بتلعب شطرنج؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "No, I did not. I learned it later.",
+   "ar": "لأ. اتعلمته بعدين."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Do you miss those days?",
+   "ar": "واحشتك الأيام دي؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Yes, I miss my old neighborhood.",
+   "ar": "أيوه، واحشني حينا القديم."
+  }
+ ],
+ "tasks_ar": [
+  "اكتب 5 جمل بـ I used to عن طفولتك",
+  "اسأل Did you use to ...?",
+  "راجع الماضي البسيط"
+ ],
+ "quiz": [
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "I used to play.",
+    "I use to played.",
+    "I used to played."
+   ],
+   "answer": "I used to play."
+  },
+  {
+   "q_ar": "معنى childhood؟",
+   "options": [
+    "طفولة",
+    "حي",
+    "ملعب"
+   ],
+   "answer": "طفولة"
+  },
+  {
+   "q_ar": "نفي I used to wake up early؟",
+   "options": [
+    "I did not use to wake up early.",
+    "I did not used to wake up early.",
+    "I not used to wake up early."
+   ],
+   "answer": "I did not use to wake up early."
+  },
+  {
+   "q_ar": "معنى miss؟",
+   "options": [
+    "يوحشه",
+    "يفتكر",
+    "يكبر"
+   ],
+   "answer": "يوحشه"
+  }
+ ]
+}

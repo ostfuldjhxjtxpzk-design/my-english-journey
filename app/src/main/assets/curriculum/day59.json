@@ -1,0 +1,155 @@
+{
+ "day": 59,
+ "stage": 7,
+ "title_ar": "بحب أعمل وعاوز أعمل: ing وto",
+ "goals_ar": [
+  "تراجع for وsince",
+  "تفرق بين enjoy + ing وwant + to"
+ ],
+ "vocab": [
+  {
+   "en": "love",
+   "ar": "يحب أوي",
+   "example_en": "I love playing chess.",
+   "example_ar": "بحب لعب الشطرنج أوي."
+  },
+  {
+   "en": "avoid",
+   "ar": "يتجنب",
+   "example_en": "I avoid wasting time.",
+   "example_ar": "بتجنب إضاعة الوقت."
+  },
+  {
+   "en": "delay",
+   "ar": "يأجل",
+   "example_en": "I delay playing.",
+   "example_ar": "بأجل اللعب."
+  },
+  {
+   "en": "keep",
+   "ar": "يفضل",
+   "example_en": "Keep practicing.",
+   "example_ar": "كمّل تدريب."
+  },
+  {
+   "en": "decide",
+   "ar": "يقرر",
+   "example_en": "I decide to study.",
+   "example_ar": "بقرر أذاكر."
+  },
+  {
+   "en": "hope",
+   "ar": "يتمنى",
+   "example_en": "I hope to speak well.",
+   "example_ar": "أتمنى أتكلم كويس."
+  },
+  {
+   "en": "intend",
+   "ar": "ينوي",
+   "example_en": "I intend to start soon.",
+   "example_ar": "أنوي أبدأ قريب."
+  },
+  {
+   "en": "prefer",
+   "ar": "يفضّل",
+   "example_en": "I prefer tea to coffee.",
+   "example_ar": "بفضّل الشاي على القهوة."
+  },
+  {
+   "en": "mind",
+   "ar": "يتضايق",
+   "example_en": "Do you mind waiting?",
+   "example_ar": "هتتضايق لو استنيت؟"
+  },
+  {
+   "en": "quit",
+   "ar": "يبطل",
+   "example_en": "I quit playing late.",
+   "example_ar": "بطلت ألعب متأخر."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "بعد enjoy وavoid وfinish وkeep بنستخدم فعل + ing. وبعد want وdecide وhope وplan بنستخدم to + فعل.",
+  "why_ar": "عشان تختار الشكل الصح بعد الأفعال.",
+  "structure": "enjoy + ing / want + to + فعل",
+  "positive": "I enjoy playing chess.",
+  "negative": "I do not want to play.",
+  "question": "Do you enjoy studying?",
+  "common_mistake_ar": "متقولش I enjoy to play. بنقول I enjoy playing."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "What do you enjoy doing?",
+   "ar": "بتستمتع بإيه؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I enjoy playing chess and making videos.",
+   "ar": "بستمتع بلعب الشطرنج وعمل الفيديوهات."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "What do you plan to do next?",
+   "ar": "بتخطط تعمل إيه بعد كده؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I plan to learn English well.",
+   "ar": "بخطط أتعلم إنجليزي كويس."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Do you avoid wasting time?",
+   "ar": "بتتجنب إضاعة الوقت؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Yes, I keep practicing every day.",
+   "ar": "أيوه، بكمل تدريب كل يوم."
+  }
+ ],
+ "tasks_ar": [
+  "اكتب 3 جمل بـ enjoy + ing و3 بـ plan/want + to",
+  "اسأل What do you enjoy doing?",
+  "راجع want to من يوم 14"
+ ],
+ "quiz": [
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "I enjoy playing.",
+    "I enjoy to play.",
+    "I enjoy played."
+   ],
+   "answer": "I enjoy playing."
+  },
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "I plan to start.",
+    "I plan starting to.",
+    "I plan start."
+   ],
+   "answer": "I plan to start."
+  },
+  {
+   "q_ar": "معنى avoid؟",
+   "options": [
+    "يتجنب",
+    "يقرر",
+    "يتمنى"
+   ],
+   "answer": "يتجنب"
+  },
+  {
+   "q_ar": "معنى prefer؟",
+   "options": [
+    "يفضّل",
+    "يبطل",
+    "يخطط"
+   ],
+   "answer": "يفضّل"
+  }
+ ]
+}

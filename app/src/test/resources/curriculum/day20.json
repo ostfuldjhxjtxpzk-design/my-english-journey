@@ -1,0 +1,155 @@
+{
+ "day": 20,
+ "stage": 3,
+ "title_ar": "أكبر وأحسن: المقارنة",
+ "goals_ar": [
+  "تراجع some وany",
+  "تقارن بين حاجتين بـ er وmore"
+ ],
+ "vocab": [
+  {
+   "en": "bigger",
+   "ar": "أكبر",
+   "example_en": "This phone is bigger.",
+   "example_ar": "الموبايل ده أكبر."
+  },
+  {
+   "en": "smaller",
+   "ar": "أصغر",
+   "example_en": "My room is smaller.",
+   "example_ar": "أوضتي أصغر."
+  },
+  {
+   "en": "faster",
+   "ar": "أسرع",
+   "example_en": "The microbus is faster.",
+   "example_ar": "الميكروباص أسرع."
+  },
+  {
+   "en": "better",
+   "ar": "أحسن",
+   "example_en": "FIFA is better today.",
+   "example_ar": "فيفا أحسن النهارده."
+  },
+  {
+   "en": "cheaper",
+   "ar": "أرخص",
+   "example_en": "This shop is cheaper.",
+   "example_ar": "المحل ده أرخص."
+  },
+  {
+   "en": "easier",
+   "ar": "أسهل",
+   "example_en": "Chess is easier for me.",
+   "example_ar": "الشطرنج أسهل عليا."
+  },
+  {
+   "en": "harder",
+   "ar": "أصعب",
+   "example_en": "English is harder.",
+   "example_ar": "الإنجليزي أصعب."
+  },
+  {
+   "en": "more expensive",
+   "ar": "أغلى",
+   "example_en": "This phone is more expensive.",
+   "example_ar": "الموبايل ده أغلى."
+  },
+  {
+   "en": "than",
+   "ar": "من",
+   "example_en": "He is taller than me.",
+   "example_ar": "هو أطول مني."
+  },
+  {
+   "en": "same",
+   "ar": "نفس",
+   "example_en": "We have the same phone.",
+   "example_ar": "عندنا نفس الموبايل."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "للمقارنة بنضيف er للصفة القصيرة، وmore للصفة الطويلة، وبعدها than.",
+  "why_ar": "عشان تقارن بين حاجتين وتختار.",
+  "structure": "صفة + er + than / more + صفة + than",
+  "positive": "This phone is bigger than that phone.",
+  "negative": "This phone is not cheaper than that phone.",
+  "question": "Is this shop cheaper than that shop?",
+  "common_mistake_ar": "متقولش more bigger. الصح bigger لوحدها."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "Which phone is better, Mahmoud?",
+   "ar": "أي موبايل أحسن يا محمود؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "This phone is better than that phone.",
+   "ar": "الموبايل ده أحسن من ده."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Is it more expensive?",
+   "ar": "هو أغلى؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Yes, it is more expensive.",
+   "ar": "أيوه، أغلى."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Is chess easier than FIFA?",
+   "ar": "الشطرنج أسهل من فيفا؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "No, chess is harder for me.",
+   "ar": "لأ، الشطرنج أصعب عليا."
+  }
+ ],
+ "tasks_ar": [
+  "قارن بين 5 حاجات بتستخدمها بـ er أو more",
+  "اسأل Which is cheaper?",
+  "راجع some وany"
+ ],
+ "quiz": [
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "bigger than",
+    "more bigger than",
+    "big than"
+   ],
+   "answer": "bigger than"
+  },
+  {
+   "q_ar": "معنى cheaper؟",
+   "options": [
+    "أرخص",
+    "أغلى",
+    "أكبر"
+   ],
+   "answer": "أرخص"
+  },
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "more expensive than",
+    "expensiver than",
+    "more expensive from"
+   ],
+   "answer": "more expensive than"
+  },
+  {
+   "q_ar": "معنى than؟",
+   "options": [
+    "من (في المقارنة)",
+    "مع",
+    "في"
+   ],
+   "answer": "من (في المقارنة)"
+  }
+ ]
+}

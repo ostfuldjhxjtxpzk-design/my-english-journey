@@ -1,0 +1,155 @@
+{
+ "day": 40,
+ "stage": 6,
+ "title_ar": "تحدي 5: هواياتي، الشطرنج وفيفا",
+ "goals_ar": [
+  "تراجع وصف المدينة",
+  "تحكي عن هوايتك وتبرر رأيك"
+ ],
+ "vocab": [
+  {
+   "en": "coach",
+   "ar": "مدرب",
+   "example_en": "My coach is good.",
+   "example_ar": "مدربي كويس."
+  },
+  {
+   "en": "strategy",
+   "ar": "استراتيجية",
+   "example_en": "Chess needs strategy.",
+   "example_ar": "الشطرنج محتاج استراتيجية."
+  },
+  {
+   "en": "move",
+   "ar": "نقلة",
+   "example_en": "I made a good move.",
+   "example_ar": "عملت نقلة كويسة."
+  },
+  {
+   "en": "team",
+   "ar": "فريق",
+   "example_en": "I choose a strong team.",
+   "example_ar": "بختار فريق قوي."
+  },
+  {
+   "en": "score",
+   "ar": "يسجل",
+   "example_en": "I scored two goals.",
+   "example_ar": "سجلت هدفين."
+  },
+  {
+   "en": "practice",
+   "ar": "يتدرب",
+   "example_en": "I practice every day.",
+   "example_ar": "بتدرب كل يوم."
+  },
+  {
+   "en": "improve",
+   "ar": "يتحسن",
+   "example_en": "I want to improve.",
+   "example_ar": "عاوز أتحسن."
+  },
+  {
+   "en": "online",
+   "ar": "أونلاين",
+   "example_en": "I play online.",
+   "example_ar": "بلعب أونلاين."
+  },
+  {
+   "en": "tournament",
+   "ar": "بطولة",
+   "example_en": "I play in a tournament.",
+   "example_ar": "بلعب في بطولة."
+  },
+  {
+   "en": "enjoy",
+   "ar": "يستمتع",
+   "example_en": "I enjoy playing chess.",
+   "example_ar": "بستمتع بلعب الشطرنج."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "I enjoy + فعل + ing. وbecause بتشرح السبب.",
+  "why_ar": "عشان تتكلم عن اللي بتحبه وتشرح ليه.",
+  "structure": "I enjoy + فعل + ing",
+  "positive": "I enjoy playing chess.",
+  "negative": "I do not enjoy losing.",
+  "question": "Do you enjoy playing FIFA?",
+  "common_mistake_ar": "متقولش I enjoy play. بنقول I enjoy playing."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "Challenge: tell me about your hobbies.",
+   "ar": "تحدي: احكيلي عن هواياتك."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I enjoy playing chess because it needs strategy.",
+   "ar": "بستمتع بلعب الشطرنج لأنه محتاج استراتيجية."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I also play FIFA with my friends.",
+   "ar": "وبلعب فيفا مع صحابي كمان."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I practice every day, and I want to improve.",
+   "ar": "بتدرب كل يوم وعاوز أتحسن."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Last week I played in an online tournament.",
+   "ar": "الأسبوع اللي فات لعبت في بطولة أونلاين."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Wow, nice!",
+   "ar": "واو، حلو!"
+  }
+ ],
+ "tasks_ar": [
+  "احكي عن هوايتك 6 جمل",
+  "استخدم I enjoy + ing 3 مرات",
+  "راجع because وso"
+ ],
+ "quiz": [
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "I enjoy playing chess.",
+    "I enjoy play chess.",
+    "I enjoy to playing chess."
+   ],
+   "answer": "I enjoy playing chess."
+  },
+  {
+   "q_ar": "معنى practice؟",
+   "options": [
+    "يتدرب",
+    "يكسب",
+    "يخسر"
+   ],
+   "answer": "يتدرب"
+  },
+  {
+   "q_ar": "معنى tournament؟",
+   "options": [
+    "بطولة",
+    "فريق",
+    "نقلة"
+   ],
+   "answer": "بطولة"
+  },
+  {
+   "q_ar": "معنى improve؟",
+   "options": [
+    "يتحسن",
+    "يلعب",
+    "يسجل"
+   ],
+   "answer": "يتحسن"
+  }
+ ]
+}

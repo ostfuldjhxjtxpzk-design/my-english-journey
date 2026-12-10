@@ -1,0 +1,155 @@
+{
+ "day": 18,
+ "stage": 3,
+ "title_ar": "رحت وأكلت: أفعال شاذة في الماضي",
+ "goals_ar": [
+  "تراجع الماضي بـ ed",
+  "تتعلم أشهر الأفعال الشاذة"
+ ],
+ "vocab": [
+  {
+   "en": "went",
+   "ar": "راح",
+   "example_en": "I went to the shop.",
+   "example_ar": "رحت المحل."
+  },
+  {
+   "en": "ate",
+   "ar": "أكل",
+   "example_en": "I ate koshary.",
+   "example_ar": "أكلت كشري."
+  },
+  {
+   "en": "saw",
+   "ar": "شاف",
+   "example_en": "I saw my friend.",
+   "example_ar": "شفت صاحبي."
+  },
+  {
+   "en": "had",
+   "ar": "كان عنده",
+   "example_en": "I had a phone.",
+   "example_ar": "كان عندي موبايل."
+  },
+  {
+   "en": "got",
+   "ar": "جاب / وصل",
+   "example_en": "I got a new phone.",
+   "example_ar": "جبت موبايل جديد."
+  },
+  {
+   "en": "came",
+   "ar": "جه",
+   "example_en": "He came late.",
+   "example_ar": "هو جه متأخر."
+  },
+  {
+   "en": "took",
+   "ar": "خد",
+   "example_en": "I took the microbus.",
+   "example_ar": "ركبت الميكروباص."
+  },
+  {
+   "en": "made",
+   "ar": "عمل",
+   "example_en": "I made a video.",
+   "example_ar": "عملت فيديو."
+  },
+  {
+   "en": "bought",
+   "ar": "اشترى",
+   "example_en": "I bought bread.",
+   "example_ar": "اشتريت عيش."
+  },
+  {
+   "en": "slept",
+   "ar": "نام",
+   "example_en": "I slept at ten.",
+   "example_ar": "نمت الساعة عشرة."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "فيه أفعال ماضيها مش بـ ed، بنحفظها. زي go وwent، eat وate.",
+  "why_ar": "عشان تحكي أشهر الأفعال اللي بنستخدمها كل يوم.",
+  "structure": "فاعل + فعل ماضي شاذ",
+  "positive": "I went to the shop.",
+  "negative": "I did not go to the shop.",
+  "question": "Did you go to the shop?",
+  "common_mistake_ar": "متقولش I goed. الصح I went."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "Mahmoud, where did you go yesterday?",
+   "ar": "رحت فين امبارح يا محمود؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I went to a koshary shop.",
+   "ar": "رحت محل كشري."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "What did you eat?",
+   "ar": "أكلت إيه؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I ate koshary and drank tea.",
+   "ar": "أكلت كشري وشربت شاي."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Did you take the microbus?",
+   "ar": "ركبت الميكروباص؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Yes, I took the microbus and came home late.",
+   "ar": "أيوه، وجيت البيت متأخر."
+  }
+ ],
+ "tasks_ar": [
+  "احفظ 10 أفعال شاذة من اليوم وقول جملة لكل واحد",
+  "اسأل Where did you go yesterday?",
+  "راجع أفعال ed من اليوم السابق"
+ ],
+ "quiz": [
+  {
+   "q_ar": "ماضي go؟",
+   "options": [
+    "went",
+    "goed",
+    "gone"
+   ],
+   "answer": "went"
+  },
+  {
+   "q_ar": "ماضي eat؟",
+   "options": [
+    "ate",
+    "eated",
+    "eaten"
+   ],
+   "answer": "ate"
+  },
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "I saw my friend.",
+    "I seed my friend.",
+    "I did saw my friend."
+   ],
+   "answer": "I saw my friend."
+  },
+  {
+   "q_ar": "ماضي make؟",
+   "options": [
+    "made",
+    "maked",
+    "making"
+   ],
+   "answer": "made"
+  }
+ ]
+}

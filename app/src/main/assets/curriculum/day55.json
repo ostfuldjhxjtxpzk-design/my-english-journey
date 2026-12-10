@@ -1,0 +1,155 @@
+{
+ "day": 55,
+ "stage": 7,
+ "title_ar": "قال إن: الكلام الغير مباشر",
+ "goals_ar": [
+  "تراجع who وthat",
+  "تنقل كلام حد بـ said that"
+ ],
+ "vocab": [
+  {
+   "en": "said",
+   "ar": "قال",
+   "example_en": "He said he was tired.",
+   "example_ar": "قال إنه تعبان."
+  },
+  {
+   "en": "told",
+   "ar": "قال لـ",
+   "example_en": "He told me he was busy.",
+   "example_ar": "قالي إنه مشغول."
+  },
+  {
+   "en": "ask",
+   "ar": "يسأل",
+   "example_en": "He asked me where I live.",
+   "example_ar": "سألني ساكن فين."
+  },
+  {
+   "en": "statement",
+   "ar": "تصريح",
+   "example_en": "This statement is clear.",
+   "example_ar": "التصريح ده واضح."
+  },
+  {
+   "en": "comment",
+   "ar": "تعليق",
+   "example_en": "He wrote a comment.",
+   "example_ar": "كتب تعليق."
+  },
+  {
+   "en": "exactly",
+   "ar": "بالظبط",
+   "example_en": "He said it exactly.",
+   "example_ar": "قالها بالظبط."
+  },
+  {
+   "en": "meaning",
+   "ar": "معنى",
+   "example_en": "I understand the meaning.",
+   "example_ar": "فاهم المعنى."
+  },
+  {
+   "en": "pledge",
+   "ar": "تعهد",
+   "example_en": "He made a pledge.",
+   "example_ar": "هو قطع تعهد."
+  },
+  {
+   "en": "reply",
+   "ar": "رد",
+   "example_en": "He did not reply.",
+   "example_ar": "مردش."
+  },
+  {
+   "en": "suggest",
+   "ar": "يقترح",
+   "example_en": "He suggested a plan.",
+   "example_ar": "اقترح خطة."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "said (that) + جملة في الماضي لنقل كلام حد. بنرجع الزمن خطوة للخلف.",
+  "why_ar": "عشان تحكي اللي حد قاله.",
+  "structure": "He said (that) + جملة ماضي",
+  "positive": "He said he was tired.",
+  "negative": "He did not say he was busy.",
+  "question": "What did he say?",
+  "common_mistake_ar": "متقولش He said me. بنقول He told me أو He said."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "What did Omar say?",
+   "ar": "عمر قال إيه؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "He said he was busy tonight.",
+   "ar": "قال إنه مشغول الليلة."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Did he tell you why?",
+   "ar": "قالك ليه؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "He told me he had an exam.",
+   "ar": "قالي إن عنده امتحان."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Did he reply to your message?",
+   "ar": "رد على رسالتك؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Yes, he said we can play tomorrow.",
+   "ar": "أيوه، قال إننا نقدر نلعب بكرة."
+  }
+ ],
+ "tasks_ar": [
+  "اكتب 4 جمل بـ He said (that) ...",
+  "احكي كلام حد قالك النهارده",
+  "راجع الماضي الشاذ"
+ ],
+ "quiz": [
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "He said he was tired.",
+    "He said me he was tired.",
+    "He say he was tired."
+   ],
+   "answer": "He said he was tired."
+  },
+  {
+   "q_ar": "معنى told؟",
+   "options": [
+    "قال لـ",
+    "سأل",
+    "رد"
+   ],
+   "answer": "قال لـ"
+  },
+  {
+   "q_ar": "معنى reply؟",
+   "options": [
+    "رد",
+    "وعد",
+    "اقترح"
+   ],
+   "answer": "رد"
+  },
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "He told me he was busy.",
+    "He told he was busy me.",
+    "He told to me busy."
+   ],
+   "answer": "He told me he was busy."
+  }
+ ]
+}

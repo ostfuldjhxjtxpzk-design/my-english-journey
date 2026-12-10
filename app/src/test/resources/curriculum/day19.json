@@ -1,0 +1,155 @@
+{
+ "day": 19,
+ "stage": 3,
+ "title_ar": "شوية وأي: some وany",
+ "goals_ar": [
+  "تراجع الماضي",
+  "تطلب وتسأل عن كميات بـ some وany"
+ ],
+ "vocab": [
+  {
+   "en": "some",
+   "ar": "شوية / كام",
+   "example_en": "I want some water.",
+   "example_ar": "عاوز شوية مية."
+  },
+  {
+   "en": "any",
+   "ar": "أي",
+   "example_en": "Do you have any bread?",
+   "example_ar": "عندك عيش؟"
+  },
+  {
+   "en": "a lot of",
+   "ar": "كتير",
+   "example_en": "I have a lot of friends.",
+   "example_ar": "عندي أصحاب كتير."
+  },
+  {
+   "en": "many",
+   "ar": "كتير (معدود)",
+   "example_en": "There are many shops.",
+   "example_ar": "فيه محلات كتير."
+  },
+  {
+   "en": "much",
+   "ar": "كتير (غير معدود)",
+   "example_en": "I do not have much time.",
+   "example_ar": "معنديش وقت كتير."
+  },
+  {
+   "en": "egg",
+   "ar": "بيضة",
+   "example_en": "I want some eggs.",
+   "example_ar": "عاوز شوية بيض."
+  },
+  {
+   "en": "milk",
+   "ar": "لبن",
+   "example_en": "Do you have any milk?",
+   "example_ar": "عندك لبن؟"
+  },
+  {
+   "en": "sugar",
+   "ar": "سكر",
+   "example_en": "I want some sugar.",
+   "example_ar": "عاوز شوية سكر."
+  },
+  {
+   "en": "juice",
+   "ar": "عصير",
+   "example_en": "I want some juice.",
+   "example_ar": "عاوز شوية عصير."
+  },
+  {
+   "en": "hungry",
+   "ar": "جعان",
+   "example_en": "I am hungry.",
+   "example_ar": "أنا جعان."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "some في الإثبات، any في النفي والسؤال.",
+  "why_ar": "عشان تطلب حاجة أو تسأل لو موجودة.",
+  "structure": "some (إثبات) / any (نفي وسؤال)",
+  "positive": "I have some bread.",
+  "negative": "I do not have any milk.",
+  "question": "Do you have any sugar?",
+  "common_mistake_ar": "في النفي متقولش some. قول I do not have any."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "Are you hungry, Mahmoud?",
+   "ar": "جعان يا محمود؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Yes, I am. I want some bread.",
+   "ar": "أيوه. عاوز شوية عيش."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Do you want any eggs?",
+   "ar": "عاوز بيض؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Yes, I want some eggs, please.",
+   "ar": "أيوه، عاوز شوية بيض لو سمحت."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Do you have any milk at home?",
+   "ar": "عندك لبن في البيت؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "No, I do not have any milk.",
+   "ar": "لأ، معنديش لبن."
+  }
+ ],
+ "tasks_ar": [
+  "اكتب 3 جمل بـ some و3 بـ any",
+  "اطلب أكل بـ Can I have some ..., please?",
+  "راجع الماضي الشاذ"
+ ],
+ "quiz": [
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "I want some water.",
+    "I want any water.",
+    "I want somes water."
+   ],
+   "answer": "I want some water."
+  },
+  {
+   "q_ar": "معنى hungry؟",
+   "options": [
+    "جعان",
+    "تعبان",
+    "مشغول"
+   ],
+   "answer": "جعان"
+  },
+  {
+   "q_ar": "إزاي تسأل 'عندك لبن؟'",
+   "options": [
+    "Do you have any milk?",
+    "Do you have some milk no?",
+    "You have any milk?"
+   ],
+   "answer": "Do you have any milk?"
+  },
+  {
+   "q_ar": "نفي I have some sugar؟",
+   "options": [
+    "I do not have any sugar.",
+    "I do not have some sugar.",
+    "I not have any sugar."
+   ],
+   "answer": "I do not have any sugar."
+  }
+ ]
+}

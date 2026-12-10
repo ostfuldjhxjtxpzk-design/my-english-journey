@@ -1,0 +1,155 @@
+{
+ "day": 41,
+ "stage": 6,
+ "title_ar": "تحدي 6: احكي حدث تاريخي قصير",
+ "goals_ar": [
+  "تراجع الهوايات",
+  "تحكي حدث حصل زمان بترتيب"
+ ],
+ "vocab": [
+  {
+   "en": "ancient",
+   "ar": "قديم",
+   "example_en": "This is an ancient story.",
+   "example_ar": "دي حكاية قديمة."
+  },
+  {
+   "en": "long ago",
+   "ar": "من زمان",
+   "example_en": "This happened long ago.",
+   "example_ar": "ده حصل من زمان."
+  },
+  {
+   "en": "century",
+   "ar": "قرن",
+   "example_en": "It was in the twentieth century.",
+   "example_ar": "ده كان في القرن العشرين."
+  },
+  {
+   "en": "battle",
+   "ar": "معركة",
+   "example_en": "This was a famous battle.",
+   "example_ar": "دي كانت معركة مشهورة."
+  },
+  {
+   "en": "army",
+   "ar": "جيش",
+   "example_en": "The army walked for days.",
+   "example_ar": "الجيش مشي أيام."
+  },
+  {
+   "en": "leader",
+   "ar": "قائد",
+   "example_en": "The leader was brave.",
+   "example_ar": "القائد كان شجاع."
+  },
+  {
+   "en": "brave",
+   "ar": "شجاع",
+   "example_en": "He was very brave.",
+   "example_ar": "كان شجاع أوي."
+  },
+  {
+   "en": "result",
+   "ar": "النتيجة",
+   "example_en": "The result was clear.",
+   "example_ar": "النتيجة كانت واضحة."
+  },
+  {
+   "en": "lesson",
+   "ar": "درس",
+   "example_en": "This story has a lesson.",
+   "example_ar": "الحكاية دي فيها درس."
+  },
+  {
+   "en": "event",
+   "ar": "حدث",
+   "example_en": "This is a real event.",
+   "example_ar": "ده حدث حقيقي."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "الماضي البسيط لحكاية: فعل + ed أو فعل شاذ. استخدم First وThen وFinally.",
+  "why_ar": "عشان تحكي حدث تاريخي بترتيب.",
+  "structure": "First, ... Then, ... Finally, ...",
+  "positive": "The army walked for days.",
+  "negative": "The leader did not give up.",
+  "question": "What happened first?",
+  "common_mistake_ar": "متقولش The army walk. للماضي لازم walked."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "Challenge: tell me one short history story.",
+   "ar": "تحدي: احكيلي حكاية تاريخية قصيرة."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Long ago, a famous battle happened.",
+   "ar": "من زمان حصلت معركة مشهورة."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "First, the army walked for many days.",
+   "ar": "أولا، الجيش مشي أيام كتير."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Then the leader made a smart plan.",
+   "ar": "بعدين القائد عمل خطة ذكية."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Finally, the army won. The lesson is: plan before you act.",
+   "ar": "في الآخر الجيش كسب. الدرس: خطط قبل ما تتحرك."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Great story!",
+   "ar": "حكاية رائعة!"
+  }
+ ],
+ "tasks_ar": [
+  "احكي حدث واحد تعرفه بـ 6 جمل ماضي",
+  "استخدم First وThen وFinally",
+  "راجع الماضي الشاذ"
+ ],
+ "quiz": [
+  {
+   "q_ar": "معنى battle؟",
+   "options": [
+    "معركة",
+    "جيش",
+    "قائد"
+   ],
+   "answer": "معركة"
+  },
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "The army walked.",
+    "The army walk.",
+    "The army is walked."
+   ],
+   "answer": "The army walked."
+  },
+  {
+   "q_ar": "معنى brave؟",
+   "options": [
+    "شجاع",
+    "ذكي",
+    "قوي"
+   ],
+   "answer": "شجاع"
+  },
+  {
+   "q_ar": "معنى lesson؟",
+   "options": [
+    "درس",
+    "حكاية",
+    "نتيجة"
+   ],
+   "answer": "درس"
+  }
+ ]
+}

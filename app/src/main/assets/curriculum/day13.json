@@ -1,0 +1,155 @@
+{
+ "day": 13,
+ "stage": 2,
+ "title_ar": "أسئلة: What وWhere وWho وWhen",
+ "goals_ar": [
+  "تراجع There is",
+  "تسأل أسئلة بكلمات الاستفهام"
+ ],
+ "vocab": [
+  {
+   "en": "what",
+   "ar": "إيه",
+   "example_en": "What is your name?",
+   "example_ar": "اسمك إيه؟"
+  },
+  {
+   "en": "which",
+   "ar": "أنهي",
+   "example_en": "Which phone is yours?",
+   "example_ar": "أنهي موبايل بتاعك؟"
+  },
+  {
+   "en": "who",
+   "ar": "مين",
+   "example_en": "Who is your friend?",
+   "example_ar": "مين صاحبك؟"
+  },
+  {
+   "en": "when",
+   "ar": "إمتى",
+   "example_en": "When do you play?",
+   "example_ar": "بتلعب إمتى؟"
+  },
+  {
+   "en": "why",
+   "ar": "ليه",
+   "example_en": "Why do you learn English?",
+   "example_ar": "بتتعلم إنجليزي ليه؟"
+  },
+  {
+   "en": "how",
+   "ar": "إزاي",
+   "example_en": "How are you?",
+   "example_ar": "إزيك؟"
+  },
+  {
+   "en": "because",
+   "ar": "عشان",
+   "example_en": "Because I like it.",
+   "example_ar": "عشان بحبه."
+  },
+  {
+   "en": "today",
+   "ar": "النهارده",
+   "example_en": "I play today.",
+   "example_ar": "هلعب النهارده."
+  },
+  {
+   "en": "tomorrow",
+   "ar": "بكرة",
+   "example_en": "I study tomorrow.",
+   "example_ar": "هذاكر بكرة."
+  },
+  {
+   "en": "answer",
+   "ar": "إجابة",
+   "example_en": "This is the answer.",
+   "example_ar": "دي الإجابة."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "كلمة الاستفهام بتيجي في أول السؤال، وبعدها do أو does أو is أو are.",
+  "why_ar": "عشان تسأل وتفهم الإجابات في أي محادثة.",
+  "structure": "كلمة سؤال + do/does/is/are + الباقي",
+  "positive": "I live in Fayoum.",
+  "negative": "I do not live in Cairo.",
+  "question": "Where do you live?",
+  "common_mistake_ar": "متقولش Where you live. لازم do بعد where."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "How are you, Mahmoud?",
+   "ar": "إيه أخبارك يا محمود؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I am fine, thank you.",
+   "ar": "كويس، شكرا."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Where do you live?",
+   "ar": "ساكن فين؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I live in Fayoum.",
+   "ar": "ساكن في الفيوم."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Why do you learn English?",
+   "ar": "بتتعلم إنجليزي ليه؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Because I want to talk with people.",
+   "ar": "عشان عاوز أتكلم مع ناس."
+  }
+ ],
+ "tasks_ar": [
+  "اسأل نفسك 5 أسئلة بـ What وWhere وWho وWhen وWhy وجاوب",
+  "اكتب سؤال لكل كلمة استفهام",
+  "راجع There is وThere are"
+ ],
+ "quiz": [
+  {
+   "q_ar": "معنى why؟",
+   "options": [
+    "ليه",
+    "إمتى",
+    "مين"
+   ],
+   "answer": "ليه"
+  },
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "Where do you live?",
+    "Where you live?",
+    "Where live you?"
+   ],
+   "answer": "Where do you live?"
+  },
+  {
+   "q_ar": "معنى because؟",
+   "options": [
+    "عشان",
+    "إمتى",
+    "إزاي"
+   ],
+   "answer": "عشان"
+  },
+  {
+   "q_ar": "'مين صاحبك؟' بالإنجليزي:",
+   "options": [
+    "Who is your friend?",
+    "What is your friend?",
+    "Where friend you?"
+   ],
+   "answer": "Who is your friend?"
+  }
+ ]
+}

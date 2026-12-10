@@ -1,0 +1,155 @@
+{
+ "day": 10,
+ "stage": 2,
+ "title_ar": "هو بيلعب: الفعل مع he وshe",
+ "goals_ar": [
+  "تراجع He is",
+  "تضيف s للفعل مع he وshe"
+ ],
+ "vocab": [
+  {
+   "en": "plays",
+   "ar": "بيلعب",
+   "example_en": "He plays FIFA.",
+   "example_ar": "هو بيلعب فيفا."
+  },
+  {
+   "en": "watches",
+   "ar": "بيتفرج",
+   "example_en": "She watches TV.",
+   "example_ar": "هي بتتفرج على التليفزيون."
+  },
+  {
+   "en": "makes",
+   "ar": "بيعمل",
+   "example_en": "He makes videos.",
+   "example_ar": "هو بيعمل فيديوهات."
+  },
+  {
+   "en": "loves",
+   "ar": "بيحب أوي",
+   "example_en": "He loves football.",
+   "example_ar": "هو بيحب الكورة أوي."
+  },
+  {
+   "en": "lives",
+   "ar": "بيسكن",
+   "example_en": "He lives in Fayoum.",
+   "example_ar": "هو ساكن في الفيوم."
+  },
+  {
+   "en": "works",
+   "ar": "بيشتغل",
+   "example_en": "My father works.",
+   "example_ar": "أبويا بيشتغل."
+  },
+  {
+   "en": "uses",
+   "ar": "بيستخدم",
+   "example_en": "He uses a phone.",
+   "example_ar": "هو بيستخدم موبايل."
+  },
+  {
+   "en": "reads",
+   "ar": "بيقرا",
+   "example_en": "She reads books.",
+   "example_ar": "هي بتقرا كتب."
+  },
+  {
+   "en": "learns",
+   "ar": "بيتعلم",
+   "example_en": "He learns English.",
+   "example_ar": "هو بيتعلم إنجليزي."
+  },
+  {
+   "en": "video",
+   "ar": "فيديو",
+   "example_en": "This video is good.",
+   "example_ar": "الفيديو ده حلو."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "مع he وshe وit بنضيف s للفعل في الحاضر.",
+  "why_ar": "عشان تحكي اللي حد غيرك بيعمله.",
+  "structure": "He/She + فعل + s",
+  "positive": "He plays FIFA.",
+  "negative": "He does not play chess.",
+  "question": "Does he play FIFA?",
+  "common_mistake_ar": "متقولش He play. لازم s: He plays."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "What does Omar do?",
+   "ar": "عمر بيعمل إيه؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "He plays FIFA every day.",
+   "ar": "بيلعب فيفا كل يوم."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Does he watch football?",
+   "ar": "بيتفرج على الكورة؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Yes, he watches football with me.",
+   "ar": "أيوه، بيتفرج معايا."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Does he make videos?",
+   "ar": "بيعمل فيديوهات؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "No, I make videos. He learns English.",
+   "ar": "لأ، أنا اللي بعمل فيديوهات. هو بيتعلم إنجليزي."
+  }
+ ],
+ "tasks_ar": [
+  "اكتب 5 جمل عن صاحبك بـ he + فعل + s",
+  "اسأل Does he play FIFA? عن حد",
+  "راجع He is وShe is"
+ ],
+ "quiz": [
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "He plays FIFA.",
+    "He play FIFA.",
+    "He is play FIFA."
+   ],
+   "answer": "He plays FIFA."
+  },
+  {
+   "q_ar": "معنى makes؟",
+   "options": [
+    "بيعمل",
+    "بيتفرج",
+    "بيسكن"
+   ],
+   "answer": "بيعمل"
+  },
+  {
+   "q_ar": "نفي He plays chess؟",
+   "options": [
+    "He does not play chess.",
+    "He not plays chess.",
+    "He does not plays chess."
+   ],
+   "answer": "He does not play chess."
+  },
+  {
+   "q_ar": "إزاي تسأل 'بيلعب فيفا؟'",
+   "options": [
+    "Does he play FIFA?",
+    "Does he plays FIFA?",
+    "He plays FIFA?"
+   ],
+   "answer": "Does he play FIFA?"
+  }
+ ]
+}

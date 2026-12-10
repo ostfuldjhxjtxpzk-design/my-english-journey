@@ -1,0 +1,155 @@
+{
+ "day": 11,
+ "stage": 2,
+ "title_ar": "أنا فين: in وon وat",
+ "goals_ar": [
+  "تراجع الفعل مع s",
+  "تقول مكانك بـ in وon وat"
+ ],
+ "vocab": [
+  {
+   "en": "in",
+   "ar": "في (جوه)",
+   "example_en": "I am in Fayoum.",
+   "example_ar": "أنا في الفيوم."
+  },
+  {
+   "en": "on",
+   "ar": "على",
+   "example_en": "The phone is on the table.",
+   "example_ar": "الموبايل على الترابيزة."
+  },
+  {
+   "en": "under",
+   "ar": "تحت",
+   "example_en": "The ball is under the table.",
+   "example_ar": "الكورة تحت الترابيزة."
+  },
+  {
+   "en": "room",
+   "ar": "أوضة",
+   "example_en": "I am in my room.",
+   "example_ar": "أنا في أوضتي."
+  },
+  {
+   "en": "kitchen",
+   "ar": "مطبخ",
+   "example_en": "My mother is in the kitchen.",
+   "example_ar": "أمي في المطبخ."
+  },
+  {
+   "en": "street",
+   "ar": "شارع",
+   "example_en": "My friend is in the street.",
+   "example_ar": "صاحبي في الشارع."
+  },
+  {
+   "en": "microbus",
+   "ar": "ميكروباص",
+   "example_en": "I go by microbus.",
+   "example_ar": "بروح بالميكروباص."
+  },
+  {
+   "en": "shop",
+   "ar": "محل",
+   "example_en": "I am at the phone shop.",
+   "example_ar": "أنا في محل الموبايلات."
+  },
+  {
+   "en": "school",
+   "ar": "مدرسة",
+   "example_en": "He is at school.",
+   "example_ar": "هو في المدرسة."
+  },
+  {
+   "en": "where",
+   "ar": "فين",
+   "example_en": "Where are you?",
+   "example_ar": "إنت فين؟"
+  }
+ ],
+ "grammar": {
+  "rule_ar": "in لما تكون جوه مكان أو مدينة، on لما حاجة فوق حاجة، at لما تكون عند مكان معين.",
+  "why_ar": "عشان تقول مكان الحاجة أو مكانك.",
+  "structure": "I am in/on/at + مكان",
+  "positive": "I am in my room.",
+  "negative": "I am not at school.",
+  "question": "Where are you?",
+  "common_mistake_ar": "متقولش I am on Fayoum. المدينة بتتقال in."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "Izzayak, Mahmoud! Where are you?",
+   "ar": "إزيك يا محمود! إنت فين؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I am in my room.",
+   "ar": "أنا في أوضتي."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Where is your phone?",
+   "ar": "موبايلك فين؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "It is on the table.",
+   "ar": "على الترابيزة."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Where is your friend?",
+   "ar": "وصاحبك فين؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "He is at the phone shop.",
+   "ar": "هو في محل الموبايلات."
+  }
+ ],
+ "tasks_ar": [
+  "قول مكانك دلوقتي بـ I am in/at",
+  "شاور على 3 حاجات وقول مكانهم بـ on",
+  "راجع he plays وshe watches بجمل جديدة"
+ ],
+ "quiz": [
+  {
+   "q_ar": "حاجة على الترابيزة:",
+   "options": [
+    "on the table",
+    "in the table",
+    "at table on"
+   ],
+   "answer": "on the table"
+  },
+  {
+   "q_ar": "معنى where؟",
+   "options": [
+    "فين",
+    "مين",
+    "إمتى"
+   ],
+   "answer": "فين"
+  },
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "I am in Fayoum.",
+    "I am on Fayoum.",
+    "I in Fayoum."
+   ],
+   "answer": "I am in Fayoum."
+  },
+  {
+   "q_ar": "معنى microbus؟",
+   "options": [
+    "ميكروباص",
+    "محل",
+    "شارع"
+   ],
+   "answer": "ميكروباص"
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "day": 45,
+ "stage": 6,
+ "title_ar": "التحدي النهائي: محادثة 3 دقايق",
+ "goals_ar": [
+  "تراجع الـ44 يوم",
+  "تمسك محادثة كاملة من غير ما تتلخبط"
+ ],
+ "vocab": [
+  {
+   "en": "conversation",
+   "ar": "محادثة",
+   "example_en": "This is a long conversation.",
+   "example_ar": "دي محادثة طويلة."
+  },
+  {
+   "en": "fluent",
+   "ar": "بيتكلم بطلاقة",
+   "example_en": "I want to be fluent.",
+   "example_ar": "عاوز أتكلم بطلاقة."
+  },
+  {
+   "en": "confident",
+   "ar": "واثق",
+   "example_en": "I feel confident.",
+   "example_ar": "حاسس بثقة."
+  },
+  {
+   "en": "mistake",
+   "ar": "غلطة",
+   "example_en": "It is okay to make a mistake.",
+   "example_ar": "عادي أغلط."
+  },
+  {
+   "en": "practice",
+   "ar": "يتدرب",
+   "example_en": "I will practice every day.",
+   "example_ar": "هتدرب كل يوم."
+  },
+  {
+   "en": "proud",
+   "ar": "فخور",
+   "example_en": "I am proud of myself.",
+   "example_ar": "أنا فخور بنفسي."
+  },
+  {
+   "en": "keep going",
+   "ar": "كمّل",
+   "example_en": "Keep going!",
+   "example_ar": "كمّل!"
+  },
+  {
+   "en": "congratulations",
+   "ar": "مبروك",
+   "example_en": "Congratulations!",
+   "example_ar": "مبروك!"
+  },
+  {
+   "en": "next step",
+   "ar": "الخطوة الجاية",
+   "example_en": "The next step is practice.",
+   "example_ar": "الخطوة الجاية التدريب."
+  },
+  {
+   "en": "thank you",
+   "ar": "شكرا",
+   "example_en": "Thank you for everything.",
+   "example_ar": "شكرا على كل حاجة."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "اجمع اللي اتعلمته: am/is/are وhave وcan والماضي والمستقبل وbecause.",
+  "why_ar": "عشان تتكلم بحرية بدل ما تحفظ جمل.",
+  "structure": "جمل بسيطة + because + سؤال How about you?",
+  "positive": "I am proud of myself.",
+  "negative": "I am not afraid of mistakes.",
+  "question": "What do you want to do next?",
+  "common_mistake_ar": "متخافش من الغلط. الغلط جزء من التعلم."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "Final challenge: three minutes. Tell me about yourself, your day, and your plans.",
+   "ar": "التحدي النهائي: 3 دقايق. احكيلي عن نفسك ويومك وخططك."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "My name is Mahmoud. I live in Fayoum and I play chess.",
+   "ar": "اسمي محمود. ساكن في الفيوم وبلعب شطرنج."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Yesterday I studied English and went to the phone shop.",
+   "ar": "امبارح ذاكرت إنجليزي ورحت محل الموبايلات."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Next month I am going to start a video channel about history.",
+   "ar": "الشهر الجاي هبدأ قناة فيديوهات عن التاريخ."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I enjoy this because I want to talk with people. How about you?",
+   "ar": "بستمتع بده لأني عاوز أتكلم مع ناس. وإنت؟"
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Congratulations, Mahmoud! You finished 45 days!",
+   "ar": "مبروك يا محمود! خلصت 45 يوم!"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Thank you. I am proud of myself. I will keep going.",
+   "ar": "شكرا. أنا فخور بنفسي. هكمل."
+  }
+ ],
+ "tasks_ar": [
+  "سجّل محادثة 3 دقايق وسمعها",
+  "قارن صوتك بتسجيل اليوم الأول",
+  "حدد 3 حاجات هتتدرب عليها بعد المنهج"
+ ],
+ "quiz": [
+  {
+   "q_ar": "معنى fluent؟",
+   "options": [
+    "بطلاقة",
+    "واثق",
+    "فخور"
+   ],
+   "answer": "بطلاقة"
+  },
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "I am proud of myself.",
+    "I proud of myself.",
+    "I am proud myself."
+   ],
+   "answer": "I am proud of myself."
+  },
+  {
+   "q_ar": "معنى mistake؟",
+   "options": [
+    "غلطة",
+    "تدريب",
+    "محادثة"
+   ],
+   "answer": "غلطة"
+  },
+  {
+   "q_ar": "معنى keep going؟",
+   "options": [
+    "كمّل",
+    "وقف",
+    "ابدأ"
+   ],
+   "answer": "كمّل"
+  }
+ ]
+}

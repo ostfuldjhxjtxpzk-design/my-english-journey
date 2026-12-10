@@ -1,0 +1,165 @@
+{
+ "day": 28,
+ "stage": 4,
+ "title_ar": "مراجعة المرحلة الرابعة: محادثة حرة قصيرة",
+ "goals_ar": [
+  "تراجع أيام 22 لـ 27",
+  "تمسك محادثة كاملة 8 جمل"
+ ],
+ "vocab": [
+  {
+   "en": "introduce",
+   "ar": "يعرّف",
+   "example_en": "Let me introduce myself.",
+   "example_ar": "خليني أعرّف نفسي."
+  },
+  {
+   "en": "nice to meet you",
+   "ar": "اتشرفت",
+   "example_en": "Nice to meet you.",
+   "example_ar": "اتشرفت."
+  },
+  {
+   "en": "how about you",
+   "ar": "وإنت؟",
+   "example_en": "I like chess. How about you?",
+   "example_ar": "بحب الشطرنج. وإنت؟"
+  },
+  {
+   "en": "really",
+   "ar": "فعلا",
+   "example_en": "Really? That is great.",
+   "example_ar": "فعلا؟ ده حلو."
+  },
+  {
+   "en": "of course",
+   "ar": "طبعا",
+   "example_en": "Of course, I can help.",
+   "example_ar": "طبعا، أقدر أساعد."
+  },
+  {
+   "en": "by the way",
+   "ar": "على فكرة",
+   "example_en": "By the way, I live in Fayoum.",
+   "example_ar": "على فكرة، أنا ساكن في الفيوم."
+  },
+  {
+   "en": "tell me",
+   "ar": "قولي",
+   "example_en": "Tell me about your day.",
+   "example_ar": "قولي عن يومك."
+  },
+  {
+   "en": "anything",
+   "ar": "أي حاجة",
+   "example_en": "I can talk about anything.",
+   "example_ar": "أقدر أتكلم عن أي حاجة."
+  },
+  {
+   "en": "hobby",
+   "ar": "هواية",
+   "example_en": "My hobby is chess.",
+   "example_ar": "هوايتي الشطرنج."
+  },
+  {
+   "en": "free time",
+   "ar": "وقت فاضي",
+   "example_en": "I play in my free time.",
+   "example_ar": "بلعب في وقت فراغي."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "المحادثة بتتكون من سؤال وإجابة وسؤال تاني. استخدم How about you? عشان تكمل.",
+  "why_ar": "عشان تمسك محادثة كاملة بدل جمل منفصلة.",
+  "structure": "إجابة + How about you?",
+  "positive": "I like chess. How about you?",
+  "negative": "I do not like boring games.",
+  "question": "What do you do in your free time?",
+  "common_mistake_ar": "متكتفيش بكلمة واحدة. اضف جملة قصيرة وسؤال."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "Hi Mahmoud, nice to meet you. What do you do in your free time?",
+   "ar": "إزيك يا محمود، اتشرفت. بتعمل إيه في وقت فراغك؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I play chess and FIFA. How about you?",
+   "ar": "بلعب شطرنج وفيفا. وإنت؟"
+  },
+  {
+   "speaker": "Tutor",
+   "en": "I like football too. Do you play every day?",
+   "ar": "بحب الكورة كمان. بتلعب كل يوم؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I usually play at night, because I study in the morning.",
+   "ar": "في العادة بلعب بالليل لأني بذاكر الصبح."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Really? What do you study?",
+   "ar": "فعلا؟ بتذاكر إيه؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I study English. I want to make videos about history.",
+   "ar": "بذاكر إنجليزي. عاوز أعمل فيديوهات عن التاريخ."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "That is great!",
+   "ar": "ده حلو!"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Thank you. By the way, Let's play chess one day.",
+   "ar": "شكرا. على فكرة، تعالى نلعب شطرنج يوم."
+  }
+ ],
+ "tasks_ar": [
+  "اتكلم 8 جمل بصوت عالي عن نفسك وهواياتك",
+  "اعمل محادثة مع صاحب واسأل How about you?",
+  "راجع كلمة من كل يوم من 22 لـ 27"
+ ],
+ "quiz": [
+  {
+   "q_ar": "معنى hobby؟",
+   "options": [
+    "هواية",
+    "وقت فاضي",
+    "شغل"
+   ],
+   "answer": "هواية"
+  },
+  {
+   "q_ar": "إزاي تكمل المحادثة؟",
+   "options": [
+    "How about you?",
+    "Yes only.",
+    "I no know."
+   ],
+   "answer": "How about you?"
+  },
+  {
+   "q_ar": "معنى by the way؟",
+   "options": [
+    "على فكرة",
+    "طبعا",
+    "فعلا"
+   ],
+   "answer": "على فكرة"
+  },
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "I usually play at night.",
+    "I play usually at night.",
+    "I usually plays at night."
+   ],
+   "answer": "I usually play at night."
+  }
+ ]
+}

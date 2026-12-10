@@ -1,0 +1,155 @@
+{
+ "day": 21,
+ "stage": 3,
+ "title_ar": "مراجعة الأسبوع وبكرة هعمل: going to",
+ "goals_ar": [
+  "تراجع أيام 15 لـ 20",
+  "تتكلم عن خططك بـ going to"
+ ],
+ "vocab": [
+  {
+   "en": "going to",
+   "ar": "هـ (مستقبل)",
+   "example_en": "I am going to study.",
+   "example_ar": "هذاكر."
+  },
+  {
+   "en": "next week",
+   "ar": "الأسبوع الجاي",
+   "example_en": "I am going to play next week.",
+   "example_ar": "هلعب الأسبوع الجاي."
+  },
+  {
+   "en": "plan",
+   "ar": "خطة",
+   "example_en": "This is my plan.",
+   "example_ar": "دي خطتي."
+  },
+  {
+   "en": "soon",
+   "ar": "قريب",
+   "example_en": "I am going to speak English soon.",
+   "example_ar": "هتكلم إنجليزي قريب."
+  },
+  {
+   "en": "tonight",
+   "ar": "الليلة",
+   "example_en": "I am going to study tonight.",
+   "example_ar": "هذاكر الليلة."
+  },
+  {
+   "en": "later",
+   "ar": "بعدين",
+   "example_en": "I will call you later.",
+   "example_ar": "هكلمك بعدين."
+  },
+  {
+   "en": "meet",
+   "ar": "يقابل",
+   "example_en": "I am going to meet my friend.",
+   "example_ar": "هقابل صاحبي."
+  },
+  {
+   "en": "travel",
+   "ar": "يسافر",
+   "example_en": "I am going to travel to Cairo.",
+   "example_ar": "هسافر القاهرة."
+  },
+  {
+   "en": "visit",
+   "ar": "يزور",
+   "example_en": "I am going to visit my family.",
+   "example_ar": "هزور عيلتي."
+  },
+  {
+   "en": "ready",
+   "ar": "جاهز",
+   "example_en": "I am ready.",
+   "example_ar": "أنا جاهز."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "am/is/are + going to + فعل لما نتكلم عن خطة في المستقبل.",
+  "why_ar": "عشان تحكي اللي ناوي تعمله.",
+  "structure": "am/is/are + going to + فعل",
+  "positive": "I am going to study tonight.",
+  "negative": "I am not going to play tonight.",
+  "question": "Are you going to play chess?",
+  "common_mistake_ar": "متنساش am/is/are قبل going to. متقولش I going to."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "What are you going to do tonight?",
+   "ar": "هتعمل إيه الليلة؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I am going to study English.",
+   "ar": "هذاكر إنجليزي."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Are you going to play FIFA?",
+   "ar": "هتلعب فيفا؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Yes, after I study.",
+   "ar": "أيوه، بعد ما أذاكر."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "What is your plan for next week?",
+   "ar": "إيه خطتك للأسبوع الجاي؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I am going to make a new video.",
+   "ar": "هعمل فيديو جديد."
+  }
+ ],
+ "tasks_ar": [
+  "اكتب 5 جمل عن خططك بـ going to",
+  "راجع أيام 15 لـ 20 وقول جملة من كل يوم",
+  "اسأل صاحبك Are you going to play chess tonight?"
+ ],
+ "quiz": [
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "I am going to study.",
+    "I going to study.",
+    "I am go to study."
+   ],
+   "answer": "I am going to study."
+  },
+  {
+   "q_ar": "معنى tonight؟",
+   "options": [
+    "الليلة",
+    "بكرة",
+    "امبارح"
+   ],
+   "answer": "الليلة"
+  },
+  {
+   "q_ar": "نفي I am going to play؟",
+   "options": [
+    "I am not going to play.",
+    "I not going to play.",
+    "I do not going to play."
+   ],
+   "answer": "I am not going to play."
+  },
+  {
+   "q_ar": "إزاي تسأل 'هتلعب شطرنج؟'",
+   "options": [
+    "Are you going to play chess?",
+    "You are going play chess?",
+    "Do you going to play chess?"
+   ],
+   "answer": "Are you going to play chess?"
+  }
+ ]
+}

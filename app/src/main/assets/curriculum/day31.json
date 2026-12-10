@@ -1,0 +1,155 @@
+{
+ "day": 31,
+ "stage": 5,
+ "title_ar": "أنا تايه: اسأل عن الطريق",
+ "goals_ar": [
+  "تراجع المحل",
+  "تسأل عن مكان وتفهم الاتجاهات"
+ ],
+ "vocab": [
+  {
+   "en": "left",
+   "ar": "شمال",
+   "example_en": "Turn left.",
+   "example_ar": "لف شمال."
+  },
+  {
+   "en": "road",
+   "ar": "طريق",
+   "example_en": "The road is long.",
+   "example_ar": "الطريق طويل."
+  },
+  {
+   "en": "straight",
+   "ar": "على طول",
+   "example_en": "Go straight.",
+   "example_ar": "امشي على طول."
+  },
+  {
+   "en": "turn",
+   "ar": "يلف",
+   "example_en": "Turn here.",
+   "example_ar": "لف هنا."
+  },
+  {
+   "en": "corner",
+   "ar": "ناصية",
+   "example_en": "It is on the corner.",
+   "example_ar": "على الناصية."
+  },
+  {
+   "en": "next to",
+   "ar": "جنب",
+   "example_en": "It is next to the shop.",
+   "example_ar": "جنب المحل."
+  },
+  {
+   "en": "opposite",
+   "ar": "قدام",
+   "example_en": "It is opposite the school.",
+   "example_ar": "قدام المدرسة."
+  },
+  {
+   "en": "lost",
+   "ar": "تايه",
+   "example_en": "I am lost.",
+   "example_ar": "أنا تايه."
+  },
+  {
+   "en": "minutes",
+   "ar": "دقايق",
+   "example_en": "It is five minutes away.",
+   "example_ar": "على بعد خمس دقايق."
+  },
+  {
+   "en": "excuse me",
+   "ar": "لو سمحت",
+   "example_en": "Excuse me, where is the bus stop?",
+   "example_ar": "لو سمحت، الموقف فين؟"
+  }
+ ],
+ "grammar": {
+  "rule_ar": "Where is + مكان؟ والرد: Go straight / Turn left / It is next to ...",
+  "why_ar": "عشان تسأل وتوصل من غير ما تضيع.",
+  "structure": "Where is + مكان؟",
+  "positive": "The bus stop is next to the shop.",
+  "negative": "It is not far.",
+  "question": "Excuse me, where is the bus stop?",
+  "common_mistake_ar": "متقولش Where the bus stop. لازم is."
+ },
+ "dialogue": [
+  {
+   "speaker": "Mahmoud",
+   "en": "Excuse me, I am lost. Where is the bus stop?",
+   "ar": "لو سمحت، أنا تايه. الموقف فين؟"
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Go straight and turn left.",
+   "ar": "امشي على طول ولف شمال."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Is it far?",
+   "ar": "هو بعيد؟"
+  },
+  {
+   "speaker": "Tutor",
+   "en": "No, it is five minutes away.",
+   "ar": "لأ، خمس دقايق."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Is it next to the market?",
+   "ar": "هو جنب السوق؟"
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Yes, it is on the corner.",
+   "ar": "أيوه، على الناصية."
+  }
+ ],
+ "tasks_ar": [
+  "اسأل عن 3 أماكن بـ Where is ...?",
+  "اوصف طريق من بيتك للمحل بـ Go straight وTurn",
+  "راجع There is وThere are"
+ ],
+ "quiz": [
+  {
+   "q_ar": "معنى left؟",
+   "options": [
+    "شمال",
+    "يمين",
+    "على طول"
+   ],
+   "answer": "شمال"
+  },
+  {
+   "q_ar": "إزاي تقول 'أنا تايه'؟",
+   "options": [
+    "I am lost.",
+    "I lost am.",
+    "Me lost."
+   ],
+   "answer": "I am lost."
+  },
+  {
+   "q_ar": "معنى next to؟",
+   "options": [
+    "جنب",
+    "قدام",
+    "بعيد"
+   ],
+   "answer": "جنب"
+  },
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "Where is the bus stop?",
+    "Where the bus stop?",
+    "Where bus stop is the?"
+   ],
+   "answer": "Where is the bus stop?"
+  }
+ ]
+}

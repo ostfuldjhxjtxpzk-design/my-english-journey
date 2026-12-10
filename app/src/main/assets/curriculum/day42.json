@@ -1,0 +1,155 @@
+{
+ "day": 42,
+ "stage": 6,
+ "title_ar": "تحدي 7: خططي وأهدافي",
+ "goals_ar": [
+  "تراجع الحكاية التاريخية",
+  "تتكلم عن المستقبل بثقة"
+ ],
+ "vocab": [
+  {
+   "en": "future",
+   "ar": "مستقبل",
+   "example_en": "My future is bright.",
+   "example_ar": "مستقبلي مشرق."
+  },
+  {
+   "en": "dream",
+   "ar": "حلم",
+   "example_en": "My dream is to make videos.",
+   "example_ar": "حلمي أعمل فيديوهات."
+  },
+  {
+   "en": "channel",
+   "ar": "قناة",
+   "example_en": "I want to start a channel.",
+   "example_ar": "عاوز أبدأ قناة."
+  },
+  {
+   "en": "month",
+   "ar": "شهر",
+   "example_en": "This month I study.",
+   "example_ar": "الشهر ده بذاكر."
+  },
+  {
+   "en": "start",
+   "ar": "يبدأ",
+   "example_en": "I will start today.",
+   "example_ar": "هبدأ النهارده."
+  },
+  {
+   "en": "will",
+   "ar": "هـ (وعد)",
+   "example_en": "I will study every day.",
+   "example_ar": "هذاكر كل يوم."
+  },
+  {
+   "en": "upload",
+   "ar": "يرفع",
+   "example_en": "I will upload a video.",
+   "example_ar": "هرفع فيديو."
+  },
+  {
+   "en": "next month",
+   "ar": "الشهر الجاي",
+   "example_en": "I will finish next month.",
+   "example_ar": "هخلص الشهر الجاي."
+  },
+  {
+   "en": "finish",
+   "ar": "يخلص",
+   "example_en": "I will finish this course.",
+   "example_ar": "هخلص الكورس ده."
+  },
+  {
+   "en": "success",
+   "ar": "نجاح",
+   "example_en": "I want success.",
+   "example_ar": "عاوز النجاح."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "I will + فعل للوعد، وam going to للخطة.",
+  "why_ar": "عشان تتكلم عن المستقبل بوضوح.",
+  "structure": "I will / I am going to + فعل",
+  "positive": "I will study every day.",
+  "negative": "I will not give up.",
+  "question": "Will you study tonight?",
+  "common_mistake_ar": "متقولش I will to study. بنقول I will study."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "Challenge: tell me about your plans.",
+   "ar": "تحدي: احكيلي عن خططك."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I am going to finish this course next month.",
+   "ar": "هخلص الكورس ده الشهر الجاي."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Then I will start a video channel about history.",
+   "ar": "بعدين هبدأ قناة فيديوهات عن التاريخ."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I will upload one video every week.",
+   "ar": "هرفع فيديو كل أسبوع."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I will not give up. This is my dream.",
+   "ar": "مش هستسلم. ده حلمي."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Good luck!",
+   "ar": "بالتوفيق!"
+  }
+ ],
+ "tasks_ar": [
+  "اكتب 6 جمل عن خططك بـ will وgoing to",
+  "اتكلم عن حلمك دقيقة",
+  "راجع going to من اليوم 21"
+ ],
+ "quiz": [
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "I will study every day.",
+    "I will to study every day.",
+    "I will studies every day."
+   ],
+   "answer": "I will study every day."
+  },
+  {
+   "q_ar": "معنى dream؟",
+   "options": [
+    "حلم",
+    "خطة",
+    "نجاح"
+   ],
+   "answer": "حلم"
+  },
+  {
+   "q_ar": "نفي I will give up؟",
+   "options": [
+    "I will not give up.",
+    "I not will give up.",
+    "I do not will give up."
+   ],
+   "answer": "I will not give up."
+  },
+  {
+   "q_ar": "معنى finish؟",
+   "options": [
+    "يخلص",
+    "يبدأ",
+    "يرفع"
+   ],
+   "answer": "يخلص"
+  }
+ ]
+}

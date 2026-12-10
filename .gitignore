@@ -1,0 +1,14 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+build/
+/app/build
+.externalNativeBuild
+app/src/qwen17/assets/models/*.litertlm
+app/src/qwen06/assets/models/*.litertlm
+app/src/main/assets/models/
+
+# The offline speech model is fetched by build.sh (pinned by sha256), not stored in git.
+app/src/main/assets/models/*.zip

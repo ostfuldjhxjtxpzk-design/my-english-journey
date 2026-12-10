@@ -1,0 +1,155 @@
+{
+ "day": 48,
+ "stage": 7,
+ "title_ar": "كنت بعمل: الماضي المستمر",
+ "goals_ar": [
+  "تراجع have to",
+  "تحكي إيه اللي كان بيحصل في وقت معين"
+ ],
+ "vocab": [
+  {
+   "en": "was playing",
+   "ar": "كنت بلعب",
+   "example_en": "I was playing FIFA.",
+   "example_ar": "كنت بلعب فيفا."
+  },
+  {
+   "en": "were watching",
+   "ar": "كنتوا بتتفرجوا",
+   "example_en": "We were watching a match.",
+   "example_ar": "كنا بنتفرج على ماتش."
+  },
+  {
+   "en": "during",
+   "ar": "أثناء",
+   "example_en": "I slept during the match.",
+   "example_ar": "نمت أثناء الماتش."
+  },
+  {
+   "en": "while",
+   "ar": "وإنت بـ",
+   "example_en": "I studied while he played.",
+   "example_ar": "ذاكرت وهو بيلعب."
+  },
+  {
+   "en": "suddenly",
+   "ar": "فجأة",
+   "example_en": "Suddenly, the power went out.",
+   "example_ar": "فجأة النور قطع."
+  },
+  {
+   "en": "power cut",
+   "ar": "قطع النور",
+   "example_en": "There was a power cut.",
+   "example_ar": "كان فيه قطع نور."
+  },
+  {
+   "en": "noise",
+   "ar": "دوشة",
+   "example_en": "I heard a noise.",
+   "example_ar": "سمعت دوشة."
+  },
+  {
+   "en": "outside",
+   "ar": "برا",
+   "example_en": "It was cold outside.",
+   "example_ar": "كان برد برا."
+  },
+  {
+   "en": "rain",
+   "ar": "مطر",
+   "example_en": "It was raining.",
+   "example_ar": "كانت بتمطر."
+  },
+  {
+   "en": "at that time",
+   "ar": "في الوقت ده",
+   "example_en": "At that time I was at home.",
+   "example_ar": "في الوقت ده كنت في البيت."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "was/were + فعل + ing لحاجة كانت شغالة في وقت في الماضي.",
+  "why_ar": "عشان تحكي موقف كان بيحصل لما حاجة تانية حصلت.",
+  "structure": "was/were + فعل + ing",
+  "positive": "I was playing FIFA.",
+  "negative": "I wasn't sleeping.",
+  "question": "What were you doing?",
+  "common_mistake_ar": "متقولش I was play. لازم ing: I was playing."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "What were you doing at nine last night?",
+   "ar": "كنت بتعمل إيه الساعة تسعة امبارح؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I was playing chess online.",
+   "ar": "كنت بلعب شطرنج أونلاين."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Were you alone?",
+   "ar": "كنت لوحدك؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "No, my brother was watching me.",
+   "ar": "لأ، أخويا كان بيتفرج عليا."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "What happened?",
+   "ar": "إيه اللي حصل؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Suddenly, the power went out!",
+   "ar": "فجأة النور قطع!"
+  }
+ ],
+ "tasks_ar": [
+  "اكتب 5 جمل بـ was/were + ing عن امبارح",
+  "احكي موقف حصل فيه حاجة فجأة",
+  "راجع الماضي الشاذ"
+ ],
+ "quiz": [
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "I was playing.",
+    "I was play.",
+    "I were playing."
+   ],
+   "answer": "I was playing."
+  },
+  {
+   "q_ar": "معنى suddenly؟",
+   "options": [
+    "فجأة",
+    "لما",
+    "برا"
+   ],
+   "answer": "فجأة"
+  },
+  {
+   "q_ar": "معنى while؟",
+   "options": [
+    "وإنت بـ",
+    "فجأة",
+    "لما"
+   ],
+   "answer": "وإنت بـ"
+  },
+  {
+   "q_ar": "إزاي تسأل 'كنت بتعمل إيه؟'",
+   "options": [
+    "What were you doing?",
+    "What you were doing?",
+    "What did you doing?"
+   ],
+   "answer": "What were you doing?"
+  }
+ ]
+}

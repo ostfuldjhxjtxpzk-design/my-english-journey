@@ -1,0 +1,155 @@
+{
+ "day": 56,
+ "stage": 7,
+ "title_ar": "مش كده؟ question tags",
+ "goals_ar": [
+  "تراجع الكلام الغير مباشر",
+  "تسأل أسئلة تأكيد بسيطة"
+ ],
+ "vocab": [
+  {
+   "en": "isn't it",
+   "ar": "مش كده؟",
+   "example_en": "It is nice, isn't it?",
+   "example_ar": "ده لطيف، مش كده؟"
+  },
+  {
+   "en": "aren't you",
+   "ar": "مش كده؟ (إنت)",
+   "example_en": "You are ready, aren't you?",
+   "example_ar": "إنت جاهز، مش كده؟"
+  },
+  {
+   "en": "don't you",
+   "ar": "مش كده؟ (do)",
+   "example_en": "You play chess, don't you?",
+   "example_ar": "إنت بتلعب شطرنج، مش كده؟"
+  },
+  {
+   "en": "can't you",
+   "ar": "مش كده؟ (can)",
+   "example_en": "You can swim, can't you?",
+   "example_ar": "إنت بتعرف تعوم، مش كده؟"
+  },
+  {
+   "en": "correct",
+   "ar": "صح",
+   "example_en": "This answer is correct.",
+   "example_ar": "الإجابة دي صح."
+  },
+  {
+   "en": "doubt",
+   "ar": "شك",
+   "example_en": "I have no doubt.",
+   "example_ar": "معنديش شك."
+  },
+  {
+   "en": "confirm",
+   "ar": "يأكد",
+   "example_en": "I want to confirm.",
+   "example_ar": "عاوز أأكد."
+  },
+  {
+   "en": "certain",
+   "ar": "متأكد",
+   "example_en": "I am certain.",
+   "example_ar": "أنا متأكد."
+  },
+  {
+   "en": "honestly",
+   "ar": "بصراحة",
+   "example_en": "Honestly, I like it.",
+   "example_ar": "بصراحة، بحبه."
+  },
+  {
+   "en": "precisely",
+   "ar": "بالظبط",
+   "example_en": "Precisely!",
+   "example_ar": "بالظبط!"
+  }
+ ],
+ "grammar": {
+  "rule_ar": "جملة + tag قصير في الآخر بتسأل بيه عن التأكيد. لو الجملة مثبتة الـ tag منفي والعكس.",
+  "why_ar": "عشان تتأكد من حاجة وتكمل المحادثة بشكل طبيعي.",
+  "structure": "جملة مثبتة + tag منفي / جملة منفية + tag مثبت",
+  "positive": "You are ready, aren't you?",
+  "negative": "You are not ready, are you?",
+  "question": "You play chess, don't you?",
+  "common_mistake_ar": "الـ tag بيتبع فعل الجملة. مع are بنقول aren't you مش don't you."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "You play chess, don't you?",
+   "ar": "إنت بتلعب شطرنج، مش كده؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Yes, I do.",
+   "ar": "أيوه."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "It is a hard game, isn't it?",
+   "ar": "لعبة صعبة، مش كده؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Yes, it is, but it is fun.",
+   "ar": "أيوه، بس ممتعة."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "You are not busy tonight, are you?",
+   "ar": "إنت مش مشغول الليلة، صح؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "No, I am not. Let's play.",
+   "ar": "لأ، مش مشغول. تعالى نلعب."
+  }
+ ],
+ "tasks_ar": [
+  "اكتب 5 جمل بـ tag",
+  "اسأل صاحبك سؤال بـ isn't it؟",
+  "راجع am/is/are وdo/does"
+ ],
+ "quiz": [
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "You are ready, aren't you?",
+    "You are ready, don't you?",
+    "You are ready, isn't you?"
+   ],
+   "answer": "You are ready, aren't you?"
+  },
+  {
+   "q_ar": "معنى exactly؟",
+   "options": [
+    "بالظبط",
+    "فعلا",
+    "صح"
+   ],
+   "answer": "بالظبط"
+  },
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "You play chess, don't you?",
+    "You play chess, aren't you?",
+    "You play chess, isn't it?"
+   ],
+   "answer": "You play chess, don't you?"
+  },
+  {
+   "q_ar": "معنى confirm؟",
+   "options": [
+    "يأكد",
+    "يوافق",
+    "يسأل"
+   ],
+   "answer": "يأكد"
+  }
+ ]
+}

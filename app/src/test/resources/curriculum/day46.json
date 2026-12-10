@@ -1,0 +1,150 @@
+{
+ "day": 46,
+ "stage": 7,
+ "title_ar": "نصيحة: should وshouldn't",
+ "goals_ar": [
+  "تراجع المرحلة السادسة",
+  "تدي نصيحة وتطلب نصيحة"
+ ],
+ "vocab": [
+  {
+   "en": "should",
+   "ar": "المفروض",
+   "example_en": "You should practice every day.",
+   "example_ar": "المفروض تتدرب كل يوم."
+  },
+  {
+   "en": "shouldn't",
+   "ar": "مش المفروض",
+   "example_en": "You shouldn't sleep late.",
+   "example_ar": "مش المفروض تنام متأخر."
+  },
+  {
+   "en": "advice",
+   "ar": "نصيحة",
+   "example_en": "I need some advice.",
+   "example_ar": "محتاج نصيحة."
+  },
+  {
+   "en": "try",
+   "ar": "يجرب",
+   "example_en": "Try this app.",
+   "example_ar": "جرب التطبيق ده."
+  },
+  {
+   "en": "careful",
+   "ar": "حريص",
+   "example_en": "Be careful.",
+   "example_ar": "خد بالك."
+  },
+  {
+   "en": "relax",
+   "ar": "يرتاح",
+   "example_en": "You should relax.",
+   "example_ar": "المفروض ترتاح."
+  },
+  {
+   "en": "healthy",
+   "ar": "صحي",
+   "example_en": "Eat healthy food.",
+   "example_ar": "كُل أكل صحي."
+  },
+  {
+   "en": "habit",
+   "ar": "عادة",
+   "example_en": "This is a good habit.",
+   "example_ar": "دي عادة حلوة."
+  },
+  {
+   "en": "focus",
+   "ar": "يركز",
+   "example_en": "You should focus.",
+   "example_ar": "المفروض تركز."
+  },
+  {
+   "en": "waste",
+   "ar": "يضيع (وقت)",
+   "example_en": "Do not waste time.",
+   "example_ar": "متضيعش وقت."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "should + فعل بتنصح بيه، وshouldn't + فعل بتنصح بعدمه.",
+  "why_ar": "عشان تدي نصيحة بأدب.",
+  "structure": "You should / shouldn't + فعل",
+  "positive": "You should practice every day.",
+  "negative": "You shouldn't waste time.",
+  "question": "Should I study now?",
+  "common_mistake_ar": "متقولش You should to study. بنقول You should study."
+ },
+ "dialogue": [
+  {
+   "speaker": "Mahmoud",
+   "en": "I want to speak English better. What should I do?",
+   "ar": "عاوز أتكلم إنجليزي أحسن. أعمل إيه؟"
+  },
+  {
+   "speaker": "Tutor",
+   "en": "You should practice every day.",
+   "ar": "المفروض تتدرب كل يوم."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Should I play FIFA before studying?",
+   "ar": "ألعب فيفا قبل المذاكرة؟"
+  },
+  {
+   "speaker": "Tutor",
+   "en": "No, you shouldn't. Focus first.",
+   "ar": "لأ، مش المفروض. ركز الأول."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "That is a good habit. Thanks for the advice.",
+   "ar": "دي عادة حلوة. شكرا على النصيحة."
+  }
+ ],
+ "tasks_ar": [
+  "اكتب 5 نصايح لصاحبك بـ should وshouldn't",
+  "اسأل Should I ...? عن 3 حاجات",
+  "راجع تحدي المحادثة من يوم 45"
+ ],
+ "quiz": [
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "You should practice.",
+    "You should to practice.",
+    "You should practicing."
+   ],
+   "answer": "You should practice."
+  },
+  {
+   "q_ar": "معنى advice؟",
+   "options": [
+    "نصيحة",
+    "عادة",
+    "راحة"
+   ],
+   "answer": "نصيحة"
+  },
+  {
+   "q_ar": "نفي You should sleep late؟",
+   "options": [
+    "You shouldn't sleep late.",
+    "You not should sleep late.",
+    "You don't should sleep late."
+   ],
+   "answer": "You shouldn't sleep late."
+  },
+  {
+   "q_ar": "معنى focus؟",
+   "options": [
+    "يركز",
+    "يجرب",
+    "يضيع"
+   ],
+   "answer": "يركز"
+  }
+ ]
+}

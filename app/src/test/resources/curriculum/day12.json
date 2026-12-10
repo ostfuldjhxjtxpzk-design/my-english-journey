@@ -1,0 +1,155 @@
+{
+ "day": 12,
+ "stage": 2,
+ "title_ar": "فيه في الشارع: There is وThere are",
+ "goals_ar": [
+  "تراجع in وon وat",
+  "تقول إيه الموجود في مكان بـ There is وThere are"
+ ],
+ "vocab": [
+  {
+   "en": "there is",
+   "ar": "فيه (مفرد)",
+   "example_en": "There is a shop here.",
+   "example_ar": "فيه محل هنا."
+  },
+  {
+   "en": "there are",
+   "ar": "فيه (جمع)",
+   "example_en": "There are two shops.",
+   "example_ar": "فيه محلين."
+  },
+  {
+   "en": "koshary",
+   "ar": "كشري",
+   "example_en": "There is a koshary shop.",
+   "example_ar": "فيه محل كشري."
+  },
+  {
+   "en": "restaurant",
+   "ar": "مطعم",
+   "example_en": "There is a restaurant near my house.",
+   "example_ar": "فيه مطعم جنب بيتي."
+  },
+  {
+   "en": "market",
+   "ar": "سوق",
+   "example_en": "There is a big market.",
+   "example_ar": "فيه سوق كبير."
+  },
+  {
+   "en": "park",
+   "ar": "حديقة",
+   "example_en": "There is a park near here.",
+   "example_ar": "فيه حديقة قريبة."
+  },
+  {
+   "en": "bus stop",
+   "ar": "موقف",
+   "example_en": "There is a bus stop.",
+   "example_ar": "فيه موقف."
+  },
+  {
+   "en": "near",
+   "ar": "قريب",
+   "example_en": "The shop is near.",
+   "example_ar": "المحل قريب."
+  },
+  {
+   "en": "far",
+   "ar": "بعيد",
+   "example_en": "The school is far.",
+   "example_ar": "المدرسة بعيدة."
+  },
+  {
+   "en": "big",
+   "ar": "كبير",
+   "example_en": "It is a big street.",
+   "example_ar": "ده شارع كبير."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "There is لحاجة واحدة وThere are لأكتر من واحدة.",
+  "why_ar": "عشان تقول إيه الموجود حواليك.",
+  "structure": "There is/are + حاجة + مكان",
+  "positive": "There is a shop near my house.",
+  "negative": "There is not a park here.",
+  "question": "Is there a koshary shop near here?",
+  "common_mistake_ar": "متقولش There is two shops. مع الجمع بنقول There are."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "Mahmoud, is there a koshary shop near your house?",
+   "ar": "يا محمود، فيه محل كشري جنب بيتك؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Yes, there is a koshary shop near my house.",
+   "ar": "أيوه، فيه محل كشري جنب بيتي."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Are there shops in your street?",
+   "ar": "فيه محلات في شارعك؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Yes, there are many shops.",
+   "ar": "أيوه، فيه محلات كتير."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Is there a park?",
+   "ar": "فيه حديقة؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "No, there is not a park. It is far.",
+   "ar": "لأ، مفيش حديقة. هي بعيدة."
+  }
+ ],
+ "tasks_ar": [
+  "اكتب 4 جمل عن شارعك بـ There is وThere are",
+  "اسأل Is there a restaurant near here?",
+  "راجع he/she + فعل + s"
+ ],
+ "quiz": [
+  {
+   "q_ar": "حاجة واحدة:",
+   "options": [
+    "There is a shop.",
+    "There are a shop.",
+    "There is shops."
+   ],
+   "answer": "There is a shop."
+  },
+  {
+   "q_ar": "معنى far؟",
+   "options": [
+    "بعيد",
+    "قريب",
+    "كبير"
+   ],
+   "answer": "بعيد"
+  },
+  {
+   "q_ar": "حاجتين:",
+   "options": [
+    "There are two shops.",
+    "There is two shops.",
+    "There are a shop."
+   ],
+   "answer": "There are two shops."
+  },
+  {
+   "q_ar": "إزاي تسأل 'فيه حديقة؟'",
+   "options": [
+    "Is there a park?",
+    "There a park is?",
+    "Are there a park?"
+   ],
+   "answer": "Is there a park?"
+  }
+ ]
+}

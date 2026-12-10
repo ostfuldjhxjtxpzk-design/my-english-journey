@@ -1,0 +1,155 @@
+{
+ "day": 43,
+ "stage": 6,
+ "title_ar": "تحدي 8: مناظرة ودية، الشطرنج ولا فيفا",
+ "goals_ar": [
+  "تراجع الخطط",
+  "تدافع عن رأيك وتحترم رأي غيرك"
+ ],
+ "vocab": [
+  {
+   "en": "in my opinion",
+   "ar": "في رأيي",
+   "example_en": "In my opinion, chess is better.",
+   "example_ar": "في رأيي الشطرنج أحسن."
+  },
+  {
+   "en": "I agree",
+   "ar": "موافق",
+   "example_en": "I agree with you.",
+   "example_ar": "موافقك."
+  },
+  {
+   "en": "I disagree",
+   "ar": "مش موافق",
+   "example_en": "I disagree with that.",
+   "example_ar": "مش موافق على كده."
+  },
+  {
+   "en": "however",
+   "ar": "لكن",
+   "example_en": "However, FIFA is fun too.",
+   "example_ar": "لكن فيفا ممتع كمان."
+  },
+  {
+   "en": "for example",
+   "ar": "مثلا",
+   "example_en": "For example, chess teaches patience.",
+   "example_ar": "مثلا الشطرنج بيعلم الصبر."
+  },
+  {
+   "en": "patience",
+   "ar": "صبر",
+   "example_en": "Chess needs patience.",
+   "example_ar": "الشطرنج محتاج صبر."
+  },
+  {
+   "en": "fast",
+   "ar": "سريع",
+   "example_en": "FIFA is fast.",
+   "example_ar": "فيفا سريع."
+  },
+  {
+   "en": "slow",
+   "ar": "بطيء",
+   "example_en": "Chess is slower.",
+   "example_ar": "الشطرنج أبطأ."
+  },
+  {
+   "en": "both",
+   "ar": "الاتنين",
+   "example_en": "I like both.",
+   "example_ar": "بحب الاتنين."
+  },
+  {
+   "en": "fair",
+   "ar": "عادل",
+   "example_en": "That is fair.",
+   "example_ar": "ده عادل."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "In my opinion, + جملة لعرض رأيك. For example للمثال. However للتناقض.",
+  "why_ar": "عشان تتناقش بأدب وبحجج.",
+  "structure": "In my opinion, ... because ... For example, ...",
+  "positive": "In my opinion, chess is better.",
+  "negative": "I do not agree with that.",
+  "question": "Do you agree?",
+  "common_mistake_ar": "متقولش In my opinion I think. واحدة كفاية."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "Challenge: chess or FIFA? Defend your opinion.",
+   "ar": "تحدي: شطرنج ولا فيفا؟ دافع عن رأيك."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "In my opinion, chess is better because it needs strategy.",
+   "ar": "في رأيي الشطرنج أحسن لأنه محتاج استراتيجية."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "I disagree. FIFA is faster and more fun.",
+   "ar": "مش موافق. فيفا أسرع وأمتع."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "That is fair. However, chess teaches patience.",
+   "ar": "ده عادل. لكن الشطرنج بيعلم الصبر."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "For example?",
+   "ar": "مثلا؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "You must wait and think before every move. But I like both.",
+   "ar": "لازم تستنى وتفكر قبل كل نقلة. بس بحب الاتنين."
+  }
+ ],
+ "tasks_ar": [
+  "اتناقش 3 دقايق في موضوع تحبه",
+  "استخدم In my opinion وHowever وFor example",
+  "راجع I agree وI disagree"
+ ],
+ "quiz": [
+  {
+   "q_ar": "معنى however؟",
+   "options": [
+    "لكن",
+    "مثلا",
+    "عشان"
+   ],
+   "answer": "لكن"
+  },
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "In my opinion, chess is better.",
+    "In my opinion I think chess better.",
+    "My opinion chess better is."
+   ],
+   "answer": "In my opinion, chess is better."
+  },
+  {
+   "q_ar": "معنى patience؟",
+   "options": [
+    "صبر",
+    "سرعة",
+    "رأي"
+   ],
+   "answer": "صبر"
+  },
+  {
+   "q_ar": "معنى both؟",
+   "options": [
+    "الاتنين",
+    "واحد",
+    "ولا واحد"
+   ],
+   "answer": "الاتنين"
+  }
+ ]
+}
