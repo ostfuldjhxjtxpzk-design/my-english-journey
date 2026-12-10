@@ -1,0 +1,155 @@
+{
+ "day": 38,
+ "stage": 6,
+ "title_ar": "تحدي 3: روتين يومي كامل",
+ "goals_ar": [
+  "تراجع العيلة",
+  "تحكي يوم كامل بالترتيب والأوقات"
+ ],
+ "vocab": [
+  {
+   "en": "get up",
+   "ar": "يقوم",
+   "example_en": "I get up at seven.",
+   "example_ar": "بقوم الساعة سبعة."
+  },
+  {
+   "en": "have breakfast",
+   "ar": "يفطر",
+   "example_en": "I have breakfast at eight.",
+   "example_ar": "بفطر الساعة تمانية."
+  },
+  {
+   "en": "go to work",
+   "ar": "يروح الشغل",
+   "example_en": "I go to work.",
+   "example_ar": "بروح الشغل."
+  },
+  {
+   "en": "come back",
+   "ar": "يرجع",
+   "example_en": "I come back at five.",
+   "example_ar": "برجع الساعة خمسة."
+  },
+  {
+   "en": "take a shower",
+   "ar": "يستحمى",
+   "example_en": "I take a shower.",
+   "example_ar": "باخد دش."
+  },
+  {
+   "en": "have dinner",
+   "ar": "يتعشى",
+   "example_en": "I have dinner at nine.",
+   "example_ar": "بتعشى الساعة تسعة."
+  },
+  {
+   "en": "go to bed",
+   "ar": "يروح ينام",
+   "example_en": "I go to bed at eleven.",
+   "example_ar": "بروح أنام الساعة إحداشر."
+  },
+  {
+   "en": "lunch",
+   "ar": "غدا",
+   "example_en": "I eat lunch at two.",
+   "example_ar": "باكل الغدا الساعة اتنين."
+  },
+  {
+   "en": "after",
+   "ar": "بعد",
+   "example_en": "I play after studying.",
+   "example_ar": "بلعب بعد المذاكرة."
+  },
+  {
+   "en": "afternoon",
+   "ar": "بعد الضهر",
+   "example_en": "I rest in the afternoon.",
+   "example_ar": "بريح بعد الضهر."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "الحاضر البسيط مع أوقات: I + فعل + at + الساعة. وبنستخدم before وafter.",
+  "why_ar": "عشان تحكي يومك بدقة.",
+  "structure": "I + فعل + at + ساعة",
+  "positive": "I get up at seven.",
+  "negative": "I do not have breakfast.",
+  "question": "What time do you get up?",
+  "common_mistake_ar": "متقولش I get up in seven. الصح at seven."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "Challenge: tell me about your day.",
+   "ar": "تحدي: احكيلي عن يومك."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I usually get up at seven and have breakfast.",
+   "ar": "في العادة بقوم الساعة سبعة وبفطر."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Then I study English for one hour.",
+   "ar": "بعدين بذاكر إنجليزي ساعة."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "After lunch I play chess with my friends.",
+   "ar": "بعد الغدا بلعب شطرنج مع صحابي."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I have dinner at nine and go to bed at eleven.",
+   "ar": "بتعشى الساعة تسعة وبروح أنام الساعة إحداشر."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Perfect!",
+   "ar": "ممتاز!"
+  }
+ ],
+ "tasks_ar": [
+  "احكي يومك بـ 8 جمل بصوت عالي",
+  "اسأل What time do you get up?",
+  "راجع At وsometimes وalways"
+ ],
+ "quiz": [
+  {
+   "q_ar": "معنى get up؟",
+   "options": [
+    "يقوم",
+    "ينام",
+    "يرجع"
+   ],
+   "answer": "يقوم"
+  },
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "I get up at seven.",
+    "I get up in seven.",
+    "I am get up at seven."
+   ],
+   "answer": "I get up at seven."
+  },
+  {
+   "q_ar": "معنى have dinner؟",
+   "options": [
+    "يتعشى",
+    "يفطر",
+    "يتغدى"
+   ],
+   "answer": "يتعشى"
+  },
+  {
+   "q_ar": "معنى come back؟",
+   "options": [
+    "يرجع",
+    "يروح",
+    "يقوم"
+   ],
+   "answer": "يرجع"
+  }
+ ]
+}

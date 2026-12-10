@@ -1,0 +1,1807 @@
+{
+ "batch": 3,
+ "batch_size": 200,
+ "cumulative_count": 600,
+ "words": [
+  {
+   "en": "afternoon",
+   "ar": "بعد الضهر",
+   "pos": "noun",
+   "category": "وقت",
+   "level": 2,
+   "example_en": "I study in the afternoon.",
+   "example_ar": "بذاكر بعد الضهر."
+  },
+  {
+   "en": "evening",
+   "ar": "مسا",
+   "pos": "noun",
+   "category": "وقت",
+   "level": 2,
+   "example_en": "I study in the evening.",
+   "example_ar": "بذاكر بالمسا."
+  },
+  {
+   "en": "minute",
+   "ar": "دقيقة",
+   "pos": "noun",
+   "category": "وقت",
+   "level": 2,
+   "example_en": "Wait one minute.",
+   "example_ar": "استنى دقيقة."
+  },
+  {
+   "en": "hour",
+   "ar": "ساعة (مدة)",
+   "pos": "noun",
+   "category": "وقت",
+   "level": 2,
+   "example_en": "I study one hour.",
+   "example_ar": "بذاكر ساعة."
+  },
+  {
+   "en": "month",
+   "ar": "شهر",
+   "pos": "noun",
+   "category": "وقت",
+   "level": 2,
+   "example_en": "This month is hot.",
+   "example_ar": "الشهر ده حر."
+  },
+  {
+   "en": "weekend",
+   "ar": "الويك إند",
+   "pos": "noun",
+   "category": "وقت",
+   "level": 2,
+   "example_en": "I play at the weekend.",
+   "example_ar": "بلعب في الويك إند."
+  },
+  {
+   "en": "Monday",
+   "ar": "الاتنين",
+   "pos": "noun",
+   "category": "وقت",
+   "level": 2,
+   "example_en": "I work on Monday.",
+   "example_ar": "بشتغل يوم الاتنين."
+  },
+  {
+   "en": "Friday",
+   "ar": "الجمعة",
+   "pos": "noun",
+   "category": "وقت",
+   "level": 2,
+   "example_en": "I eat with my family on Friday.",
+   "example_ar": "باكل مع عيلتي يوم الجمعة."
+  },
+  {
+   "en": "season",
+   "ar": "فصل (سنة)",
+   "pos": "noun",
+   "category": "وقت",
+   "level": 2,
+   "example_en": "Summer is a hot season.",
+   "example_ar": "الصيف فصل حر."
+  },
+  {
+   "en": "soon",
+   "ar": "قريب",
+   "pos": "adverb",
+   "category": "وقت",
+   "level": 2,
+   "example_en": "I will call you soon.",
+   "example_ar": "هكلمك قريب."
+  },
+  {
+   "en": "later",
+   "ar": "بعدين",
+   "pos": "adverb",
+   "category": "وقت",
+   "level": 2,
+   "example_en": "I will call you later.",
+   "example_ar": "هكلمك بعدين."
+  },
+  {
+   "en": "already",
+   "ar": "خلاص",
+   "pos": "adverb",
+   "category": "وقت",
+   "level": 2,
+   "example_en": "I already ate.",
+   "example_ar": "أنا أكلت خلاص."
+  },
+  {
+   "en": "yet",
+   "ar": "لسه",
+   "pos": "adverb",
+   "category": "وقت",
+   "level": 2,
+   "example_en": "I did not eat yet.",
+   "example_ar": "لسه مأكلتش."
+  },
+  {
+   "en": "still",
+   "ar": "لسه (مستمر)",
+   "pos": "adverb",
+   "category": "وقت",
+   "level": 2,
+   "example_en": "I still study.",
+   "example_ar": "لسه بذاكر."
+  },
+  {
+   "en": "ago",
+   "ar": "من (زمان)",
+   "pos": "adverb",
+   "category": "وقت",
+   "level": 2,
+   "example_en": "I was at home two days ago.",
+   "example_ar": "كنت في البيت من يومين."
+  },
+  {
+   "en": "during",
+   "ar": "أثناء",
+   "pos": "preposition",
+   "category": "وقت",
+   "level": 2,
+   "example_en": "I sleep during the day.",
+   "example_ar": "بنام أثناء النهار."
+  },
+  {
+   "en": "until",
+   "ar": "لحد",
+   "pos": "preposition",
+   "category": "وقت",
+   "level": 2,
+   "example_en": "I wait until nine.",
+   "example_ar": "بستنى لحد تسعة."
+  },
+  {
+   "en": "between",
+   "ar": "بين",
+   "pos": "preposition",
+   "category": "أماكن",
+   "level": 2,
+   "example_en": "The shop is between the school and the park.",
+   "example_ar": "المحل بين المدرسة والحديقة."
+  },
+  {
+   "en": "under",
+   "ar": "تحت",
+   "pos": "preposition",
+   "category": "أماكن",
+   "level": 2,
+   "example_en": "The book is under the table.",
+   "example_ar": "الكتاب تحت الترابيزة."
+  },
+  {
+   "en": "over",
+   "ar": "فوق",
+   "pos": "preposition",
+   "category": "أماكن",
+   "level": 2,
+   "example_en": "The bridge is over the road.",
+   "example_ar": "الكوبري فوق الطريق."
+  },
+  {
+   "en": "behind",
+   "ar": "ورا",
+   "pos": "preposition",
+   "category": "أماكن",
+   "level": 2,
+   "example_en": "The park is behind the school.",
+   "example_ar": "الحديقة ورا المدرسة."
+  },
+  {
+   "en": "front",
+   "ar": "قدام",
+   "pos": "noun",
+   "category": "أماكن",
+   "level": 2,
+   "example_en": "The shop is in front of the school.",
+   "example_ar": "المحل قدام المدرسة."
+  },
+  {
+   "en": "next to",
+   "ar": "جنب",
+   "pos": "preposition",
+   "category": "أماكن",
+   "level": 2,
+   "example_en": "The shop is next to the bank.",
+   "example_ar": "المحل جنب البنك."
+  },
+  {
+   "en": "inside",
+   "ar": "جوه",
+   "pos": "adverb",
+   "category": "أماكن",
+   "level": 2,
+   "example_en": "The key is inside the box.",
+   "example_ar": "المفتاح جوه العلبة."
+  },
+  {
+   "en": "outside",
+   "ar": "برا",
+   "pos": "adverb",
+   "category": "أماكن",
+   "level": 2,
+   "example_en": "The cat is outside.",
+   "example_ar": "القطة برا."
+  },
+  {
+   "en": "up",
+   "ar": "فوق",
+   "pos": "adverb",
+   "category": "أماكن",
+   "level": 2,
+   "example_en": "Look up.",
+   "example_ar": "بص فوق."
+  },
+  {
+   "en": "down",
+   "ar": "تحت",
+   "pos": "adverb",
+   "category": "أماكن",
+   "level": 2,
+   "example_en": "Sit down.",
+   "example_ar": "اقعد."
+  },
+  {
+   "en": "left",
+   "ar": "شمال",
+   "pos": "noun",
+   "category": "أماكن",
+   "level": 2,
+   "example_en": "Turn left.",
+   "example_ar": "لف شمال."
+  },
+  {
+   "en": "straight",
+   "ar": "على طول",
+   "pos": "adverb",
+   "category": "أماكن",
+   "level": 2,
+   "example_en": "Go straight.",
+   "example_ar": "امشي على طول."
+  },
+  {
+   "en": "corner",
+   "ar": "ناصية",
+   "pos": "noun",
+   "category": "أماكن",
+   "level": 2,
+   "example_en": "The shop is on the corner.",
+   "example_ar": "المحل على الناصية."
+  },
+  {
+   "en": "into",
+   "ar": "جوه (حركة)",
+   "pos": "preposition",
+   "category": "أماكن",
+   "level": 2,
+   "example_en": "I go into the room.",
+   "example_ar": "بدخل الأوضة."
+  },
+  {
+   "en": "out",
+   "ar": "بره (حركة)",
+   "pos": "adverb",
+   "category": "أماكن",
+   "level": 2,
+   "example_en": "I go out.",
+   "example_ar": "بخرج."
+  },
+  {
+   "en": "around",
+   "ar": "حوالين",
+   "pos": "preposition",
+   "category": "أماكن",
+   "level": 2,
+   "example_en": "I walk around the park.",
+   "example_ar": "بمشي حوالين الحديقة."
+  },
+  {
+   "en": "across",
+   "ar": "عبر",
+   "pos": "preposition",
+   "category": "أماكن",
+   "level": 2,
+   "example_en": "I walk across the bridge.",
+   "example_ar": "بمشي عبر الكوبري."
+  },
+  {
+   "en": "without",
+   "ar": "من غير",
+   "pos": "preposition",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "I drink tea without sugar.",
+   "example_ar": "بشرب شاي من غير سكر."
+  },
+  {
+   "en": "enough",
+   "ar": "كفاية",
+   "pos": "adverb",
+   "category": "كميات",
+   "level": 2,
+   "example_en": "I have enough money.",
+   "example_ar": "معايا فلوس كفاية."
+  },
+  {
+   "en": "a lot of",
+   "ar": "كتير",
+   "pos": "determiner",
+   "category": "كميات",
+   "level": 2,
+   "example_en": "I have a lot of books.",
+   "example_ar": "عندي كتب كتير."
+  },
+  {
+   "en": "a little",
+   "ar": "شوية",
+   "pos": "determiner",
+   "category": "كميات",
+   "level": 2,
+   "example_en": "I want a little sugar.",
+   "example_ar": "عاوز شوية سكر."
+  },
+  {
+   "en": "a few",
+   "ar": "كام",
+   "pos": "determiner",
+   "category": "كميات",
+   "level": 2,
+   "example_en": "I have a few books.",
+   "example_ar": "عندي كام كتاب."
+  },
+  {
+   "en": "half",
+   "ar": "نص",
+   "pos": "noun",
+   "category": "كميات",
+   "level": 2,
+   "example_en": "I want half a cup.",
+   "example_ar": "عاوز نص كوباية."
+  },
+  {
+   "en": "double",
+   "ar": "الضعف",
+   "pos": "adjective",
+   "category": "كميات",
+   "level": 2,
+   "example_en": "I want a double tea.",
+   "example_ar": "عاوز شاي دبل."
+  },
+  {
+   "en": "both",
+   "ar": "الاتنين",
+   "pos": "determiner",
+   "category": "كميات",
+   "level": 2,
+   "example_en": "I like both books.",
+   "example_ar": "بحب الكتابين."
+  },
+  {
+   "en": "none",
+   "ar": "ولا واحد",
+   "pos": "pronoun",
+   "category": "كميات",
+   "level": 2,
+   "example_en": "I have none.",
+   "example_ar": "معنديش ولا واحد."
+  },
+  {
+   "en": "something",
+   "ar": "حاجة",
+   "pos": "pronoun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "I want something.",
+   "example_ar": "عاوز حاجة."
+  },
+  {
+   "en": "nothing",
+   "ar": "مفيش حاجة",
+   "pos": "pronoun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "I have nothing.",
+   "example_ar": "معنديش حاجة."
+  },
+  {
+   "en": "everything",
+   "ar": "كل حاجة",
+   "pos": "pronoun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "I know everything.",
+   "example_ar": "أنا عارف كل حاجة."
+  },
+  {
+   "en": "someone",
+   "ar": "حد",
+   "pos": "pronoun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "Someone is at the door.",
+   "example_ar": "فيه حد على الباب."
+  },
+  {
+   "en": "everyone",
+   "ar": "كله",
+   "pos": "pronoun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "Everyone is here.",
+   "example_ar": "الكل هنا."
+  },
+  {
+   "en": "anyone",
+   "ar": "أي حد",
+   "pos": "pronoun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "Is anyone here?",
+   "example_ar": "فيه حد هنا؟"
+  },
+  {
+   "en": "myself",
+   "ar": "نفسي",
+   "pos": "pronoun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "I clean my room myself.",
+   "example_ar": "بنضف أوضتي بنفسي."
+  },
+  {
+   "en": "himself",
+   "ar": "نفسه",
+   "pos": "pronoun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "He cooks for himself.",
+   "example_ar": "هو بيطبخ لنفسه."
+  },
+  {
+   "en": "yourself",
+   "ar": "نفسك",
+   "pos": "pronoun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "Help yourself.",
+   "example_ar": "خد براحتك."
+  },
+  {
+   "en": "us",
+   "ar": "إحنا (مفعول)",
+   "pos": "pronoun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "Come with us.",
+   "example_ar": "تعالى معانا."
+  },
+  {
+   "en": "them",
+   "ar": "هما (مفعول)",
+   "pos": "pronoun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "I see them.",
+   "example_ar": "بشوفهم."
+  },
+  {
+   "en": "him",
+   "ar": "هو (مفعول)",
+   "pos": "pronoun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "I know him.",
+   "example_ar": "أعرفه."
+  },
+  {
+   "en": "mine",
+   "ar": "بتاعي",
+   "pos": "pronoun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "This book is mine.",
+   "example_ar": "الكتاب ده بتاعي."
+  },
+  {
+   "en": "yours",
+   "ar": "بتاعك",
+   "pos": "pronoun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "Is this book yours?",
+   "example_ar": "الكتاب ده بتاعك؟"
+  },
+  {
+   "en": "should",
+   "ar": "المفروض",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "You should sleep.",
+   "example_ar": "المفروض تنام."
+  },
+  {
+   "en": "must",
+   "ar": "لازم",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "I must go.",
+   "example_ar": "لازم أروح."
+  },
+  {
+   "en": "may",
+   "ar": "ممكن",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "May I come in?",
+   "example_ar": "ممكن أدخل؟"
+  },
+  {
+   "en": "could",
+   "ar": "ممكن (أدب)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Could you help me?",
+   "example_ar": "ممكن تساعدني؟"
+  },
+  {
+   "en": "would",
+   "ar": "كان هـ",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "I would like tea.",
+   "example_ar": "أحب شاي."
+  },
+  {
+   "en": "let",
+   "ar": "يخلي",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Let me help you.",
+   "example_ar": "خليني أساعدك."
+  },
+  {
+   "en": "begin",
+   "ar": "يبدأ",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "We begin at nine.",
+   "example_ar": "بنبدأ الساعة تسعة."
+  },
+  {
+   "en": "continue",
+   "ar": "يكمل",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Continue, please.",
+   "example_ar": "كمل لو سمحت."
+  },
+  {
+   "en": "enter",
+   "ar": "يدخل",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Enter the room.",
+   "example_ar": "ادخل الأوضة."
+  },
+  {
+   "en": "return",
+   "ar": "يرجع",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "I return home at five.",
+   "example_ar": "برجع البيت الساعة خمسة."
+  },
+  {
+   "en": "arrive",
+   "ar": "يوصل",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "I arrive at eight.",
+   "example_ar": "بوصل الساعة تمانية."
+  },
+  {
+   "en": "travel",
+   "ar": "يسافر",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "I travel by bus.",
+   "example_ar": "بسافر بالأتوبيس."
+  },
+  {
+   "en": "move",
+   "ar": "يتحرك",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Do not move.",
+   "example_ar": "متتحركش."
+  },
+  {
+   "en": "change",
+   "ar": "يغير",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "I change my shirt.",
+   "example_ar": "بغير قميصي."
+  },
+  {
+   "en": "join",
+   "ar": "ينضم",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Join us.",
+   "example_ar": "انضم لينا."
+  },
+  {
+   "en": "invite",
+   "ar": "يعزم",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "I invite my friend.",
+   "example_ar": "بعزم صاحبي."
+  },
+  {
+   "en": "share",
+   "ar": "يشارك",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "I share my book.",
+   "example_ar": "بشارك كتابي."
+  },
+  {
+   "en": "check",
+   "ar": "يتأكد",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Check the time.",
+   "example_ar": "اتأكد من الوقت."
+  },
+  {
+   "en": "count",
+   "ar": "يعد",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "I count to ten.",
+   "example_ar": "بعد لحد عشرة."
+  },
+  {
+   "en": "spell",
+   "ar": "يهجي",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Spell your name.",
+   "example_ar": "هجي اسمك."
+  },
+  {
+   "en": "repeat",
+   "ar": "يعيد",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Please repeat.",
+   "example_ar": "أعد لو سمحت."
+  },
+  {
+   "en": "explain",
+   "ar": "يشرح",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Explain this, please.",
+   "example_ar": "اشرح ده لو سمحت."
+  },
+  {
+   "en": "practice",
+   "ar": "يتدرب",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "I practice every day.",
+   "example_ar": "بتدرب كل يوم."
+  },
+  {
+   "en": "join in",
+   "ar": "يشارك في",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Join in the game.",
+   "example_ar": "شارك في اللعبة."
+  },
+  {
+   "en": "fill",
+   "ar": "يملا",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Fill the cup.",
+   "example_ar": "املا الكوباية."
+  },
+  {
+   "en": "break",
+   "ar": "يكسر",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Do not break the cup.",
+   "example_ar": "متكسرش الكوباية."
+  },
+  {
+   "en": "fall",
+   "ar": "يقع",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Do not fall.",
+   "example_ar": "متقعش."
+  },
+  {
+   "en": "pick",
+   "ar": "يلقط",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Pick a book.",
+   "example_ar": "اختار كتاب."
+  },
+  {
+   "en": "throw",
+   "ar": "يرمي",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Throw the ball.",
+   "example_ar": "ارمي الكورة."
+  },
+  {
+   "en": "catch",
+   "ar": "يمسك",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Catch the ball.",
+   "example_ar": "امسك الكورة."
+  },
+  {
+   "en": "hit",
+   "ar": "يضرب",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Hit the ball.",
+   "example_ar": "اضرب الكورة."
+  },
+  {
+   "en": "kick",
+   "ar": "يشوط",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Kick the ball.",
+   "example_ar": "شوط الكورة."
+  },
+  {
+   "en": "ball",
+   "ar": "كورة (للعب)",
+   "pos": "noun",
+   "category": "رياضة",
+   "level": 2,
+   "example_en": "The ball is on the floor.",
+   "example_ar": "الكورة على الأرض."
+  },
+  {
+   "en": "goal",
+   "ar": "هدف",
+   "pos": "noun",
+   "category": "رياضة",
+   "level": 2,
+   "example_en": "He scores a goal.",
+   "example_ar": "هو بيجيب هدف."
+  },
+  {
+   "en": "match",
+   "ar": "ماتش",
+   "pos": "noun",
+   "category": "رياضة",
+   "level": 2,
+   "example_en": "The match is at eight.",
+   "example_ar": "الماتش الساعة تمانية."
+  },
+  {
+   "en": "team",
+   "ar": "فريق",
+   "pos": "noun",
+   "category": "رياضة",
+   "level": 2,
+   "example_en": "My team is strong.",
+   "example_ar": "فريقي قوي."
+  },
+  {
+   "en": "player",
+   "ar": "لاعب",
+   "pos": "noun",
+   "category": "رياضة",
+   "level": 2,
+   "example_en": "He is a good player.",
+   "example_ar": "هو لاعب كويس."
+  },
+  {
+   "en": "coach",
+   "ar": "مدرب",
+   "pos": "noun",
+   "category": "رياضة",
+   "level": 2,
+   "example_en": "The coach is kind.",
+   "example_ar": "المدرب طيب."
+  },
+  {
+   "en": "fan",
+   "ar": "مشجع",
+   "pos": "noun",
+   "category": "رياضة",
+   "level": 2,
+   "example_en": "I am a fan of this team.",
+   "example_ar": "أنا مشجع الفريق ده."
+  },
+  {
+   "en": "race",
+   "ar": "سباق",
+   "pos": "noun",
+   "category": "رياضة",
+   "level": 2,
+   "example_en": "I run in a race.",
+   "example_ar": "بجري في سباق."
+  },
+  {
+   "en": "score",
+   "ar": "يسجل",
+   "pos": "verb",
+   "category": "رياضة",
+   "level": 2,
+   "example_en": "He scores a goal.",
+   "example_ar": "هو بيسجل هدف."
+  },
+  {
+   "en": "point",
+   "ar": "نقطة",
+   "pos": "noun",
+   "category": "رياضة",
+   "level": 2,
+   "example_en": "I have one point.",
+   "example_ar": "عندي نقطة واحدة."
+  },
+  {
+   "en": "swimming",
+   "ar": "سباحة",
+   "pos": "noun",
+   "category": "رياضة",
+   "level": 2,
+   "example_en": "I like swimming.",
+   "example_ar": "بحب السباحة."
+  },
+  {
+   "en": "football",
+   "ar": "كورة قدم",
+   "pos": "noun",
+   "category": "رياضة",
+   "level": 2,
+   "example_en": "I play football.",
+   "example_ar": "بلعب كورة قدم."
+  },
+  {
+   "en": "chess",
+   "ar": "شطرنج",
+   "pos": "noun",
+   "category": "ألعاب",
+   "level": 2,
+   "example_en": "I play chess.",
+   "example_ar": "بلعب شطرنج."
+  },
+  {
+   "en": "game",
+   "ar": "لعبة",
+   "pos": "noun",
+   "category": "ألعاب",
+   "level": 2,
+   "example_en": "This game is fun.",
+   "example_ar": "اللعبة دي ممتعة."
+  },
+  {
+   "en": "fun",
+   "ar": "ممتع",
+   "pos": "adjective",
+   "category": "ألعاب",
+   "level": 2,
+   "example_en": "This game is fun.",
+   "example_ar": "اللعبة دي ممتعة."
+  },
+  {
+   "en": "toy",
+   "ar": "لعبة (طفل)",
+   "pos": "noun",
+   "category": "ألعاب",
+   "level": 2,
+   "example_en": "The baby has a toy.",
+   "example_ar": "البيبي عنده لعبة."
+  },
+  {
+   "en": "movie",
+   "ar": "فيلم",
+   "pos": "noun",
+   "category": "ترفيه",
+   "level": 2,
+   "example_en": "I watch a movie.",
+   "example_ar": "بتفرج على فيلم."
+  },
+  {
+   "en": "video",
+   "ar": "فيديو",
+   "pos": "noun",
+   "category": "ترفيه",
+   "level": 2,
+   "example_en": "I watch a video.",
+   "example_ar": "بتفرج على فيديو."
+  },
+  {
+   "en": "TV",
+   "ar": "تليفزيون",
+   "pos": "noun",
+   "category": "ترفيه",
+   "level": 2,
+   "example_en": "I watch TV.",
+   "example_ar": "بتفرج على التليفزيون."
+  },
+  {
+   "en": "photo",
+   "ar": "صورة (فوتو)",
+   "pos": "noun",
+   "category": "ترفيه",
+   "level": 2,
+   "example_en": "This is a photo of my family.",
+   "example_ar": "دي صورة لعيلتي."
+  },
+  {
+   "en": "internet",
+   "ar": "إنترنت",
+   "pos": "noun",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "I use the internet.",
+   "example_ar": "بستخدم الإنترنت."
+  },
+  {
+   "en": "computer",
+   "ar": "كمبيوتر",
+   "pos": "noun",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "I use a computer.",
+   "example_ar": "بستخدم كمبيوتر."
+  },
+  {
+   "en": "screen",
+   "ar": "شاشة",
+   "pos": "noun",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "The screen is big.",
+   "example_ar": "الشاشة كبيرة."
+  },
+  {
+   "en": "charger",
+   "ar": "شاحن",
+   "pos": "noun",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "I need a charger.",
+   "example_ar": "محتاج شاحن."
+  },
+  {
+   "en": "battery",
+   "ar": "بطارية",
+   "pos": "noun",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "My battery is empty.",
+   "example_ar": "بطاريتي فاضية."
+  },
+  {
+   "en": "app",
+   "ar": "تطبيق",
+   "pos": "noun",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "I use an app.",
+   "example_ar": "بستخدم تطبيق."
+  },
+  {
+   "en": "button",
+   "ar": "زرار",
+   "pos": "noun",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "Push the button.",
+   "example_ar": "اضغط الزرار."
+  },
+  {
+   "en": "sound",
+   "ar": "صوت",
+   "pos": "noun",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "The sound is loud.",
+   "example_ar": "الصوت عالي."
+  },
+  {
+   "en": "loud",
+   "ar": "عالي",
+   "pos": "adjective",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "The music is loud.",
+   "example_ar": "الموسيقى عالية."
+  },
+  {
+   "en": "voice",
+   "ar": "صوت (شخص)",
+   "pos": "noun",
+   "category": "جسم",
+   "level": 2,
+   "example_en": "Your voice is nice.",
+   "example_ar": "صوتك لطيف."
+  },
+  {
+   "en": "shower",
+   "ar": "دش",
+   "pos": "noun",
+   "category": "بيت",
+   "level": 2,
+   "example_en": "I take a shower.",
+   "example_ar": "باخد دش."
+  },
+  {
+   "en": "soap",
+   "ar": "صابون",
+   "pos": "noun",
+   "category": "بيت",
+   "level": 2,
+   "example_en": "I need soap.",
+   "example_ar": "محتاج صابون."
+  },
+  {
+   "en": "towel",
+   "ar": "فوطة",
+   "pos": "noun",
+   "category": "بيت",
+   "level": 2,
+   "example_en": "I need a towel.",
+   "example_ar": "محتاج فوطة."
+  },
+  {
+   "en": "shirt",
+   "ar": "قميص",
+   "pos": "noun",
+   "category": "لبس",
+   "level": 2,
+   "example_en": "My shirt is blue.",
+   "example_ar": "قميصي أزرق."
+  },
+  {
+   "en": "shoes",
+   "ar": "جزمة",
+   "pos": "noun",
+   "category": "لبس",
+   "level": 2,
+   "example_en": "My shoes are black.",
+   "example_ar": "جزمتي سودا."
+  },
+  {
+   "en": "hat",
+   "ar": "طاقية",
+   "pos": "noun",
+   "category": "لبس",
+   "level": 2,
+   "example_en": "I wear a hat.",
+   "example_ar": "بلبس طاقية."
+  },
+  {
+   "en": "wear",
+   "ar": "يلبس",
+   "pos": "verb",
+   "category": "لبس",
+   "level": 2,
+   "example_en": "I wear a shirt.",
+   "example_ar": "بلبس قميص."
+  },
+  {
+   "en": "clothes",
+   "ar": "هدوم",
+   "pos": "noun",
+   "category": "لبس",
+   "level": 2,
+   "example_en": "My clothes are clean.",
+   "example_ar": "هدومي نضيفة."
+  },
+  {
+   "en": "size",
+   "ar": "مقاس",
+   "pos": "noun",
+   "category": "لبس",
+   "level": 2,
+   "example_en": "What is your size?",
+   "example_ar": "مقاسك كام؟"
+  },
+  {
+   "en": "price",
+   "ar": "سعر",
+   "pos": "noun",
+   "category": "تسوق",
+   "level": 2,
+   "example_en": "What is the price?",
+   "example_ar": "السعر كام؟"
+  },
+  {
+   "en": "cost",
+   "ar": "يكلف",
+   "pos": "verb",
+   "category": "تسوق",
+   "level": 2,
+   "example_en": "How much does it cost?",
+   "example_ar": "بكام؟"
+  },
+  {
+   "en": "sell",
+   "ar": "يبيع",
+   "pos": "verb",
+   "category": "تسوق",
+   "level": 2,
+   "example_en": "I sell books.",
+   "example_ar": "ببيع كتب."
+  },
+  {
+   "en": "cash",
+   "ar": "كاش",
+   "pos": "noun",
+   "category": "تسوق",
+   "level": 2,
+   "example_en": "I pay cash.",
+   "example_ar": "بدفع كاش."
+  },
+  {
+   "en": "headache",
+   "ar": "صداع",
+   "pos": "noun",
+   "category": "جسم",
+   "level": 2,
+   "example_en": "I have a headache.",
+   "example_ar": "عندي صداع."
+  },
+  {
+   "en": "fever",
+   "ar": "حرارة",
+   "pos": "noun",
+   "category": "جسم",
+   "level": 2,
+   "example_en": "I have a fever.",
+   "example_ar": "عندي حرارة."
+  },
+  {
+   "en": "cough",
+   "ar": "كحة",
+   "pos": "noun",
+   "category": "جسم",
+   "level": 2,
+   "example_en": "I have a cough.",
+   "example_ar": "عندي كحة."
+  },
+  {
+   "en": "medicine",
+   "ar": "دوا",
+   "pos": "noun",
+   "category": "جسم",
+   "level": 2,
+   "example_en": "I need medicine.",
+   "example_ar": "محتاج دوا."
+  },
+  {
+   "en": "pharmacy",
+   "ar": "صيدلية",
+   "pos": "noun",
+   "category": "أماكن",
+   "level": 2,
+   "example_en": "The pharmacy is near.",
+   "example_ar": "الصيدلية قريبة."
+  },
+  {
+   "en": "health",
+   "ar": "صحة",
+   "pos": "noun",
+   "category": "جسم",
+   "level": 2,
+   "example_en": "Health is good.",
+   "example_ar": "الصحة كويسة."
+  },
+  {
+   "en": "pain",
+   "ar": "وجع",
+   "pos": "noun",
+   "category": "جسم",
+   "level": 2,
+   "example_en": "I have a pain in my leg.",
+   "example_ar": "عندي وجع في رجلي."
+  },
+  {
+   "en": "hurt",
+   "ar": "يوجع",
+   "pos": "verb",
+   "category": "جسم",
+   "level": 2,
+   "example_en": "My leg hurts.",
+   "example_ar": "رجلي بتوجعني."
+  },
+  {
+   "en": "ticket",
+   "ar": "تذكرة",
+   "pos": "noun",
+   "category": "سفر",
+   "level": 2,
+   "example_en": "I buy a ticket.",
+   "example_ar": "باشتري تذكرة."
+  },
+  {
+   "en": "passport",
+   "ar": "جواز سفر",
+   "pos": "noun",
+   "category": "سفر",
+   "level": 2,
+   "example_en": "I have my passport.",
+   "example_ar": "معايا جواز سفري."
+  },
+  {
+   "en": "airport",
+   "ar": "مطار",
+   "pos": "noun",
+   "category": "سفر",
+   "level": 2,
+   "example_en": "The airport is far.",
+   "example_ar": "المطار بعيد."
+  },
+  {
+   "en": "trip",
+   "ar": "رحلة",
+   "pos": "noun",
+   "category": "سفر",
+   "level": 2,
+   "example_en": "I have a trip.",
+   "example_ar": "عندي رحلة."
+  },
+  {
+   "en": "hotel",
+   "ar": "فندق",
+   "pos": "noun",
+   "category": "سفر",
+   "level": 2,
+   "example_en": "The hotel is nice.",
+   "example_ar": "الفندق لطيف."
+  },
+  {
+   "en": "map",
+   "ar": "خريطة",
+   "pos": "noun",
+   "category": "سفر",
+   "level": 2,
+   "example_en": "I look at the map.",
+   "example_ar": "ببص على الخريطة."
+  },
+  {
+   "en": "country",
+   "ar": "بلد",
+   "pos": "noun",
+   "category": "سفر",
+   "level": 2,
+   "example_en": "My country is big.",
+   "example_ar": "بلدي كبيرة."
+  },
+  {
+   "en": "world",
+   "ar": "عالم",
+   "pos": "noun",
+   "category": "سفر",
+   "level": 2,
+   "example_en": "The world is big.",
+   "example_ar": "العالم كبير."
+  },
+  {
+   "en": "life",
+   "ar": "حياة",
+   "pos": "noun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "Life is good.",
+   "example_ar": "الحياة حلوة."
+  },
+  {
+   "en": "dream",
+   "ar": "حلم",
+   "pos": "noun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "I have a dream.",
+   "example_ar": "عندي حلم."
+  },
+  {
+   "en": "plan",
+   "ar": "خطة",
+   "pos": "noun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "I have a plan.",
+   "example_ar": "عندي خطة."
+  },
+  {
+   "en": "reason",
+   "ar": "سبب",
+   "pos": "noun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "What is the reason?",
+   "example_ar": "إيه السبب؟"
+  },
+  {
+   "en": "chance",
+   "ar": "فرصة",
+   "pos": "noun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "I want a chance.",
+   "example_ar": "عاوز فرصة."
+  },
+  {
+   "en": "mistake",
+   "ar": "غلطة",
+   "pos": "noun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "I make a mistake.",
+   "example_ar": "بغلط."
+  },
+  {
+   "en": "habit",
+   "ar": "عادة",
+   "pos": "noun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "This is a good habit.",
+   "example_ar": "دي عادة كويسة."
+  },
+  {
+   "en": "hobby",
+   "ar": "هواية",
+   "pos": "noun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "My hobby is chess.",
+   "example_ar": "هوايتي الشطرنج."
+  },
+  {
+   "en": "story",
+   "ar": "حكاية",
+   "pos": "noun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "I read a story.",
+   "example_ar": "بقرا حكاية."
+  },
+  {
+   "en": "history",
+   "ar": "تاريخ",
+   "pos": "noun",
+   "category": "مدرسة",
+   "level": 2,
+   "example_en": "I like history.",
+   "example_ar": "بحب التاريخ."
+  },
+  {
+   "en": "math",
+   "ar": "رياضيات",
+   "pos": "noun",
+   "category": "مدرسة",
+   "level": 2,
+   "example_en": "I like math.",
+   "example_ar": "بحب الرياضيات."
+  },
+  {
+   "en": "science",
+   "ar": "علوم",
+   "pos": "noun",
+   "category": "مدرسة",
+   "level": 2,
+   "example_en": "Science is fun.",
+   "example_ar": "العلوم ممتعة."
+  },
+  {
+   "en": "homework",
+   "ar": "واجب",
+   "pos": "noun",
+   "category": "مدرسة",
+   "level": 2,
+   "example_en": "I do my homework.",
+   "example_ar": "بعمل واجبي."
+  },
+  {
+   "en": "exam",
+   "ar": "امتحان",
+   "pos": "noun",
+   "category": "مدرسة",
+   "level": 2,
+   "example_en": "I have an exam.",
+   "example_ar": "عندي امتحان."
+  },
+  {
+   "en": "library",
+   "ar": "مكتبة",
+   "pos": "noun",
+   "category": "مدرسة",
+   "level": 2,
+   "example_en": "The library is quiet.",
+   "example_ar": "المكتبة هادية."
+  },
+  {
+   "en": "dictionary",
+   "ar": "قاموس",
+   "pos": "noun",
+   "category": "مدرسة",
+   "level": 2,
+   "example_en": "I use a dictionary.",
+   "example_ar": "بستخدم قاموس."
+  },
+  {
+   "en": "engineer",
+   "ar": "مهندس",
+   "pos": "noun",
+   "category": "شغل",
+   "level": 2,
+   "example_en": "My uncle is an engineer.",
+   "example_ar": "عمي مهندس."
+  },
+  {
+   "en": "nurse",
+   "ar": "ممرضة",
+   "pos": "noun",
+   "category": "شغل",
+   "level": 2,
+   "example_en": "The nurse is kind.",
+   "example_ar": "الممرضة طيبة."
+  },
+  {
+   "en": "farmer",
+   "ar": "فلاح",
+   "pos": "noun",
+   "category": "شغل",
+   "level": 2,
+   "example_en": "The farmer works every day.",
+   "example_ar": "الفلاح بيشتغل كل يوم."
+  },
+  {
+   "en": "worker",
+   "ar": "عامل",
+   "pos": "noun",
+   "category": "شغل",
+   "level": 2,
+   "example_en": "The worker is tired.",
+   "example_ar": "العامل تعبان."
+  },
+  {
+   "en": "police",
+   "ar": "شرطة",
+   "pos": "noun",
+   "category": "شغل",
+   "level": 2,
+   "example_en": "The police are near.",
+   "example_ar": "الشرطة قريبة."
+  },
+  {
+   "en": "artist",
+   "ar": "فنان",
+   "pos": "noun",
+   "category": "شغل",
+   "level": 2,
+   "example_en": "The artist draws a tree.",
+   "example_ar": "الفنان بيرسم شجرة."
+  },
+  {
+   "en": "shopkeeper",
+   "ar": "صاحب محل",
+   "pos": "noun",
+   "category": "شغل",
+   "level": 2,
+   "example_en": "The shopkeeper is kind.",
+   "example_ar": "صاحب المحل طيب."
+  },
+  {
+   "en": "worried",
+   "ar": "قلقان",
+   "pos": "adjective",
+   "category": "مشاعر",
+   "level": 2,
+   "example_en": "I am worried.",
+   "example_ar": "أنا قلقان."
+  },
+  {
+   "en": "surprised",
+   "ar": "متفاجئ",
+   "pos": "adjective",
+   "category": "مشاعر",
+   "level": 2,
+   "example_en": "I am surprised.",
+   "example_ar": "أنا متفاجئ."
+  },
+  {
+   "en": "shy",
+   "ar": "خجول",
+   "pos": "adjective",
+   "category": "مشاعر",
+   "level": 2,
+   "example_en": "I am shy.",
+   "example_ar": "أنا خجول."
+  },
+  {
+   "en": "lonely",
+   "ar": "وحيد",
+   "pos": "adjective",
+   "category": "مشاعر",
+   "level": 2,
+   "example_en": "I am lonely.",
+   "example_ar": "أنا وحيد."
+  },
+  {
+   "en": "brave",
+   "ar": "شجاع",
+   "pos": "adjective",
+   "category": "مشاعر",
+   "level": 2,
+   "example_en": "He is brave.",
+   "example_ar": "هو شجاع."
+  },
+  {
+   "en": "lucky",
+   "ar": "محظوظ",
+   "pos": "adjective",
+   "category": "مشاعر",
+   "level": 2,
+   "example_en": "I am lucky.",
+   "example_ar": "أنا محظوظ."
+  },
+  {
+   "en": "smart",
+   "ar": "شاطر",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "He is smart.",
+   "example_ar": "هو شاطر."
+  },
+  {
+   "en": "lazy",
+   "ar": "كسلان",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "I am lazy today.",
+   "example_ar": "أنا كسلان النهارده."
+  },
+  {
+   "en": "polite",
+   "ar": "مؤدب",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "He is polite.",
+   "example_ar": "هو مؤدب."
+  },
+  {
+   "en": "rich",
+   "ar": "غني",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "He is rich.",
+   "example_ar": "هو غني."
+  },
+  {
+   "en": "poor",
+   "ar": "فقير",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "He is poor.",
+   "example_ar": "هو فقير."
+  },
+  {
+   "en": "wet",
+   "ar": "مبلول",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "My shirt is wet.",
+   "example_ar": "قميصي مبلول."
+  },
+  {
+   "en": "dry",
+   "ar": "ناشف",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "My shirt is dry.",
+   "example_ar": "قميصي ناشف."
+  },
+  {
+   "en": "soft",
+   "ar": "ناعم",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "The bed is soft.",
+   "example_ar": "السرير ناعم."
+  },
+  {
+   "en": "sweet",
+   "ar": "حلو (طعم)",
+   "pos": "adjective",
+   "category": "أكل",
+   "level": 2,
+   "example_en": "This tea is sweet.",
+   "example_ar": "الشاي ده حلو."
+  },
+  {
+   "en": "sour",
+   "ar": "حامض",
+   "pos": "adjective",
+   "category": "أكل",
+   "level": 2,
+   "example_en": "This juice is sour.",
+   "example_ar": "العصير ده حامض."
+  },
+  {
+   "en": "spicy",
+   "ar": "حار (أكل)",
+   "pos": "adjective",
+   "category": "أكل",
+   "level": 2,
+   "example_en": "The food is spicy.",
+   "example_ar": "الأكل حار."
+  },
+  {
+   "en": "fresh",
+   "ar": "طازة",
+   "pos": "adjective",
+   "category": "أكل",
+   "level": 2,
+   "example_en": "The bread is fresh.",
+   "example_ar": "العيش طازة."
+  },
+  {
+   "en": "delicious",
+   "ar": "طعمه حلو",
+   "pos": "adjective",
+   "category": "أكل",
+   "level": 2,
+   "example_en": "The food is delicious.",
+   "example_ar": "الأكل طعمه حلو."
+  },
+  {
+   "en": "dangerous",
+   "ar": "خطر",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "The road is dangerous.",
+   "example_ar": "الطريق خطر."
+  },
+  {
+   "en": "safe",
+   "ar": "آمن",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "This place is safe.",
+   "example_ar": "المكان ده آمن."
+  },
+  {
+   "en": "important",
+   "ar": "مهم",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "This is important.",
+   "example_ar": "ده مهم."
+  },
+  {
+   "en": "possible",
+   "ar": "ممكن",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "It is possible.",
+   "example_ar": "ده ممكن."
+  },
+  {
+   "en": "alone",
+   "ar": "لوحدي",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "I am alone.",
+   "example_ar": "أنا لوحدي."
+  },
+  {
+   "en": "together",
+   "ar": "مع بعض",
+   "pos": "adverb",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "We play together.",
+   "example_ar": "بنلعب مع بعض."
+  },
+  {
+   "en": "boat",
+   "ar": "مركب",
+   "pos": "noun",
+   "category": "مواصلات",
+   "level": 2,
+   "example_en": "The boat is slow.",
+   "example_ar": "المركب بطيء."
+  },
+  {
+   "en": "train",
+   "ar": "قطر",
+   "pos": "noun",
+   "category": "مواصلات",
+   "level": 2,
+   "example_en": "The train is fast.",
+   "example_ar": "القطر سريع."
+  },
+  {
+   "en": "plane",
+   "ar": "طيارة",
+   "pos": "noun",
+   "category": "مواصلات",
+   "level": 2,
+   "example_en": "The plane is fast.",
+   "example_ar": "الطيارة سريعة."
+  },
+  {
+   "en": "bicycle",
+   "ar": "عجلة",
+   "pos": "noun",
+   "category": "مواصلات",
+   "level": 2,
+   "example_en": "I ride a bicycle.",
+   "example_ar": "بركب عجلة."
+  }
+ ]
+}

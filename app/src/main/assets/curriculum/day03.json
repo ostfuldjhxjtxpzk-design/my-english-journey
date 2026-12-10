@@ -1,0 +1,131 @@
+{
+ "day": 3,
+ "stage": 1,
+ "title_ar": "ده وده: حاجات حواليك",
+ "goals_ar": [
+  "تراجع I have",
+  "تسمّي الحاجات اللي قدامك باستخدام This is وThat is"
+ ],
+ "vocab": [
+  {
+   "en": "this",
+   "ar": "ده (قريب)",
+   "example_en": "This is a book.",
+   "example_ar": "ده كتاب."
+  },
+  {
+   "en": "that",
+   "ar": "ده (بعيد)",
+   "example_en": "That is a door.",
+   "example_ar": "ده باب."
+  },
+  {
+   "en": "book",
+   "ar": "كتاب",
+   "example_en": "This is my book.",
+   "example_ar": "ده كتابي."
+  },
+  {
+   "en": "table",
+   "ar": "ترابيزة",
+   "example_en": "That is a table.",
+   "example_ar": "دي ترابيزة."
+  },
+  {
+   "en": "chair",
+   "ar": "كرسي",
+   "example_en": "This is a chair.",
+   "example_ar": "ده كرسي."
+  },
+  {
+   "en": "water",
+   "ar": "مية",
+   "example_en": "This is water.",
+   "example_ar": "دي مية."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "this للحاجة القريبة منك، that للحاجة البعيدة.",
+  "why_ar": "عشان تشاور على الحاجات وتسمّيها.",
+  "structure": "This/That is + حاجة",
+  "positive": "This is a book.",
+  "negative": "This is not a book.",
+  "question": "Is this a book?",
+  "common_mistake_ar": "متنساش a قبل الحاجة المفردة: a book مش book."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "What is this?",
+   "ar": "ده إيه؟"
+  },
+  {
+   "speaker": "Student",
+   "en": "This is a book.",
+   "ar": "ده كتاب."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "And what is that?",
+   "ar": "وده إيه؟"
+  },
+  {
+   "speaker": "Student",
+   "en": "That is a table.",
+   "ar": "ده ترابيزة."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Is this water?",
+   "ar": "ده مية؟"
+  },
+  {
+   "speaker": "Student",
+   "en": "Yes, this is water.",
+   "ar": "أيوه، دي مية."
+  }
+ ],
+ "tasks_ar": [
+  "شاور على 5 حاجات حواليك وقول This is أو That is",
+  "اسأل نفسك Is this a chair? وجاوب",
+  "اكتب جملة بـ I have وجملة بـ This is"
+ ],
+ "quiz": [
+  {
+   "q_ar": "حاجة قريبة منك، تقول:",
+   "options": [
+    "This is a book.",
+    "That is a book.",
+    "Those book."
+   ],
+   "answer": "This is a book."
+  },
+  {
+   "q_ar": "معنى chair؟",
+   "options": [
+    "كرسي",
+    "ترابيزة",
+    "باب"
+   ],
+   "answer": "كرسي"
+  },
+  {
+   "q_ar": "نفي This is a book؟",
+   "options": [
+    "This is not a book.",
+    "This not is a book.",
+    "This no book."
+   ],
+   "answer": "This is not a book."
+  },
+  {
+   "q_ar": "إزاي تسأل 'ده كتاب؟'",
+   "options": [
+    "Is this a book?",
+    "This is a book?",
+    "Are this book?"
+   ],
+   "answer": "Is this a book?"
+  }
+ ]
+}

@@ -1,0 +1,520 @@
+{
+ "batch": 13,
+ "batch_size": 57,
+ "cumulative_count": 2028,
+ "words": [
+  {
+   "en": "shot",
+   "ar": "لقطة (أو تسديدة)",
+   "pos": "noun",
+   "category": "ترفيه",
+   "level": 2,
+   "example_en": "Take a shot of the sea.",
+   "example_ar": "خد لقطة للبحر."
+  },
+  {
+   "en": "pocket",
+   "ar": "جيب",
+   "pos": "noun",
+   "category": "لبس",
+   "level": 2,
+   "example_en": "Put your phone in your pocket.",
+   "example_ar": "حط موبايلك في جيبك."
+  },
+  {
+   "en": "rose",
+   "ar": "وردة",
+   "pos": "noun",
+   "category": "طبيعة",
+   "level": 2,
+   "example_en": "He gave her a red rose.",
+   "example_ar": "هو إداها وردة حمرا."
+  },
+  {
+   "en": "freedom",
+   "ar": "حرية",
+   "pos": "noun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "People love their freedom.",
+   "example_ar": "الناس بتحب حريتها."
+  },
+  {
+   "en": "argument",
+   "ar": "خناقة (أو جدال)",
+   "pos": "noun",
+   "category": "ناس",
+   "level": 2,
+   "example_en": "They had a small argument today.",
+   "example_ar": "اتخانقوا خناقة صغيرة النهارده."
+  },
+  {
+   "en": "competition",
+   "ar": "مسابقة (أو منافسة)",
+   "pos": "noun",
+   "category": "رياضة",
+   "level": 2,
+   "example_en": "She won the school competition.",
+   "example_ar": "هي كسبت مسابقة المدرسة."
+  },
+  {
+   "en": "joint",
+   "ar": "مفصل (أو مشترك)",
+   "pos": "noun",
+   "category": "جسم",
+   "level": 2,
+   "example_en": "My knee joint hurts today.",
+   "example_ar": "مفصل ركبتي بيوجعني النهارده."
+  },
+  {
+   "en": "premium",
+   "ar": "مميز (أو درجة أولى)",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "They sell premium coffee here.",
+   "example_ar": "بيبيعوا قهوة درجة أولى هنا."
+  },
+  {
+   "en": "attorney",
+   "ar": "محامي",
+   "pos": "noun",
+   "category": "شغل",
+   "level": 2,
+   "example_en": "He needs to call his attorney.",
+   "example_ar": "هو محتاج يكلم المحامي بتاعه."
+  },
+  {
+   "en": "upgrade",
+   "ar": "يحدّث (أو يطوّر)",
+   "pos": "verb",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "I want to upgrade my phone.",
+   "example_ar": "عايز أحدّث موبايلي."
+  },
+  {
+   "en": "factor",
+   "ar": "عامل (مؤثر)",
+   "pos": "noun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "Time is a very important factor.",
+   "example_ar": "الوقت عامل مهم جداً."
+  },
+  {
+   "en": "stream",
+   "ar": "مجرى مية صغير (أو بث مباشر)",
+   "pos": "noun",
+   "category": "طبيعة",
+   "level": 2,
+   "example_en": "We saw fish in the stream.",
+   "example_ar": "شفنا سمك في مجرى المية الصغير."
+  },
+  {
+   "en": "eastern",
+   "ar": "شرقي",
+   "pos": "adjective",
+   "category": "أماكن",
+   "level": 2,
+   "example_en": "They live on the eastern side.",
+   "example_ar": "هم عايشين في الناحية الشرقية."
+  },
+  {
+   "en": "therapy",
+   "ar": "علاج",
+   "pos": "noun",
+   "category": "جسم",
+   "level": 2,
+   "example_en": "He goes to therapy every week.",
+   "example_ar": "هو بيروح العلاج كل أسبوع."
+  },
+  {
+   "en": "upper",
+   "ar": "فوقاني (أو علوي)",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "Look at the upper shelf.",
+   "example_ar": "بص على الرف الفوقاني."
+  },
+  {
+   "en": "administrative",
+   "ar": "إداري",
+   "pos": "adjective",
+   "category": "شغل",
+   "level": 2,
+   "example_en": "She does administrative work every day.",
+   "example_ar": "هي بتعمل شغل إداري كل يوم."
+  },
+  {
+   "en": "prime",
+   "ar": "أساسي (أو ممتاز)",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "This house has a prime location.",
+   "example_ar": "البيت ده مكانه ممتاز."
+  },
+  {
+   "en": "limit",
+   "ar": "حد (أقصى)",
+   "pos": "noun",
+   "category": "كميات",
+   "level": 2,
+   "example_en": "There is a speed limit here.",
+   "example_ar": "فيه حد للسرعة هنا."
+  },
+  {
+   "en": "creek",
+   "ar": "ترعة صغيرة",
+   "pos": "noun",
+   "category": "طبيعة",
+   "level": 2,
+   "example_en": "Kids play near the small creek.",
+   "example_ar": "الأطفال بيلعبوا جنب الترعة الصغيرة."
+  },
+  {
+   "en": "quantity",
+   "ar": "كمية",
+   "pos": "noun",
+   "category": "كميات",
+   "level": 2,
+   "example_en": "We need a small quantity only.",
+   "example_ar": "إحنا محتاجين كمية صغيرة بس."
+  },
+  {
+   "en": "urban",
+   "ar": "مدني (بتاع المدينة)",
+   "pos": "adjective",
+   "category": "أماكن",
+   "level": 2,
+   "example_en": "Many people like urban life.",
+   "example_ar": "ناس كتير بتحب حياة المدينة."
+  },
+  {
+   "en": "essential",
+   "ar": "ضروري (أو أساسي)",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "Water is essential for every person.",
+   "example_ar": "المية ضرورية لكل شخص."
+  },
+  {
+   "en": "platform",
+   "ar": "رصيف محطة (أو منصة)",
+   "pos": "noun",
+   "category": "مواصلات",
+   "level": 2,
+   "example_en": "The train stops at this platform.",
+   "example_ar": "القطر بيقف على الرصيف ده."
+  },
+  {
+   "en": "load",
+   "ar": "يحمّل",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Load the bags in the car.",
+   "example_ar": "حمّل الشنط في العربية."
+  },
+  {
+   "en": "affiliate",
+   "ar": "شريك (أو تابع)",
+   "pos": "noun",
+   "category": "شغل",
+   "level": 2,
+   "example_en": "Our shop has a new affiliate.",
+   "example_ar": "محلنا عنده شريك جديد."
+  },
+  {
+   "en": "labor",
+   "ar": "شغل (أو عمالة)",
+   "pos": "noun",
+   "category": "شغل",
+   "level": 2,
+   "example_en": "The job needs hard labor.",
+   "example_ar": "الشغلانة دي محتاجة شغل شاق."
+  },
+  {
+   "en": "immediately",
+   "ar": "فوراً (أو حالاً)",
+   "pos": "adverb",
+   "category": "وقت",
+   "level": 2,
+   "example_en": "Please come to my office immediately.",
+   "example_ar": "لو سمحت تعال مكتبي فوراً."
+  },
+  {
+   "en": "defense",
+   "ar": "دفاع",
+   "pos": "noun",
+   "category": "رياضة",
+   "level": 2,
+   "example_en": "Our team has a strong defense.",
+   "example_ar": "فريقنا عنده دفاع قوي."
+  },
+  {
+   "en": "recovery",
+   "ar": "تحسّن (أو شفاء)",
+   "pos": "noun",
+   "category": "جسم",
+   "level": 2,
+   "example_en": "We wish you a fast recovery.",
+   "example_ar": "بنتمنى لك شفاء سريع."
+  },
+  {
+   "en": "configuration",
+   "ar": "ضبط الإعدادات",
+   "pos": "noun",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "Check the new phone configuration.",
+   "example_ar": "راجع ضبط إعدادات الموبايل الجديد."
+  },
+  {
+   "en": "merchant",
+   "ar": "تاجر",
+   "pos": "noun",
+   "category": "شغل",
+   "level": 2,
+   "example_en": "The merchant sells fresh fruit here.",
+   "example_ar": "التاجر بيبيع فاكهة طازة هنا."
+  },
+  {
+   "en": "comprehensive",
+   "ar": "شامل",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "The book gives a comprehensive guide.",
+   "example_ar": "الكتاب بيدي دليل شامل."
+  },
+  {
+   "en": "expert",
+   "ar": "خبير",
+   "pos": "noun",
+   "category": "ناس",
+   "level": 2,
+   "example_en": "My uncle is a computer expert.",
+   "example_ar": "عمي خبير كمبيوتر."
+  },
+  {
+   "en": "universal",
+   "ar": "عالمي (أو عام للكل)",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "A smile is a universal sign.",
+   "example_ar": "الابتسامة علامة عالمية."
+  },
+  {
+   "en": "protect",
+   "ar": "يحمي",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Parents always protect their young kids.",
+   "example_ar": "الأهل دايماً بيحموا عيالهم الصغيرين."
+  },
+  {
+   "en": "solid",
+   "ar": "صلب (أو جامد)",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "This door is very solid.",
+   "example_ar": "الباب ده جامد جداً."
+  },
+  {
+   "en": "presentation",
+   "ar": "عرض تقديمي",
+   "pos": "noun",
+   "category": "شغل",
+   "level": 2,
+   "example_en": "I have a presentation at work.",
+   "example_ar": "عندي عرض تقديمي في الشغل."
+  },
+  {
+   "en": "compliance",
+   "ar": "التزام (بالقواعد)",
+   "pos": "noun",
+   "category": "شغل",
+   "level": 2,
+   "example_en": "Work safety needs full compliance.",
+   "example_ar": "أمان الشغل محتاج التزام كامل."
+  },
+  {
+   "en": "prevent",
+   "ar": "يمنع",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Wash hands to prevent getting sick.",
+   "example_ar": "اغسل إيدك عشان تمنع التعب."
+  },
+  {
+   "en": "theme",
+   "ar": "فكرة رئيسية (أو شكل)",
+   "pos": "noun",
+   "category": "ترفيه",
+   "level": 2,
+   "example_en": "What is the story theme?",
+   "example_ar": "إيه الفكرة الرئيسية للقصة؟"
+  },
+  {
+   "en": "campaign",
+   "ar": "حملة",
+   "pos": "noun",
+   "category": "شغل",
+   "level": 2,
+   "example_en": "Our shop started a new campaign.",
+   "example_ar": "محلنا بدأ حملة جديدة."
+  },
+  {
+   "en": "marine",
+   "ar": "بحري",
+   "pos": "adjective",
+   "category": "طبيعة",
+   "level": 2,
+   "example_en": "She loves studying marine life.",
+   "example_ar": "هي بتحب دراسة الحياة البحرية."
+  },
+  {
+   "en": "improvement",
+   "ar": "تحسّن",
+   "pos": "noun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "I see a big improvement now.",
+   "example_ar": "أنا شايف تحسّن كبير دلوقتي."
+  },
+  {
+   "en": "guitar",
+   "ar": "جيتار",
+   "pos": "noun",
+   "category": "ترفيه",
+   "level": 2,
+   "example_en": "He plays the guitar very well.",
+   "example_ar": "هو بيعزف جيتار كويس جداً."
+  },
+  {
+   "en": "spirit",
+   "ar": "روح (أو معنويات)",
+   "pos": "noun",
+   "category": "مشاعر",
+   "level": 2,
+   "example_en": "Our team has a great spirit.",
+   "example_ar": "فريقنا عنده روح عالية."
+  },
+  {
+   "en": "challenge",
+   "ar": "تحدي",
+   "pos": "noun",
+   "category": "ألعاب",
+   "level": 2,
+   "example_en": "This new game is a challenge.",
+   "example_ar": "اللعبة الجديدة دي تحدي."
+  },
+  {
+   "en": "acceptance",
+   "ar": "قبول (أو موافقة)",
+   "pos": "noun",
+   "category": "مشاعر",
+   "level": 2,
+   "example_en": "She got an acceptance letter today.",
+   "example_ar": "هي وصلها جواب قبول النهارده."
+  },
+  {
+   "en": "seem",
+   "ar": "يبان (أو يبدو)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "You seem very happy today.",
+   "example_ar": "باين عليك مبسوط أوي النهارده."
+  },
+  {
+   "en": "towards",
+   "ar": "ناحية (أو تجاه)",
+   "pos": "preposition",
+   "category": "حروف جر",
+   "level": 2,
+   "example_en": "Walk towards the big red door.",
+   "example_ar": "امشي ناحية الباب الأحمر الكبير."
+  },
+  {
+   "en": "hire",
+   "ar": "يوظف (أو يأجر)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "We want to hire two people.",
+   "example_ar": "إحنا عايزين نوظف شخصين."
+  },
+  {
+   "en": "suggest",
+   "ar": "يقترح",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "I suggest we eat fish today.",
+   "example_ar": "أقترح ناكل سمك النهارده."
+  },
+  {
+   "en": "branch",
+   "ar": "فرع (شجرة أو شركة)",
+   "pos": "noun",
+   "category": "طبيعة",
+   "level": 2,
+   "example_en": "A bird sits on the branch.",
+   "example_ar": "في عصفور قاعد على الفرع."
+  },
+  {
+   "en": "serve",
+   "ar": "يقدم (أكل) أو يخدم",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "They serve hot tea here.",
+   "example_ar": "بيقدموا شاي سخن هنا."
+  },
+  {
+   "en": "magic",
+   "ar": "سحر",
+   "pos": "noun",
+   "category": "ترفيه",
+   "level": 2,
+   "example_en": "Kids love watching magic shows.",
+   "example_ar": "الأطفال بيحبوا يتفرجوا على عروض السحر."
+  },
+  {
+   "en": "mount",
+   "ar": "يركّب (أو يثبّت)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Mount the clock on the wall.",
+   "example_ar": "ركّب الساعة على الحيطة."
+  },
+  {
+   "en": "multimedia",
+   "ar": "وسائط متعددة (صوت وصورة)",
+   "pos": "noun",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "Students learn well with multimedia.",
+   "example_ar": "الطلبة بيتعلموا كويس بالوسائط المتعددة."
+  },
+  {
+   "en": "avoid",
+   "ar": "يتجنب (أو يبعد عن)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Avoid eating too much sugar.",
+   "example_ar": "تجنب أكل السكر الكتير."
+  }
+ ]
+}

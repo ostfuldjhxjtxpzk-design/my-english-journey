@@ -1,0 +1,1807 @@
+{
+ "batch": 5,
+ "batch_size": 200,
+ "cumulative_count": 1000,
+ "words": [
+  {
+   "en": "of",
+   "ar": "بتاع / من",
+   "pos": "preposition",
+   "category": "حروف جر",
+   "level": 2,
+   "example_en": "I want a cup of tea.",
+   "example_ar": "عايز كوباية شاي."
+  },
+  {
+   "en": "by",
+   "ar": "بـ / جنب (للمكان)",
+   "pos": "preposition",
+   "category": "حروف جر",
+   "level": 2,
+   "example_en": "I go to work by bus.",
+   "example_ar": "أنا بروح الشغل بالأتوبيس."
+  },
+  {
+   "en": "an",
+   "ar": "أداة نكرة (قبل حرف متحرك)",
+   "pos": "article",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "She eats an apple every day.",
+   "example_ar": "هي بتاكل تفاحة كل يوم."
+  },
+  {
+   "en": "if",
+   "ar": "لو",
+   "pos": "conjunction",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "Call me if you need help.",
+   "example_ar": "كلمني لو احتجت مساعدة."
+  },
+  {
+   "en": "search",
+   "ar": "يدور على (أو يبحث)",
+   "pos": "verb",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "I search for jobs online.",
+   "example_ar": "بدور على شغل أونلاين."
+  },
+  {
+   "en": "information",
+   "ar": "معلومات",
+   "pos": "noun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "I need more information now.",
+   "example_ar": "أنا محتاج معلومات أكتر دلوقتي."
+  },
+  {
+   "en": "site",
+   "ar": "موقع (على النت أو مكان)",
+   "pos": "noun",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "This web site is very useful.",
+   "example_ar": "الموقع ده مفيد جداً."
+  },
+  {
+   "en": "which",
+   "ar": "أنهي / اللي",
+   "pos": "determiner",
+   "category": "أسئلة",
+   "level": 2,
+   "example_en": "Which shirt do you like?",
+   "example_ar": "أنهي قميص عجبك؟"
+  },
+  {
+   "en": "any",
+   "ar": "أي",
+   "pos": "determiner",
+   "category": "كميات",
+   "level": 2,
+   "example_en": "Do you have any water?",
+   "example_ar": "معاك أي مية؟"
+  },
+  {
+   "en": "contact",
+   "ar": "يتواصل مع (أو يكلم)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Please contact me tomorrow morning.",
+   "example_ar": "لو سمحت تواصل معايا بكرة الصبح."
+  },
+  {
+   "en": "business",
+   "ar": "شغل / بيزنس",
+   "pos": "noun",
+   "category": "شغل",
+   "level": 2,
+   "example_en": "He runs a small business.",
+   "example_ar": "هو بيدير شغل صغير."
+  },
+  {
+   "en": "web",
+   "ar": "نت / شبكة الإنترنت",
+   "pos": "noun",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "I found it on the web.",
+   "example_ar": "لقيتها على النت."
+  },
+  {
+   "en": "pm",
+   "ar": "بالليل / بعد الضهر (للساعة)",
+   "pos": "adverb",
+   "category": "وقت",
+   "level": 2,
+   "example_en": "The shop closes at nine pm.",
+   "example_ar": "المحل بيقفل الساعة تسعة بالليل."
+  },
+  {
+   "en": "view",
+   "ar": "منظر (أو رأي)",
+   "pos": "noun",
+   "category": "طبيعة",
+   "level": 2,
+   "example_en": "The room has a nice view.",
+   "example_ar": "الأوضة ليها منظر حلو."
+  },
+  {
+   "en": "online",
+   "ar": "أونلاين / على النت",
+   "pos": "adverb",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "I buy my clothes online.",
+   "example_ar": "أنا بشتري هدومي أونلاين."
+  },
+  {
+   "en": "been",
+   "ar": "كان / راح (تصريف تالت)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "I have been to that store.",
+   "example_ar": "أنا روحت المحل ده قبل كده."
+  },
+  {
+   "en": "services",
+   "ar": "خدمات",
+   "pos": "noun",
+   "category": "شغل",
+   "level": 2,
+   "example_en": "This company offers great services.",
+   "example_ar": "الشركة دي بتقدم خدمات ممتازة."
+  },
+  {
+   "en": "click",
+   "ar": "يدوس (بالماوس)",
+   "pos": "verb",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "Click on the green button.",
+   "example_ar": "دوس على الزرار الأخضر."
+  },
+  {
+   "en": "its",
+   "ar": "بتاعه / بتاعها (لغير العاقل)",
+   "pos": "determiner",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "The dog likes its new bed.",
+   "example_ar": "الكلب بيحب سريره الجديد."
+  },
+  {
+   "en": "service",
+   "ar": "خدمة",
+   "pos": "noun",
+   "category": "شغل",
+   "level": 2,
+   "example_en": "The food and service are great.",
+   "example_ar": "الأكل والخدمة ممتازين."
+  },
+  {
+   "en": "than",
+   "ar": "من (للمقارنة)",
+   "pos": "preposition",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "My brother is taller than me.",
+   "example_ar": "أخويا أطول مني."
+  },
+  {
+   "en": "date",
+   "ar": "تاريخ (أو بلح)",
+   "pos": "noun",
+   "category": "وقت",
+   "level": 2,
+   "example_en": "What is the date today?",
+   "example_ar": "تاريخ النهاردة كام؟"
+  },
+  {
+   "en": "top",
+   "ar": "فوق خالص / قمة",
+   "pos": "noun",
+   "category": "أماكن",
+   "level": 2,
+   "example_en": "Put the box on the top.",
+   "example_ar": "حط الصندوق فوق خالص."
+  },
+  {
+   "en": "had",
+   "ar": "كان عنده / قضى (ماضي)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "We had a nice day yesterday.",
+   "example_ar": "قضينا يوم حلو إمبارح."
+  },
+  {
+   "en": "list",
+   "ar": "قائمة / ليستة",
+   "pos": "noun",
+   "category": "حاجات",
+   "level": 2,
+   "example_en": "Write a list before shopping.",
+   "example_ar": "اكتب ليستة قبل ما تتسوق."
+  },
+  {
+   "en": "state",
+   "ar": "حالة (أو ولاية)",
+   "pos": "noun",
+   "category": "حاجات",
+   "level": 2,
+   "example_en": "The house is in a bad state.",
+   "example_ar": "البيت في حالة وحشة."
+  },
+  {
+   "en": "re",
+   "ar": "بخصوص / عن",
+   "pos": "preposition",
+   "category": "شغل",
+   "level": 2,
+   "example_en": "Write to me re the job.",
+   "example_ar": "اكتبلي بخصوص الشغلانة."
+  },
+  {
+   "en": "used",
+   "ar": "مستعمل",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "He bought a used bike.",
+   "example_ar": "هو اشترى عجلة مستعملة."
+  },
+  {
+   "en": "most",
+   "ar": "معظم (أو أكتر)",
+   "pos": "determiner",
+   "category": "كميات",
+   "level": 2,
+   "example_en": "Most people like cold water.",
+   "example_ar": "معظم الناس بتحب المية الساقعة."
+  },
+  {
+   "en": "products",
+   "ar": "منتجات",
+   "pos": "noun",
+   "category": "تسوق",
+   "level": 2,
+   "example_en": "They sell fresh products here.",
+   "example_ar": "هما بيبيعوا منتجات طازة هنا."
+  },
+  {
+   "en": "data",
+   "ar": "بيانات / داتا",
+   "pos": "noun",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "Save your data on the phone.",
+   "example_ar": "احفظ بياناتك على التليفون."
+  },
+  {
+   "en": "product",
+   "ar": "منتج",
+   "pos": "noun",
+   "category": "تسوق",
+   "level": 2,
+   "example_en": "This product is very cheap.",
+   "example_ar": "المنتج ده رخيص جداً."
+  },
+  {
+   "en": "system",
+   "ar": "نظام / سيستم",
+   "pos": "noun",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "The new system works well.",
+   "example_ar": "السيستم الجديد شغال كويس."
+  },
+  {
+   "en": "post",
+   "ar": "ينشر (بوست) / يبعت بالبريد",
+   "pos": "verb",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "Do not post photos here.",
+   "example_ar": "ما تنشرش صور هنا."
+  },
+  {
+   "en": "add",
+   "ar": "يضيف / يزود",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Add some salt to the soup.",
+   "example_ar": "زود شوية ملح للشوربة."
+  },
+  {
+   "en": "policy",
+   "ar": "سياسة / نظام (في الشغل)",
+   "pos": "noun",
+   "category": "شغل",
+   "level": 2,
+   "example_en": "Read the store return policy.",
+   "example_ar": "اقرا سياسة الاسترجاع بتاعة المحل."
+  },
+  {
+   "en": "such",
+   "ar": "زي كده / بالشكل ده",
+   "pos": "determiner",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "I love such warm weather.",
+   "example_ar": "بحب الجو الدافي اللي زي ده."
+  },
+  {
+   "en": "available",
+   "ar": "متاح / موجود",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "Is this size available now?",
+   "example_ar": "هل المقاس ده متاح دلوقتي؟"
+  },
+  {
+   "en": "copyright",
+   "ar": "حقوق النشر / الملكية",
+   "pos": "noun",
+   "category": "شغل",
+   "level": 2,
+   "example_en": "Check the copyright on this book.",
+   "example_ar": "اتأكد من حقوق النشر في الكتاب ده."
+  },
+  {
+   "en": "support",
+   "ar": "دعم / مساعدة",
+   "pos": "noun",
+   "category": "شغل",
+   "level": 2,
+   "example_en": "Thank you for your support.",
+   "example_ar": "شكراً على دعمك."
+  },
+  {
+   "en": "best",
+   "ar": "أحسن / أفضل",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "She is my best friend.",
+   "example_ar": "هي أحسن صاحبة ليا."
+  },
+  {
+   "en": "software",
+   "ar": "برامج (كمبيوتر) / سوفت وير",
+   "pos": "noun",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "Update the software on your phone.",
+   "example_ar": "حدّث البرامج اللي على تليفونك."
+  },
+  {
+   "en": "jan",
+   "ar": "يناير (اختصار)",
+   "pos": "noun",
+   "category": "وقت",
+   "level": 2,
+   "example_en": "The weather is cold in Jan.",
+   "example_ar": "الجو بيبقى برد في يناير."
+  },
+  {
+   "en": "info",
+   "ar": "معلومات (اختصار)",
+   "pos": "noun",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "Send me the info soon.",
+   "example_ar": "ابعتلي المعلومات قريب."
+  },
+  {
+   "en": "rights",
+   "ar": "حقوق",
+   "pos": "noun",
+   "category": "ناس",
+   "level": 2,
+   "example_en": "Every student has equal rights.",
+   "example_ar": "كل طالب ليه حقوق متساوية."
+  },
+  {
+   "en": "public",
+   "ar": "عام / للكل",
+   "pos": "adjective",
+   "category": "أماكن",
+   "level": 2,
+   "example_en": "We walked in the public park.",
+   "example_ar": "اتمشينا في الجنينة العامة."
+  },
+  {
+   "en": "books",
+   "ar": "كتب",
+   "pos": "noun",
+   "category": "مدرسة",
+   "level": 2,
+   "example_en": "I read two books every month.",
+   "example_ar": "بقرا كتابين كل شهر."
+  },
+  {
+   "en": "high",
+   "ar": "عالي",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "That mountain is very high.",
+   "example_ar": "الجبل ده عالي جداً."
+  },
+  {
+   "en": "through",
+   "ar": "من خلال / عبر",
+   "pos": "preposition",
+   "category": "حروف جر",
+   "level": 2,
+   "example_en": "Look through the clean window.",
+   "example_ar": "بص من الشباك النضيف."
+  },
+  {
+   "en": "links",
+   "ar": "روابط (على النت)",
+   "pos": "noun",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "Click on the blue links.",
+   "example_ar": "دوس على الروابط الزرقا."
+  },
+  {
+   "en": "review",
+   "ar": "تقييم / مراجعة",
+   "pos": "noun",
+   "category": "تسوق",
+   "level": 2,
+   "example_en": "Read the product review first.",
+   "example_ar": "اقرا تقييم المنتج الأول."
+  },
+  {
+   "en": "years",
+   "ar": "سنين",
+   "pos": "noun",
+   "category": "وقت",
+   "level": 2,
+   "example_en": "I lived here for five years.",
+   "example_ar": "أنا عشت هنا خمس سنين."
+  },
+  {
+   "en": "order",
+   "ar": "طلب / أوردر (أو ترتيب)",
+   "pos": "noun",
+   "category": "تسوق",
+   "level": 2,
+   "example_en": "Your food order is ready now.",
+   "example_ar": "طلب الأكل بتاعك جاهز دلوقتي."
+  },
+  {
+   "en": "privacy",
+   "ar": "خصوصية",
+   "pos": "noun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "Please respect my privacy at home.",
+   "example_ar": "لو سمحت احترم خصوصيتي في البيت."
+  },
+  {
+   "en": "items",
+   "ar": "حاجات / أصناف",
+   "pos": "noun",
+   "category": "حاجات",
+   "level": 2,
+   "example_en": "Put all the items in bags.",
+   "example_ar": "حط كل الحاجات في الشنط."
+  },
+  {
+   "en": "company",
+   "ar": "شركة (أو صحبة)",
+   "pos": "noun",
+   "category": "شغل",
+   "level": 2,
+   "example_en": "She works in a big company.",
+   "example_ar": "هي بتشتغل في شركة كبيرة."
+  },
+  {
+   "en": "group",
+   "ar": "مجموعة / جروب",
+   "pos": "noun",
+   "category": "ناس",
+   "level": 2,
+   "example_en": "We study in a small group.",
+   "example_ar": "إحنا بنذاكر في مجموعة صغيرة."
+  },
+  {
+   "en": "sex",
+   "ar": "جنس (ذكر أو أنثى)",
+   "pos": "noun",
+   "category": "ناس",
+   "level": 2,
+   "example_en": "Write your sex on the form.",
+   "example_ar": "اكتب جنسك في الاستمارة."
+  },
+  {
+   "en": "user",
+   "ar": "مستخدم",
+   "pos": "noun",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "Each user needs a new password.",
+   "example_ar": "كل مستخدم محتاج كلمة سر جديدة."
+  },
+  {
+   "en": "said",
+   "ar": "قال (ماضي)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "He said hello to his friend.",
+   "example_ar": "هو قال أهلاً لصاحبه."
+  },
+  {
+   "en": "de",
+   "ar": "من / على (في عبارات أجنبية)",
+   "pos": "preposition",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "It became a de facto rule.",
+   "example_ar": "بقت قاعدة على أرض الواقع."
+  },
+  {
+   "en": "general",
+   "ar": "عام",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "I have a general idea now.",
+   "example_ar": "أنا عندي فكرة عامة دلوقتي."
+  },
+  {
+   "en": "research",
+   "ar": "بحث (علمي أو دراسة)",
+   "pos": "noun",
+   "category": "مدرسة",
+   "level": 2,
+   "example_en": "Students do research at the library.",
+   "example_ar": "الطلبة بيعملوا بحث في المكتبة."
+  },
+  {
+   "en": "january",
+   "ar": "شهر يناير",
+   "pos": "noun",
+   "category": "وقت",
+   "level": 2,
+   "example_en": "The weather is cold in January.",
+   "example_ar": "الجو بيبقى برد في يناير."
+  },
+  {
+   "en": "mail",
+   "ar": "بريد / جوابات",
+   "pos": "noun",
+   "category": "شغل",
+   "level": 2,
+   "example_en": "Did you check the mail today?",
+   "example_ar": "شفت البريد النهاردة؟"
+  },
+  {
+   "en": "reviews",
+   "ar": "تقييمات / آراء",
+   "pos": "noun",
+   "category": "تسوق",
+   "level": 2,
+   "example_en": "This restaurant has many good reviews.",
+   "example_ar": "المطعم ده عليه تقييمات حلوة كتير."
+  },
+  {
+   "en": "program",
+   "ar": "برنامج",
+   "pos": "noun",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "This computer program is very easy.",
+   "example_ar": "برنامج الكمبيوتر ده سهل جداً."
+  },
+  {
+   "en": "games",
+   "ar": "ألعاب",
+   "pos": "noun",
+   "category": "ألعاب",
+   "level": 2,
+   "example_en": "Kids love playing video games together.",
+   "example_ar": "الأطفال بيحبوا يلعبوا ألعاب فيديو مع بعض."
+  },
+  {
+   "en": "days",
+   "ar": "أيام",
+   "pos": "noun",
+   "category": "وقت",
+   "level": 2,
+   "example_en": "There are seven days a week.",
+   "example_ar": "في سبع أيام في الأسبوع."
+  },
+  {
+   "en": "management",
+   "ar": "إدارة",
+   "pos": "noun",
+   "category": "شغل",
+   "level": 2,
+   "example_en": "Good management helps the team win.",
+   "example_ar": "الإدارة الكويسة بتساعد الفريق يكسب."
+  },
+  {
+   "en": "united",
+   "ar": "متحد / متماسك",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "They work as a united team.",
+   "example_ar": "هما بيشتغلوا كفريق واحد متماسك."
+  },
+  {
+   "en": "real",
+   "ar": "حقيقي",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "Is this real gold or fake?",
+   "example_ar": "ده دهب حقيقي ولا تقليد؟"
+  },
+  {
+   "en": "item",
+   "ar": "حاجة / صنف / قطعة",
+   "pos": "noun",
+   "category": "حاجات",
+   "level": 2,
+   "example_en": "Every item here costs ten pounds.",
+   "example_ar": "كل قطعة هنا تمنها عشرة جنيه."
+  },
+  {
+   "en": "international",
+   "ar": "دولي / عالمي",
+   "pos": "adjective",
+   "category": "سفر",
+   "level": 2,
+   "example_en": "We arrived at the international airport.",
+   "example_ar": "وصلنا المطار الدولي."
+  },
+  {
+   "en": "center",
+   "ar": "نص / مركز",
+   "pos": "noun",
+   "category": "أماكن",
+   "level": 2,
+   "example_en": "Put the table in the center.",
+   "example_ar": "حط الترابيزة في النص."
+  },
+  {
+   "en": "store",
+   "ar": "محل / متجر",
+   "pos": "noun",
+   "category": "تسوق",
+   "level": 2,
+   "example_en": "The grocery store opens at eight.",
+   "example_ar": "محل البقالة بيفتح الساعة تمانية."
+  },
+  {
+   "en": "comments",
+   "ar": "تعليقات / كومنتات",
+   "pos": "noun",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "Read the comments under the video.",
+   "example_ar": "اقرا التعليقات تحت الفيديو."
+  },
+  {
+   "en": "made",
+   "ar": "عمل / صنع (ماضي)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Mom made a big cake today.",
+   "example_ar": "ماما عملت كيكة كبيرة النهاردة."
+  },
+  {
+   "en": "development",
+   "ar": "تطوير / نمو",
+   "pos": "noun",
+   "category": "شغل",
+   "level": 2,
+   "example_en": "Good food helps healthy body development.",
+   "example_ar": "الأكل الكويس بيساعد على نمو الجسم الصحي."
+  },
+  {
+   "en": "report",
+   "ar": "تقرير",
+   "pos": "noun",
+   "category": "شغل",
+   "level": 2,
+   "example_en": "I finished writing the report yesterday.",
+   "example_ar": "خلصت كتابة التقرير إمبارح."
+  },
+  {
+   "en": "off",
+   "ar": "مقفول / بعيد عن",
+   "pos": "adverb",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "Please turn the lights off now.",
+   "example_ar": "لو سمحت اطفي النور دلوقتي."
+  },
+  {
+   "en": "member",
+   "ar": "عضو",
+   "pos": "noun",
+   "category": "ناس",
+   "level": 2,
+   "example_en": "He is a new club member.",
+   "example_ar": "هو عضو جديد في النادي."
+  },
+  {
+   "en": "details",
+   "ar": "تفاصيل",
+   "pos": "noun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "Tell me all the story details.",
+   "example_ar": "احكيلي كل تفاصيل القصة."
+  },
+  {
+   "en": "terms",
+   "ar": "شروط (أو مصطلحات)",
+   "pos": "noun",
+   "category": "شغل",
+   "level": 2,
+   "example_en": "Read the terms before you sign.",
+   "example_ar": "اقرا الشروط قبل ما تمضي."
+  },
+  {
+   "en": "hotels",
+   "ar": "فنادق",
+   "pos": "noun",
+   "category": "سفر",
+   "level": 2,
+   "example_en": "There are nice hotels near here.",
+   "example_ar": "في فنادق حلوة قريبة من هنا."
+  },
+  {
+   "en": "type",
+   "ar": "نوع (أو يكتب على الكيبورد)",
+   "pos": "noun",
+   "category": "حاجات",
+   "level": 2,
+   "example_en": "What type of tea is this?",
+   "example_ar": "إيه نوع الشاي ده؟"
+  },
+  {
+   "en": "local",
+   "ar": "محلي / قريب",
+   "pos": "adjective",
+   "category": "أماكن",
+   "level": 2,
+   "example_en": "I buy fruit from local markets.",
+   "example_ar": "بشتري فاكهة من الأسواق المحلية."
+  },
+  {
+   "en": "using",
+   "ar": "بيستخدم / استخدام",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "She is using my pen now.",
+   "example_ar": "هي بتستخدم قلمي دلوقتي."
+  },
+  {
+   "en": "results",
+   "ar": "نتايج",
+   "pos": "noun",
+   "category": "مدرسة",
+   "level": 2,
+   "example_en": "Wait for the exam results tomorrow.",
+   "example_ar": "استنى نتايج الامتحان بكرة."
+  },
+  {
+   "en": "education",
+   "ar": "تعليم",
+   "pos": "noun",
+   "category": "مدرسة",
+   "level": 2,
+   "example_en": "Good education is important for kids.",
+   "example_ar": "التعليم الكويس مهم للأطفال."
+  },
+  {
+   "en": "national",
+   "ar": "قومي / وطني",
+   "pos": "adjective",
+   "category": "أماكن",
+   "level": 2,
+   "example_en": "We visited the big national museum.",
+   "example_ar": "زورنا المتحف القومي الكبير."
+  },
+  {
+   "en": "design",
+   "ar": "تصميم",
+   "pos": "noun",
+   "category": "شغل",
+   "level": 2,
+   "example_en": "I really like this shirt design.",
+   "example_ar": "عاجبني أوي تصميم القميص ده."
+  },
+  {
+   "en": "posted",
+   "ar": "نشر (بوست) / بعت",
+   "pos": "verb",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "She posted a nice picture online.",
+   "example_ar": "هي نشرت صورة حلوة أونلاين."
+  },
+  {
+   "en": "address",
+   "ar": "عنوان",
+   "pos": "noun",
+   "category": "أماكن",
+   "level": 2,
+   "example_en": "Write your home address right here.",
+   "example_ar": "اكتب عنوان بيتك هنا."
+  },
+  {
+   "en": "community",
+   "ar": "مجتمع / ناس المنطقة",
+   "pos": "noun",
+   "category": "ناس",
+   "level": 2,
+   "example_en": "Everyone helps in our small community.",
+   "example_ar": "الكل بيساعد في مجتمعنا الصغير."
+  },
+  {
+   "en": "within",
+   "ar": "في خلال / جوه",
+   "pos": "preposition",
+   "category": "حروف جر",
+   "level": 2,
+   "example_en": "Finish the work within two days.",
+   "example_ar": "خلص الشغل في خلال يومين."
+  },
+  {
+   "en": "states",
+   "ar": "حالات (أو ولايات)",
+   "pos": "noun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "Water has three different states.",
+   "example_ar": "المية ليها تلات حالات مختلفة."
+  },
+  {
+   "en": "area",
+   "ar": "منطقة / مساحة",
+   "pos": "noun",
+   "category": "أماكن",
+   "level": 2,
+   "example_en": "This area is very quiet today.",
+   "example_ar": "المنطقة دي هادية جداً النهاردة."
+  },
+  {
+   "en": "dvd",
+   "ar": "أسطوانة دي في دي",
+   "pos": "noun",
+   "category": "ترفيه",
+   "level": 2,
+   "example_en": "We watched a movie on DVD.",
+   "example_ar": "اتفرجنا على فيلم على دي في دي."
+  },
+  {
+   "en": "shipping",
+   "ar": "شحن / توصيل",
+   "pos": "noun",
+   "category": "تسوق",
+   "level": 2,
+   "example_en": "This store offers free shipping today.",
+   "example_ar": "المحل ده بيقدم شحن مجاني النهاردة."
+  },
+  {
+   "en": "reserved",
+   "ar": "محجوز",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "Sorry, this table is already reserved.",
+   "example_ar": "معلش، الترابيزة دي محجوزة بالفعل."
+  },
+  {
+   "en": "forum",
+   "ar": "منتدى (على النت)",
+   "pos": "noun",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "Ask your question on the forum.",
+   "example_ar": "اسأل سؤالك على المنتدى."
+  },
+  {
+   "en": "based",
+   "ar": "مقره في / مبني على",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "Our company is based here.",
+   "example_ar": "شركتنا مقرها هنا."
+  },
+  {
+   "en": "code",
+   "ar": "كود / رمز",
+   "pos": "noun",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "Enter the secret code to open.",
+   "example_ar": "دخل الكود السري عشان يفتح."
+  },
+  {
+   "en": "show",
+   "ar": "يوري / يعرض (أو عرض)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Please show me your new phone.",
+   "example_ar": "لو سمحت وريني تليفونك الجديد."
+  },
+  {
+   "en": "special",
+   "ar": "خاص / مميز",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "Today is a very special day.",
+   "example_ar": "النهاردة يوم مميز جداً."
+  },
+  {
+   "en": "prices",
+   "ar": "أسعار",
+   "pos": "noun",
+   "category": "تسوق",
+   "level": 2,
+   "example_en": "The prices here are very low.",
+   "example_ar": "الأسعار هنا قليلة جداً."
+  },
+  {
+   "en": "index",
+   "ar": "فهرس",
+   "pos": "noun",
+   "category": "مدرسة",
+   "level": 2,
+   "example_en": "Look at the book index first.",
+   "example_ar": "بص على فهرس الكتاب الأول."
+  },
+  {
+   "en": "being",
+   "ar": "كونه / موجود (أو كائن)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Thank you for being so kind.",
+   "example_ar": "شكراً إنك لطيف أوي كده."
+  },
+  {
+   "en": "women",
+   "ar": "ستات / نساء",
+   "pos": "noun",
+   "category": "ناس",
+   "level": 2,
+   "example_en": "These women work in the hospital.",
+   "example_ar": "الستات دول بيشتغلوا في المستشفى."
+  },
+  {
+   "en": "sign",
+   "ar": "يافطة / علامة (أو يمضي)",
+   "pos": "noun",
+   "category": "أماكن",
+   "level": 2,
+   "example_en": "Read the big sign outside first.",
+   "example_ar": "اقرا اليافطة الكبيرة اللي بره الأول."
+  },
+  {
+   "en": "file",
+   "ar": "ملف / فايل",
+   "pos": "noun",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "Save the file on your computer.",
+   "example_ar": "احفظ الملف على الكمبيوتر بتاعك."
+  },
+  {
+   "en": "link",
+   "ar": "رابط / لينك",
+   "pos": "noun",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "Send me the video link please.",
+   "example_ar": "ابعتلي لينك الفيديو لو سمحت."
+  },
+  {
+   "en": "technology",
+   "ar": "تكنولوجيا",
+   "pos": "noun",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "Modern technology makes our life easier.",
+   "example_ar": "التكنولوجيا الحديثة بتخلي حياتنا أسهل."
+  },
+  {
+   "en": "south",
+   "ar": "جنوب",
+   "pos": "noun",
+   "category": "أماكن",
+   "level": 2,
+   "example_en": "Our house is in the south.",
+   "example_ar": "بيتنا في الجنوب."
+  },
+  {
+   "en": "case",
+   "ar": "جراب (أو حالة / قضية)",
+   "pos": "noun",
+   "category": "حاجات",
+   "level": 2,
+   "example_en": "I bought a new phone case.",
+   "example_ar": "اشتريت جراب جديد للتليفون."
+  },
+  {
+   "en": "project",
+   "ar": "مشروع",
+   "pos": "noun",
+   "category": "شغل",
+   "level": 2,
+   "example_en": "We finished the school project today.",
+   "example_ar": "خلصنا مشروع المدرسة النهاردة."
+  },
+  {
+   "en": "pages",
+   "ar": "صفحات",
+   "pos": "noun",
+   "category": "مدرسة",
+   "level": 2,
+   "example_en": "Read ten pages before you sleep.",
+   "example_ar": "اقرا عشر صفحات قبل ما تنام."
+  },
+  {
+   "en": "uk",
+   "ar": "بريطانيا / المملكة المتحدة",
+   "pos": "noun",
+   "category": "أماكن",
+   "level": 2,
+   "example_en": "My cousin studies in the UK.",
+   "example_ar": "ابن عمي بيدرس في بريطانيا."
+  },
+  {
+   "en": "version",
+   "ar": "نسخة / إصدار",
+   "pos": "noun",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "Download the new app version now.",
+   "example_ar": "نزّل النسخة الجديدة من التطبيق دلوقتي."
+  },
+  {
+   "en": "section",
+   "ar": "قسم / جزء",
+   "pos": "noun",
+   "category": "أماكن",
+   "level": 2,
+   "example_en": "The books are in this section.",
+   "example_ar": "الكتب في القسم ده."
+  },
+  {
+   "en": "own",
+   "ar": "يملك (أو بتاعه الخاص)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "They own a big red car.",
+   "example_ar": "هما بيملكوا عربية حمرا كبيرة."
+  },
+  {
+   "en": "found",
+   "ar": "لقى (ماضي)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "I found my lost keys today.",
+   "example_ar": "لقيت مفاتيحي اللي ضاعت النهاردة."
+  },
+  {
+   "en": "sports",
+   "ar": "رياضة",
+   "pos": "noun",
+   "category": "رياضة",
+   "level": 2,
+   "example_en": "He likes watching sports on TV.",
+   "example_ar": "هو بيحب يتفرج على الرياضة في التليفزيون."
+  },
+  {
+   "en": "related",
+   "ar": "مرتبط بـ / ليه علاقة",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "These two questions are closely related.",
+   "example_ar": "السؤالين دول مرتبطين ببعض أوي."
+  },
+  {
+   "en": "security",
+   "ar": "أمن / أمان",
+   "pos": "noun",
+   "category": "شغل",
+   "level": 2,
+   "example_en": "The building has good security cameras.",
+   "example_ar": "المبنى فيه كاميرات أمن كويسة."
+  },
+  {
+   "en": "county",
+   "ar": "مقاطعة / محافظة",
+   "pos": "noun",
+   "category": "أماكن",
+   "level": 2,
+   "example_en": "They live in a quiet county.",
+   "example_ar": "هما عايشين في مقاطعة هادية."
+  },
+  {
+   "en": "american",
+   "ar": "أمريكي",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "I like watching old American movies.",
+   "example_ar": "بحب أتفرج على الأفلام الأمريكية القديمة."
+  },
+  {
+   "en": "members",
+   "ar": "أعضاء",
+   "pos": "noun",
+   "category": "ناس",
+   "level": 2,
+   "example_en": "All team members arrived on time.",
+   "example_ar": "كل أعضاء الفريق وصلوا في ميعادهم."
+  },
+  {
+   "en": "power",
+   "ar": "قوة / طاقة (أو كهربا)",
+   "pos": "noun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "The storm cut off the power.",
+   "example_ar": "العاصفة قطعت الكهربا."
+  },
+  {
+   "en": "care",
+   "ar": "يهتم (أو رعاية)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Parents always care about their kids.",
+   "example_ar": "الأهل دايماً بيهتموا بأولادهم."
+  },
+  {
+   "en": "network",
+   "ar": "شبكة",
+   "pos": "noun",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "The phone network is weak here.",
+   "example_ar": "شبكة التليفون ضعيفة هنا."
+  },
+  {
+   "en": "systems",
+   "ar": "أنظمة / سيستمز",
+   "pos": "noun",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "New security systems protect the bank.",
+   "example_ar": "أنظمة الأمان الجديدة بتحمي البنك."
+  },
+  {
+   "en": "total",
+   "ar": "إجمالي / المجموع",
+   "pos": "noun",
+   "category": "أرقام",
+   "level": 2,
+   "example_en": "The total is fifty pounds only.",
+   "example_ar": "الإجمالي خمسين جنيه بس."
+  },
+  {
+   "en": "end",
+   "ar": "نهاية",
+   "pos": "noun",
+   "category": "وقت",
+   "level": 2,
+   "example_en": "Wait until the end of class.",
+   "example_ar": "استنى لحد نهاية الحصة."
+  },
+  {
+   "en": "following",
+   "ar": "التالي / اللي جاي",
+   "pos": "adjective",
+   "category": "وقت",
+   "level": 2,
+   "example_en": "We left early the following morning.",
+   "example_ar": "مشينا بدري تاني يوم الصبح."
+  },
+  {
+   "en": "download",
+   "ar": "يحمّل / ينزّل (ملف)",
+   "pos": "verb",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "Download this game for free today.",
+   "example_ar": "نزّل اللعبة دي ببلاش النهاردة."
+  },
+  {
+   "en": "per",
+   "ar": "لكل / في الـ",
+   "pos": "preposition",
+   "category": "حروف جر",
+   "level": 2,
+   "example_en": "Apples cost ten pounds per kilo.",
+   "example_ar": "التفاح بعشرة جنيه للكيلو."
+  },
+  {
+   "en": "access",
+   "ar": "دخول / وصول",
+   "pos": "noun",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "You need a key for access.",
+   "example_ar": "أنت محتاج مفتاح عشان تدخل."
+  },
+  {
+   "en": "north",
+   "ar": "شمال",
+   "pos": "noun",
+   "category": "أماكن",
+   "level": 2,
+   "example_en": "Their farm is in the north.",
+   "example_ar": "مزرعتهم في الشمال."
+  },
+  {
+   "en": "resources",
+   "ar": "موارد / مصادر",
+   "pos": "noun",
+   "category": "شغل",
+   "level": 2,
+   "example_en": "The library has great learning resources.",
+   "example_ar": "المكتبة فيها مصادر تعليمية ممتازة."
+  },
+  {
+   "en": "current",
+   "ar": "حالي / دلوقتي",
+   "pos": "adjective",
+   "category": "وقت",
+   "level": 2,
+   "example_en": "What is your current home address?",
+   "example_ar": "إيه عنوان بيتك الحالي؟"
+  },
+  {
+   "en": "posts",
+   "ar": "منشورات / بوستات",
+   "pos": "noun",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "I read your new posts today.",
+   "example_ar": "قريت بوستاتك الجديدة النهاردة."
+  },
+  {
+   "en": "media",
+   "ar": "إعلام / ميديا",
+   "pos": "noun",
+   "category": "ترفيه",
+   "level": 2,
+   "example_en": "Social media is very popular today.",
+   "example_ar": "السوشيال ميديا منتشرة جداً النهاردة."
+  },
+  {
+   "en": "law",
+   "ar": "قانون",
+   "pos": "noun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "Drivers must follow the traffic law.",
+   "example_ar": "السواقين لازم يلتزموا بقانون المرور."
+  },
+  {
+   "en": "control",
+   "ar": "يتحكم في / يسيطر على",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Try to control your anger now.",
+   "example_ar": "حاول تتحكم في غضبك دلوقتي."
+  },
+  {
+   "en": "pictures",
+   "ar": "صور",
+   "pos": "noun",
+   "category": "حاجات",
+   "level": 2,
+   "example_en": "We took many pictures at lunch.",
+   "example_ar": "اتصورنا صور كتير وقت الغدا."
+  },
+  {
+   "en": "art",
+   "ar": "فن / رسم",
+   "pos": "noun",
+   "category": "ترفيه",
+   "level": 2,
+   "example_en": "I really love modern art.",
+   "example_ar": "أنا بحب الفن الحديث أوي."
+  },
+  {
+   "en": "personal",
+   "ar": "شخصي",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "This is a personal question.",
+   "example_ar": "ده سؤال شخصي."
+  },
+  {
+   "en": "since",
+   "ar": "من وقت / عشان (بسبب)",
+   "pos": "preposition",
+   "category": "حروف جر",
+   "level": 2,
+   "example_en": "I have lived here since Monday.",
+   "example_ar": "أنا عايش هنا من يوم الاتنين."
+  },
+  {
+   "en": "including",
+   "ar": "شامل / ومن ضمنهم",
+   "pos": "preposition",
+   "category": "حروف جر",
+   "level": 2,
+   "example_en": "Five people came, including my brother.",
+   "example_ar": "خمس أشخاص جم، ومن ضمنهم أخويا."
+  },
+  {
+   "en": "guide",
+   "ar": "مرشد / دليل",
+   "pos": "noun",
+   "category": "سفر",
+   "level": 2,
+   "example_en": "The tour guide showed us around.",
+   "example_ar": "المرشد السياحي فرجنا على المكان."
+  },
+  {
+   "en": "directory",
+   "ar": "دليل (أسماء أو محلات)",
+   "pos": "noun",
+   "category": "حاجات",
+   "level": 2,
+   "example_en": "Check the store directory near the door.",
+   "example_ar": "بص في دليل المحلات اللي جنب الباب."
+  },
+  {
+   "en": "location",
+   "ar": "موقع / مكان",
+   "pos": "noun",
+   "category": "أماكن",
+   "level": 2,
+   "example_en": "This house is in a nice location.",
+   "example_ar": "البيت ده في موقع حلو."
+  },
+  {
+   "en": "text",
+   "ar": "نص / رسالة نصية",
+   "pos": "noun",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "Send me a text message tonight.",
+   "example_ar": "ابعتلي رسالة نصية الليلة."
+  },
+  {
+   "en": "rating",
+   "ar": "تقييم",
+   "pos": "noun",
+   "category": "تسوق",
+   "level": 2,
+   "example_en": "This movie has a high rating.",
+   "example_ar": "الفيلم ده واخد تقييم عالي."
+  },
+  {
+   "en": "rate",
+   "ar": "يقيّم (أو معدل / سعر)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "How do you rate this food?",
+   "example_ar": "تقيّم الأكل ده إزاي؟"
+  },
+  {
+   "en": "government",
+   "ar": "حكومة",
+   "pos": "noun",
+   "category": "شغل",
+   "level": 2,
+   "example_en": "The government builds many new schools.",
+   "example_ar": "الحكومة بتبني مدارس جديدة كتير."
+  },
+  {
+   "en": "children",
+   "ar": "أطفال / عيال",
+   "pos": "noun",
+   "category": "عيلة",
+   "level": 2,
+   "example_en": "The children are playing outside now.",
+   "example_ar": "العيال بيلعبوا بره دلوقتي."
+  },
+  {
+   "en": "usa",
+   "ar": "أمريكا (الولايات المتحدة)",
+   "pos": "noun",
+   "category": "أماكن",
+   "level": 2,
+   "example_en": "My uncle lives in the USA.",
+   "example_ar": "عمي عايش في أمريكا."
+  },
+  {
+   "en": "students",
+   "ar": "طلبة",
+   "pos": "noun",
+   "category": "مدرسة",
+   "level": 2,
+   "example_en": "All the students finished the test.",
+   "example_ar": "كل الطلبة خلصوا الامتحان."
+  },
+  {
+   "en": "shopping",
+   "ar": "تسوق / شوبينج",
+   "pos": "noun",
+   "category": "تسوق",
+   "level": 2,
+   "example_en": "We go shopping every Friday afternoon.",
+   "example_ar": "إحنا بنروح نتسوق كل جمعة بعد الضهر."
+  },
+  {
+   "en": "account",
+   "ar": "حساب (بنكي أو على النت)",
+   "pos": "noun",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "I opened a new bank account.",
+   "example_ar": "فتحت حساب بنكي جديد."
+  },
+  {
+   "en": "times",
+   "ar": "مرات / أوقات",
+   "pos": "noun",
+   "category": "وقت",
+   "level": 2,
+   "example_en": "I visited this park three times.",
+   "example_ar": "زورت الجنينة دي تلات مرات."
+  },
+  {
+   "en": "sites",
+   "ar": "مواقع",
+   "pos": "noun",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "Many sites offer free video lessons.",
+   "example_ar": "مواقع كتير بتقدم دروس فيديو ببلاش."
+  },
+  {
+   "en": "level",
+   "ar": "مستوى",
+   "pos": "noun",
+   "category": "ألعاب",
+   "level": 2,
+   "example_en": "I passed the first game level.",
+   "example_ar": "عديت أول مستوى في اللعبة."
+  },
+  {
+   "en": "digital",
+   "ar": "رقمي / ديجيتال",
+   "pos": "adjective",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "He bought a new digital watch.",
+   "example_ar": "هو اشترى ساعة ديجيتال جديدة."
+  },
+  {
+   "en": "profile",
+   "ar": "ملف شخصي / بروفايل",
+   "pos": "noun",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "Add a nice photo to your profile.",
+   "example_ar": "حط صورة حلوة على البروفايل بتاعك."
+  },
+  {
+   "en": "previous",
+   "ar": "اللي فات / السابق",
+   "pos": "adjective",
+   "category": "وقت",
+   "level": 2,
+   "example_en": "I liked the previous song better.",
+   "example_ar": "الأغنية اللي فاتت عجبتني أكتر."
+  },
+  {
+   "en": "form",
+   "ar": "استمارة / شكل",
+   "pos": "noun",
+   "category": "شغل",
+   "level": 2,
+   "example_en": "Please fill out this short form.",
+   "example_ar": "لو سمحت املا الاستمارة الصغيرة دي."
+  },
+  {
+   "en": "events",
+   "ar": "أحداث / مناسبات",
+   "pos": "noun",
+   "category": "ترفيه",
+   "level": 2,
+   "example_en": "Many fun events happen in summer.",
+   "example_ar": "مناسبات حلوة كتير بتحصل في الصيف."
+  },
+  {
+   "en": "john",
+   "ar": "جون (اسم ولد)",
+   "pos": "noun",
+   "category": "ناس",
+   "level": 2,
+   "example_en": "John is my best friend here.",
+   "example_ar": "جون هو أحسن صاحب ليا هنا."
+  },
+  {
+   "en": "main",
+   "ar": "رئيسي / أساسي",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "Walk down the main street first.",
+   "example_ar": "امشي في الشارع الرئيسي الأول."
+  },
+  {
+   "en": "hours",
+   "ar": "ساعات",
+   "pos": "noun",
+   "category": "وقت",
+   "level": 2,
+   "example_en": "The trip takes two hours only.",
+   "example_ar": "الرحلة بتاخد ساعتين بس."
+  },
+  {
+   "en": "image",
+   "ar": "صورة",
+   "pos": "noun",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "Save this image on your phone.",
+   "example_ar": "احفظ الصورة دي على تليفونك."
+  },
+  {
+   "en": "department",
+   "ar": "قسم (في شغل أو محل)",
+   "pos": "noun",
+   "category": "شغل",
+   "level": 2,
+   "example_en": "She works in the sales department.",
+   "example_ar": "هي بتشتغل في قسم المبيعات."
+  },
+  {
+   "en": "title",
+   "ar": "عنوان (كتاب أو فيلم)",
+   "pos": "noun",
+   "category": "مدرسة",
+   "level": 2,
+   "example_en": "What is the title of this book?",
+   "example_ar": "عنوان الكتاب ده إيه؟"
+  },
+  {
+   "en": "description",
+   "ar": "وصف",
+   "pos": "noun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "Read the short description below first.",
+   "example_ar": "اقرا الوصف القصير اللي تحت الأول."
+  },
+  {
+   "en": "non",
+   "ar": "غير / مش (سابقة للنفي)",
+   "pos": "adverb",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "We took a non-stop flight home.",
+   "example_ar": "أخدنا طيارة مباشرة على البيت."
+  },
+  {
+   "en": "insurance",
+   "ar": "تأمين",
+   "pos": "noun",
+   "category": "شغل",
+   "level": 2,
+   "example_en": "Every driver needs good car insurance.",
+   "example_ar": "كل سواق محتاج تأمين عربية كويس."
+  },
+  {
+   "en": "shall",
+   "ar": "هل / سوف (للاقتراح)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Shall we go for a walk?",
+   "example_ar": "تيجي نتمشى شوية؟"
+  },
+  {
+   "en": "property",
+   "ar": "ملكية / عقار",
+   "pos": "noun",
+   "category": "بيت",
+   "level": 2,
+   "example_en": "This land is our family property.",
+   "example_ar": "الأرض دي ملك عيلتنا."
+  },
+  {
+   "en": "cd",
+   "ar": "أسطوانة سي دي",
+   "pos": "noun",
+   "category": "ترفيه",
+   "level": 2,
+   "example_en": "Listen to music on this CD.",
+   "example_ar": "اسمع مزيكا على السي دي ده."
+  },
+  {
+   "en": "quality",
+   "ar": "جودة",
+   "pos": "noun",
+   "category": "تسوق",
+   "level": 2,
+   "example_en": "This bag has very good quality.",
+   "example_ar": "الشنطة دي جودتها كويسة جداً."
+  },
+  {
+   "en": "listing",
+   "ar": "قائمة / إعلان (للبيع)",
+   "pos": "noun",
+   "category": "تسوق",
+   "level": 2,
+   "example_en": "Check the new house listing online.",
+   "example_ar": "شوف إعلان البيت الجديد أونلاين."
+  },
+  {
+   "en": "content",
+   "ar": "محتوى (أو راضي)",
+   "pos": "noun",
+   "category": "تكنولوجيا",
+   "level": 2,
+   "example_en": "This video has very useful content.",
+   "example_ar": "الفيديو ده فيه محتوى مفيد جداً."
+  },
+  {
+   "en": "private",
+   "ar": "خاص / برايفت",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "We had a private room inside.",
+   "example_ar": "كان عندنا أوضة خاصة جوه."
+  },
+  {
+   "en": "little",
+   "ar": "صغير / قليل",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "The little cat is sleeping now.",
+   "example_ar": "القطة الصغيرة نايمة دلوقتي."
+  },
+  {
+   "en": "save",
+   "ar": "يحوش / يحفظ (أو ينقذ)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "I try to save money monthly.",
+   "example_ar": "بحاول أحوش فلوس كل شهر."
+  },
+  {
+   "en": "tools",
+   "ar": "أدوات / عدة",
+   "pos": "noun",
+   "category": "حاجات",
+   "level": 2,
+   "example_en": "Put the garden tools back inside.",
+   "example_ar": "رجّع أدوات الجنينة جوه تاني."
+  },
+  {
+   "en": "low",
+   "ar": "واطي / قليل",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "Keep the music volume very low.",
+   "example_ar": "خلي صوت المزيكا واطي جداً."
+  },
+  {
+   "en": "reply",
+   "ar": "يرد (أو رد)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Please reply to my message soon.",
+   "example_ar": "لو سمحت رد على رسالتي قريب."
+  },
+  {
+   "en": "customer",
+   "ar": "زبون / عميل",
+   "pos": "noun",
+   "category": "تسوق",
+   "level": 2,
+   "example_en": "The customer asked for the bill.",
+   "example_ar": "الزبون طلب الحساب."
+  },
+  {
+   "en": "december",
+   "ar": "شهر ديسمبر",
+   "pos": "noun",
+   "category": "وقت",
+   "level": 2,
+   "example_en": "It is very cold in December.",
+   "example_ar": "الجو برد جداً في ديسمبر."
+  },
+  {
+   "en": "compare",
+   "ar": "يقارن",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Compare the prices before you buy.",
+   "example_ar": "قارن الأسعار قبل ما تشتري."
+  },
+  {
+   "en": "movies",
+   "ar": "أفلام",
+   "pos": "noun",
+   "category": "ترفيه",
+   "level": 2,
+   "example_en": "We watch funny movies on weekends.",
+   "example_ar": "بنتفرج على أفلام كوميدي في الويك إند."
+  },
+  {
+   "en": "include",
+   "ar": "يشمل / يضم",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Does the price include free breakfast?",
+   "example_ar": "هل السعر شامل الفطار ببلاش؟"
+  },
+  {
+   "en": "value",
+   "ar": "قيمة",
+   "pos": "noun",
+   "category": "تسوق",
+   "level": 2,
+   "example_en": "This old watch has high value.",
+   "example_ar": "الساعة القديمة دي ليها قيمة عالية."
+  },
+  {
+   "en": "article",
+   "ar": "مقال (أو قطعة)",
+   "pos": "noun",
+   "category": "لغة",
+   "level": 2,
+   "example_en": "I read a short news article.",
+   "example_ar": "قريت مقال أخبار قصير."
+  },
+  {
+   "en": "york",
+   "ar": "يورك (اسم مدينة)",
+   "pos": "noun",
+   "category": "أماكن",
+   "level": 2,
+   "example_en": "She wants to visit New York.",
+   "example_ar": "هي نفسها تزور نيويورك."
+  }
+ ]
+}

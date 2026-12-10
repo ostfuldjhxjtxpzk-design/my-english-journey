@@ -1,0 +1,155 @@
+{
+ "day": 33,
+ "stage": 5,
+ "title_ar": "مكالمة تليفون",
+ "goals_ar": [
+  "تراجع المواصلات",
+  "تبدأ وتنهي مكالمة بسيطة"
+ ],
+ "vocab": [
+  {
+   "en": "call",
+   "ar": "يتصل",
+   "example_en": "I am going to call you later.",
+   "example_ar": "هكلمك بعدين."
+  },
+  {
+   "en": "ring",
+   "ar": "يرن",
+   "example_en": "The phone rings.",
+   "example_ar": "التليفون بيرن."
+  },
+  {
+   "en": "speak to",
+   "ar": "يتكلم مع",
+   "example_en": "Can I speak to Omar?",
+   "example_ar": "ممكن أكلم عمر؟"
+  },
+  {
+   "en": "hold on",
+   "ar": "استنى",
+   "example_en": "Hold on, please.",
+   "example_ar": "استنى لو سمحت."
+  },
+  {
+   "en": "message",
+   "ar": "رسالة",
+   "example_en": "Can I leave a message?",
+   "example_ar": "ممكن أسيب رسالة؟"
+  },
+  {
+   "en": "busy line",
+   "ar": "مشغول",
+   "example_en": "The line is busy.",
+   "example_ar": "الخط مشغول."
+  },
+  {
+   "en": "hear",
+   "ar": "يسمع",
+   "example_en": "I cannot hear you.",
+   "example_ar": "مش سامعك."
+  },
+  {
+   "en": "loud",
+   "ar": "عالي",
+   "example_en": "Please speak louder.",
+   "example_ar": "اتكلم أعلى لو سمحت."
+  },
+  {
+   "en": "call back",
+   "ar": "يرجع يتصل",
+   "example_en": "I am going to call back.",
+   "example_ar": "هرجع أتصل."
+  },
+  {
+   "en": "bye",
+   "ar": "مع السلامة",
+   "example_en": "Bye for now.",
+   "example_ar": "مع السلامة دلوقتي."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "Can I speak to + اسم؟ للمكالمات.",
+  "why_ar": "عشان تتصل وتتكلم بوضوح.",
+  "structure": "Can I speak to + اسم؟",
+  "positive": "I am going to call back later.",
+  "negative": "I am not going to call back.",
+  "question": "Can I speak to Omar, please?",
+  "common_mistake_ar": "متقولش I am Omar لما تطلب حد. قول Can I speak to Omar?"
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "Hello?",
+   "ar": "ألو؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Hello, can I speak to Omar, please?",
+   "ar": "ألو، ممكن أكلم عمر؟"
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Hold on, please.",
+   "ar": "استنى لو سمحت."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Okay.",
+   "ar": "تمام."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Sorry, he is busy. Can I take a message?",
+   "ar": "آسف هو مشغول. أسجل رسالة؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Yes, please tell him I am going to call back later. Bye.",
+   "ar": "أيوه، قوله هتصل بعدين. مع السلامة."
+  }
+ ],
+ "tasks_ar": [
+  "اتدرب على مكالمة بـ Can I speak to ...?",
+  "قول I cannot hear you. Please speak louder.",
+  "راجع going to من اليوم 21"
+ ],
+ "quiz": [
+  {
+   "q_ar": "معنى hold on؟",
+   "options": [
+    "استنى",
+    "رد",
+    "اتصل"
+   ],
+   "answer": "استنى"
+  },
+  {
+   "q_ar": "إزاي تطلب تكلم حد؟",
+   "options": [
+    "Can I speak to Omar?",
+    "I am Omar speak?",
+    "Speak Omar can?"
+   ],
+   "answer": "Can I speak to Omar?"
+  },
+  {
+   "q_ar": "معنى message؟",
+   "options": [
+    "رسالة",
+    "مكالمة",
+    "خط"
+   ],
+   "answer": "رسالة"
+  },
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "I am going to call back.",
+    "I going to call back.",
+    "I am go to call back."
+   ],
+   "answer": "I am going to call back."
+  }
+ ]
+}

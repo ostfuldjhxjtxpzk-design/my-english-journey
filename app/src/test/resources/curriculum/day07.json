@@ -1,0 +1,131 @@
+{
+ "day": 7,
+ "stage": 1,
+ "title_ar": "يومي: صحيت وروحت",
+ "goals_ar": [
+  "تراجع الأرقام والساعة",
+  "تحكي عن روتينك بـ I wake up وI go"
+ ],
+ "vocab": [
+  {
+   "en": "wake up",
+   "ar": "يصحى",
+   "example_en": "I wake up at seven.",
+   "example_ar": "أنا بصحى الساعة سبعة."
+  },
+  {
+   "en": "go",
+   "ar": "يروح",
+   "example_en": "I go to school.",
+   "example_ar": "أنا بروح المدرسة."
+  },
+  {
+   "en": "study",
+   "ar": "يذاكر",
+   "example_en": "I study English.",
+   "example_ar": "أنا بذاكر إنجليزي."
+  },
+  {
+   "en": "sleep",
+   "ar": "ينام",
+   "example_en": "I sleep at ten.",
+   "example_ar": "أنا بنام الساعة عشرة."
+  },
+  {
+   "en": "every day",
+   "ar": "كل يوم",
+   "example_en": "I study every day.",
+   "example_ar": "أنا بذاكر كل يوم."
+  },
+  {
+   "en": "at",
+   "ar": "الساعة / في",
+   "example_en": "I eat at two.",
+   "example_ar": "أنا باكل الساعة اتنين."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "بنقول I + فعل عشان نحكي اللي بنعمله كل يوم.",
+  "why_ar": "عشان تحكي عن يومك.",
+  "structure": "I + فعل + at + الساعة",
+  "positive": "I wake up at seven.",
+  "negative": "I do not wake up at six.",
+  "question": "Do you study every day?",
+  "common_mistake_ar": "متقولش I am wake up. بنقول I wake up بس."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "What time do you wake up?",
+   "ar": "بتصحى الساعة كام؟"
+  },
+  {
+   "speaker": "Student",
+   "en": "I wake up at seven.",
+   "ar": "بصحى الساعة سبعة."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Do you study every day?",
+   "ar": "بتذاكر كل يوم؟"
+  },
+  {
+   "speaker": "Student",
+   "en": "Yes, I study English every day.",
+   "ar": "أيوه، بذاكر إنجليزي كل يوم."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "What time do you sleep?",
+   "ar": "بتنام الساعة كام؟"
+  },
+  {
+   "speaker": "Student",
+   "en": "I sleep at ten.",
+   "ar": "بنام الساعة عشرة."
+  }
+ ],
+ "tasks_ar": [
+  "اكتب 4 جمل عن يومك بـ I ... at ...",
+  "قول جملة بـ I do not",
+  "راجع الأيام من 1 لـ 6 وقول 5 كلمات من كل يوم"
+ ],
+ "quiz": [
+  {
+   "q_ar": "معنى wake up؟",
+   "options": [
+    "يصحى",
+    "ينام",
+    "يروح"
+   ],
+   "answer": "يصحى"
+  },
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "I wake up at seven.",
+    "I am wake up at seven.",
+    "I waking at seven."
+   ],
+   "answer": "I wake up at seven."
+  },
+  {
+   "q_ar": "إزاي تسأل 'بتذاكر كل يوم؟'",
+   "options": [
+    "Do you study every day?",
+    "You study every day?",
+    "Are you study every day?"
+   ],
+   "answer": "Do you study every day?"
+  },
+  {
+   "q_ar": "نفي I wake up at six؟",
+   "options": [
+    "I do not wake up at six.",
+    "I not wake up at six.",
+    "I am not wake up at six."
+   ],
+   "answer": "I do not wake up at six."
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "day": 16,
+ "stage": 3,
+ "title_ar": "امبارح كنت: was وwere",
+ "goals_ar": [
+  "تراجع الحاضر المستمر",
+  "تقول كنت فين وإزاي امبارح"
+ ],
+ "vocab": [
+  {
+   "en": "yesterday",
+   "ar": "امبارح",
+   "example_en": "I was at home yesterday.",
+   "example_ar": "كنت في البيت امبارح."
+  },
+  {
+   "en": "was",
+   "ar": "كان (مفرد)",
+   "example_en": "I was tired.",
+   "example_ar": "كنت تعبان."
+  },
+  {
+   "en": "were",
+   "ar": "كانوا / كنت (إنت)",
+   "example_en": "You were late.",
+   "example_ar": "إنت اتأخرت."
+  },
+  {
+   "en": "late",
+   "ar": "متأخر",
+   "example_en": "I was late.",
+   "example_ar": "اتأخرت."
+  },
+  {
+   "en": "early",
+   "ar": "بدري",
+   "example_en": "He was early.",
+   "example_ar": "هو جه بدري."
+  },
+  {
+   "en": "last night",
+   "ar": "إمبارح بالليل",
+   "example_en": "I was busy last night.",
+   "example_ar": "كنت مشغول إمبارح بالليل."
+  },
+  {
+   "en": "happy",
+   "ar": "مبسوط",
+   "example_en": "I was happy.",
+   "example_ar": "كنت مبسوط."
+  },
+  {
+   "en": "angry",
+   "ar": "زعلان",
+   "example_en": "He was angry.",
+   "example_ar": "كان زعلان."
+  },
+  {
+   "en": "match",
+   "ar": "ماتش",
+   "example_en": "The match was great.",
+   "example_ar": "الماتش كان حلو."
+  },
+  {
+   "en": "great",
+   "ar": "رائع",
+   "example_en": "It was a great game.",
+   "example_ar": "كانت لعبة رائعة."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "was لـ I وhe وshe وit، وwere لـ you وwe وthey. دول الماضي بتاع am/is/are.",
+  "why_ar": "عشان تحكي اللي حصل امبارح.",
+  "structure": "I/He/She was, You/We/They were",
+  "positive": "I was at home yesterday.",
+  "negative": "I was not late.",
+  "question": "Were you at the match?",
+  "common_mistake_ar": "متقولش I were. مع I بنقول was."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "Mahmoud, where were you yesterday?",
+   "ar": "يا محمود، كنت فين امبارح؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I was at home.",
+   "ar": "كنت في البيت."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Were you busy?",
+   "ar": "كنت مشغول؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Yes, I was busy. I was studying.",
+   "ar": "أيوه، كنت مشغول. كنت بذاكر."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Was the match good?",
+   "ar": "الماتش كان حلو؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Yes, it was great!",
+   "ar": "أيوه، كان رائع!"
+  }
+ ],
+ "tasks_ar": [
+  "اكتب 4 جمل عن امبارح بـ was أو were",
+  "اسأل Were you at home yesterday?",
+  "راجع am/is/are + ing"
+ ],
+ "quiz": [
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "I was late.",
+    "I were late.",
+    "I am late yesterday."
+   ],
+   "answer": "I was late."
+  },
+  {
+   "q_ar": "معنى yesterday؟",
+   "options": [
+    "امبارح",
+    "بكرة",
+    "النهارده"
+   ],
+   "answer": "امبارح"
+  },
+  {
+   "q_ar": "إزاي تسأل 'كنت في البيت؟'",
+   "options": [
+    "Were you at home?",
+    "Was you at home?",
+    "You were home?"
+   ],
+   "answer": "Were you at home?"
+  },
+  {
+   "q_ar": "نفي He was angry؟",
+   "options": [
+    "He was not angry.",
+    "He not was angry.",
+    "He did not was angry."
+   ],
+   "answer": "He was not angry."
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "day": 5,
+ "stage": 1,
+ "title_ar": "عاوز أشتري: في المحل",
+ "goals_ar": [
+  "تراجع I like",
+  "تطلب حاجة بأدب بـ Can I have"
+ ],
+ "vocab": [
+  {
+   "en": "please",
+   "ar": "لو سمحت",
+   "example_en": "Water, please.",
+   "example_ar": "مية لو سمحت."
+  },
+  {
+   "en": "can",
+   "ar": "أقدر",
+   "example_en": "Can I have water?",
+   "example_ar": "ممكن آخد مية؟"
+  },
+  {
+   "en": "how much",
+   "ar": "بكام",
+   "example_en": "How much is this?",
+   "example_ar": "ده بكام؟"
+  },
+  {
+   "en": "buy",
+   "ar": "يشتري",
+   "example_en": "I want to buy bread.",
+   "example_ar": "عاوز أشتري عيش."
+  },
+  {
+   "en": "want",
+   "ar": "عاوز",
+   "example_en": "I want tea.",
+   "example_ar": "عاوز شاي."
+  },
+  {
+   "en": "pound",
+   "ar": "جنيه",
+   "example_en": "It is ten pounds.",
+   "example_ar": "بعشرة جنيه."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "Can I have بتطلب بيها حاجة بأدب.",
+  "why_ar": "عشان تشتري وتطلب في المحلات والمطاعم.",
+  "structure": "Can I have + حاجة, please?",
+  "positive": "I want tea.",
+  "negative": "I do not want tea.",
+  "question": "Can I have water, please?",
+  "common_mistake_ar": "متقولش Give me بس. Can I have بتبقى ألطف."
+ },
+ "dialogue": [
+  {
+   "speaker": "Shop owner",
+   "en": "Hello! How can I help?",
+   "ar": "مرحبا! أقدر أساعدك إزاي؟"
+  },
+  {
+   "speaker": "Student",
+   "en": "Can I have bread, please?",
+   "ar": "ممكن عيش لو سمحت؟"
+  },
+  {
+   "speaker": "Shop owner",
+   "en": "Here you are.",
+   "ar": "اتفضل."
+  },
+  {
+   "speaker": "Student",
+   "en": "How much is this?",
+   "ar": "ده بكام؟"
+  },
+  {
+   "speaker": "Shop owner",
+   "en": "It is five pounds.",
+   "ar": "بخمسة جنيه."
+  },
+  {
+   "speaker": "Student",
+   "en": "Thank you.",
+   "ar": "شكرا."
+  }
+ ],
+ "tasks_ar": [
+  "اطلب 3 حاجات بـ Can I have ... please?",
+  "قول How much is this? وإنت ماسك حاجة",
+  "راجع الأكل من اليوم الرابع"
+ ],
+ "quiz": [
+  {
+   "q_ar": "معنى how much؟",
+   "options": [
+    "بكام",
+    "إزاي",
+    "ليه"
+   ],
+   "answer": "بكام"
+  },
+  {
+   "q_ar": "اطلب مية بأدب:",
+   "options": [
+    "Can I have water, please?",
+    "I water.",
+    "Water have I."
+   ],
+   "answer": "Can I have water, please?"
+  },
+  {
+   "q_ar": "معنى want؟",
+   "options": [
+    "عاوز",
+    "بيحب",
+    "بيشتري"
+   ],
+   "answer": "عاوز"
+  },
+  {
+   "q_ar": "نفي I want tea؟",
+   "options": [
+    "I do not want tea.",
+    "I not want tea.",
+    "I am not want tea."
+   ],
+   "answer": "I do not want tea."
+  }
+ ]
+}

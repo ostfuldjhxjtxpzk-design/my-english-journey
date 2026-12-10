@@ -1,0 +1,155 @@
+{
+ "day": 54,
+ "stage": 7,
+ "title_ar": "اللي بيعمل كذا: who وthat",
+ "goals_ar": [
+  "تراجع used to",
+  "تربط جملتين بـ who وthat"
+ ],
+ "vocab": [
+  {
+   "en": "colleague",
+   "ar": "زميل",
+   "example_en": "My colleague plays chess.",
+   "example_ar": "زميلي بيلعب شطرنج."
+  },
+  {
+   "en": "stranger",
+   "ar": "غريب",
+   "example_en": "I know a stranger who helps.",
+   "example_ar": "أعرف غريب بيساعد."
+  },
+  {
+   "en": "familiar",
+   "ar": "مألوف",
+   "example_en": "This place is familiar.",
+   "example_ar": "المكان ده مألوف."
+  },
+  {
+   "en": "neighbor",
+   "ar": "جار",
+   "example_en": "My neighbor who is a doctor is kind.",
+   "example_ar": "جاري اللي دكتور طيب."
+  },
+  {
+   "en": "recommend",
+   "ar": "يرشح",
+   "example_en": "I recommend this book.",
+   "example_ar": "بنصح بالكتاب ده."
+  },
+  {
+   "en": "manager",
+   "ar": "مدير",
+   "example_en": "The manager who helped me is kind.",
+   "example_ar": "المدير اللي ساعدني طيب."
+  },
+  {
+   "en": "customer",
+   "ar": "زبون",
+   "example_en": "A customer who is waiting.",
+   "example_ar": "زبون مستني."
+  },
+  {
+   "en": "trainer",
+   "ar": "مدرب",
+   "example_en": "The trainer is good.",
+   "example_ar": "المدرب كويس."
+  },
+  {
+   "en": "mention",
+   "ar": "يذكر",
+   "example_en": "Mention the name.",
+   "example_ar": "اذكر الاسم."
+  },
+  {
+   "en": "someone",
+   "ar": "حد",
+   "example_en": "I know someone who plays chess.",
+   "example_ar": "أعرف حد بيلعب شطرنج."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "who للناس وthat أو which للحاجات. بنستخدمهم عشان نوصف حد أو حاجة.",
+  "why_ar": "عشان تربط جملتين من غير ما تكرر.",
+  "structure": "اسم + who/that + فعل",
+  "positive": "I know a man who plays chess.",
+  "negative": "This is not the book that I want.",
+  "question": "Is he the man who works here?",
+  "common_mistake_ar": "متقولش The man who he works. who بتاخد مكان he."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "Who is Omar?",
+   "ar": "عمر ده مين؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "He is the friend who plays chess with me.",
+   "ar": "هو الصاحب اللي بيلعب معايا شطرنج."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "What is that book?",
+   "ar": "الكتاب ده إيه؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "It is the book that I use to learn English.",
+   "ar": "ده الكتاب اللي بتعلم منه إنجليزي."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Do you know someone who speaks English well?",
+   "ar": "تعرف حد بيتكلم إنجليزي كويس؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Yes, my cousin who lives in Cairo.",
+   "ar": "أيوه، ابن عمي اللي ساكن في القاهرة."
+  }
+ ],
+ "tasks_ar": [
+  "اكتب 5 جمل بـ who وthat",
+  "وصف 3 ناس تعرفهم بـ who",
+  "راجع There is وThere are"
+ ],
+ "quiz": [
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "The man who works here.",
+    "The man who he works here.",
+    "The man that he work here."
+   ],
+   "answer": "The man who works here."
+  },
+  {
+   "q_ar": "معنى recommend؟",
+   "options": [
+    "يرشح",
+    "يوصف",
+    "يعرف"
+   ],
+   "answer": "يرشح"
+  },
+  {
+   "q_ar": "للحاجات نستخدم:",
+   "options": [
+    "that أو which",
+    "who",
+    "where"
+   ],
+   "answer": "that أو which"
+  },
+  {
+   "q_ar": "معنى customer؟",
+   "options": [
+    "زبون",
+    "مدير",
+    "مدرب"
+   ],
+   "answer": "زبون"
+  }
+ ]
+}

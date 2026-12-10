@@ -1,0 +1,131 @@
+{
+ "day": 4,
+ "stage": 1,
+ "title_ar": "باحب وماباحبش: الأكل",
+ "goals_ar": [
+  "تراجع This is",
+  "تقول بتحب إيه وماتحبش إيه بـ I like"
+ ],
+ "vocab": [
+  {
+   "en": "bread",
+   "ar": "عيش",
+   "example_en": "I like bread.",
+   "example_ar": "أنا بحب العيش."
+  },
+  {
+   "en": "rice",
+   "ar": "رز",
+   "example_en": "I like rice.",
+   "example_ar": "أنا بحب الرز."
+  },
+  {
+   "en": "chicken",
+   "ar": "فراخ",
+   "example_en": "I like chicken.",
+   "example_ar": "أنا بحب الفراخ."
+  },
+  {
+   "en": "tea",
+   "ar": "شاي",
+   "example_en": "I like tea.",
+   "example_ar": "أنا بحب الشاي."
+  },
+  {
+   "en": "eat",
+   "ar": "ياكل",
+   "example_en": "I eat bread.",
+   "example_ar": "أنا باكل عيش."
+  },
+  {
+   "en": "like",
+   "ar": "يحب",
+   "example_en": "I like tea.",
+   "example_ar": "أنا بحب الشاي."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "I like بتقول إنك بتحب حاجة. للنفي بنقول I do not like.",
+  "why_ar": "عشان تعبّر عن ذوقك.",
+  "structure": "I like + حاجة",
+  "positive": "I like rice.",
+  "negative": "I do not like tea.",
+  "question": "Do you like chicken?",
+  "common_mistake_ar": "متقولش I am like rice. I like لوحدها كفاية."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "Do you like rice?",
+   "ar": "بتحب الرز؟"
+  },
+  {
+   "speaker": "Student",
+   "en": "Yes, I like rice.",
+   "ar": "أيوه، بحب الرز."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Do you like tea?",
+   "ar": "بتحب الشاي؟"
+  },
+  {
+   "speaker": "Student",
+   "en": "No, I do not like tea.",
+   "ar": "لأ، مابحبش الشاي."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "What do you eat?",
+   "ar": "بتاكل إيه؟"
+  },
+  {
+   "speaker": "Student",
+   "en": "I eat bread and chicken.",
+   "ar": "باكل عيش وفراخ."
+  }
+ ],
+ "tasks_ar": [
+  "اكتب 3 حاجات بتحبها و2 مابتحبهاش",
+  "اسأل حد Do you like chicken?",
+  "راجع This is وI have"
+ ],
+ "quiz": [
+  {
+   "q_ar": "معنى rice؟",
+   "options": [
+    "رز",
+    "عيش",
+    "شاي"
+   ],
+   "answer": "رز"
+  },
+  {
+   "q_ar": "نفي I like tea؟",
+   "options": [
+    "I do not like tea.",
+    "I not like tea.",
+    "I am not like tea."
+   ],
+   "answer": "I do not like tea."
+  },
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "I like chicken.",
+    "I am like chicken.",
+    "I likes chicken."
+   ],
+   "answer": "I like chicken."
+  },
+  {
+   "q_ar": "إزاي تسأل 'بتحب الرز؟'",
+   "options": [
+    "Do you like rice?",
+    "You like rice are?",
+    "Are you like rice?"
+   ],
+   "answer": "Do you like rice?"
+  }
+ ]
+}

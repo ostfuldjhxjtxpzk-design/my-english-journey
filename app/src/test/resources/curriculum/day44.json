@@ -1,0 +1,155 @@
+{
+ "day": 44,
+ "stage": 6,
+ "title_ar": "تحدي 9: موقف مشكلة، موبايل ضاع",
+ "goals_ar": [
+  "تراجع المناظرة",
+  "تتصرف في مشكلة حقيقية بالإنجليزي"
+ ],
+ "vocab": [
+  {
+   "en": "pocket",
+   "ar": "جيب",
+   "example_en": "It is in my pocket.",
+   "example_ar": "في جيبي."
+  },
+  {
+   "en": "bag",
+   "ar": "شنطة",
+   "example_en": "I lost my bag.",
+   "example_ar": "ضاعت شنطتي."
+  },
+  {
+   "en": "find",
+   "ar": "يلاقي",
+   "example_en": "Did you find it?",
+   "example_ar": "لقيته؟"
+  },
+  {
+   "en": "last time",
+   "ar": "آخر مرة",
+   "example_en": "When was the last time you saw it?",
+   "example_ar": "آخر مرة شفته إمتى؟"
+  },
+  {
+   "en": "report",
+   "ar": "يبلّغ",
+   "example_en": "I want to report it.",
+   "example_ar": "عاوز أبلّغ."
+  },
+  {
+   "en": "describe",
+   "ar": "يوصف",
+   "example_en": "Can you describe it?",
+   "example_ar": "تقدر توصفه؟"
+  },
+  {
+   "en": "color",
+   "ar": "لون",
+   "example_en": "It is black.",
+   "example_ar": "لونه أسود."
+  },
+  {
+   "en": "contact",
+   "ar": "يتواصل",
+   "example_en": "Contact me, please.",
+   "example_ar": "كلمني لو سمحت."
+  },
+  {
+   "en": "number",
+   "ar": "رقم",
+   "example_en": "My number is ...",
+   "example_ar": "رقمي هو ..."
+  },
+  {
+   "en": "owner",
+   "ar": "صاحب",
+   "example_en": "I am the owner.",
+   "example_ar": "أنا صاحبه."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "Can you + فعل؟ وDid you + فعل؟ للأسئلة في موقف حقيقي.",
+  "why_ar": "عشان تحل مشكلة من غير توتر.",
+  "structure": "Can you help me? / Did you see my phone?",
+  "positive": "I lost my phone.",
+  "negative": "I did not find it.",
+  "question": "Did you see my phone?",
+  "common_mistake_ar": "متقولش I lose my phone yesterday. بنقول I lost."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "Challenge: you lost your phone. Talk to the shop owner.",
+   "ar": "تحدي: ضيعت موبايلك. كلم صاحب المحل."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Excuse me, I lost my phone. Can you help me?",
+   "ar": "لو سمحت، ضيعت موبايلي. تقدر تساعدني؟"
+  },
+  {
+   "speaker": "Tutor",
+   "en": "When was the last time you saw it?",
+   "ar": "آخر مرة شفته إمتى؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I saw it here one hour ago.",
+   "ar": "شفته هنا من ساعة."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Can you describe it?",
+   "ar": "تقدر توصفه؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "It is black, with a blue case. My number is on the paper.",
+   "ar": "لونه أسود بجراب أزرق. رقمي على الورقة."
+  }
+ ],
+ "tasks_ar": [
+  "اتدرب على الموقف بصوت عالي بالدور",
+  "اوصف حاجة ضايعة بـ 4 جمل",
+  "راجع الماضي الشاذ"
+ ],
+ "quiz": [
+  {
+   "q_ar": "معنى describe؟",
+   "options": [
+    "يوصف",
+    "يلاقي",
+    "يضيّع"
+   ],
+   "answer": "يوصف"
+  },
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "I lost my phone.",
+    "I losed my phone.",
+    "I did lost my phone."
+   ],
+   "answer": "I lost my phone."
+  },
+  {
+   "q_ar": "إزاي تطلب مساعدة؟",
+   "options": [
+    "Can you help me?",
+    "Help me can you?",
+    "You help me?"
+   ],
+   "answer": "Can you help me?"
+  },
+  {
+   "q_ar": "معنى report؟",
+   "options": [
+    "يبلّغ",
+    "يوصف",
+    "يلاقي"
+   ],
+   "answer": "يبلّغ"
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "day": 36,
+ "stage": 6,
+ "title_ar": "تحدي 1: عرّف بنفسك دقيقة",
+ "goals_ar": [
+  "تراجع المرحلة الخامسة",
+  "تتكلم عن نفسك دقيقة من غير توقف"
+ ],
+ "vocab": [
+  {
+   "en": "age",
+   "ar": "عمر",
+   "example_en": "What is your age?",
+   "example_ar": "عمرك كام؟"
+  },
+  {
+   "en": "my name is",
+   "ar": "اسمي",
+   "example_en": "My name is Mahmoud.",
+   "example_ar": "اسمي محمود."
+  },
+  {
+   "en": "years old",
+   "ar": "سنة (عمر)",
+   "example_en": "I am nineteen years old.",
+   "example_ar": "عمري تسعة عشر سنة."
+  },
+  {
+   "en": "from",
+   "ar": "من",
+   "example_en": "I am from Egypt.",
+   "example_ar": "أنا من مصر."
+  },
+  {
+   "en": "live",
+   "ar": "يسكن",
+   "example_en": "I live in Fayoum.",
+   "example_ar": "ساكن في الفيوم."
+  },
+  {
+   "en": "country",
+   "ar": "بلد",
+   "example_en": "Egypt is my country.",
+   "example_ar": "مصر بلدي."
+  },
+  {
+   "en": "job",
+   "ar": "شغل",
+   "example_en": "I have a job.",
+   "example_ar": "عندي شغل."
+  },
+  {
+   "en": "language",
+   "ar": "لغة",
+   "example_en": "English is a language.",
+   "example_ar": "الإنجليزي لغة."
+  },
+  {
+   "en": "about me",
+   "ar": "عني",
+   "example_en": "This is about me.",
+   "example_ar": "ده عني."
+  },
+  {
+   "en": "that is all",
+   "ar": "ده كل حاجة",
+   "example_en": "That is all about me.",
+   "example_ar": "ده كل حاجة عني."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "أرقام العمر والتعريف: I am + عمر + years old.",
+  "why_ar": "عشان تعرّف نفسك بثقة.",
+  "structure": "I am + عمر + years old",
+  "positive": "I am nineteen years old.",
+  "negative": "I am not twenty.",
+  "question": "How old are you?",
+  "common_mistake_ar": "متقولش I have nineteen years. بنقول I am nineteen years old."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "Challenge: tell me about yourself for one minute.",
+   "ar": "تحدي: قولي عن نفسك لمدة دقيقة."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "My name is Mahmoud. I am nineteen years old.",
+   "ar": "اسمي محمود. عمري تسعة عشر سنة."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I am from Egypt and I live in Fayoum.",
+   "ar": "أنا من مصر وساكن في الفيوم."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I play chess and FIFA, and I make videos about history.",
+   "ar": "بلعب شطرنج وفيفا وبعمل فيديوهات عن التاريخ."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "My goal is to speak English. That is all about me.",
+   "ar": "هدفي أتكلم إنجليزي. ده كل حاجة عني."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Great job!",
+   "ar": "شغل ممتاز!"
+  }
+ ],
+ "tasks_ar": [
+  "اتكلم عن نفسك دقيقة وسجّل صوتك",
+  "اعمل التحدي 3 مرات وحاول تقلل التوقف",
+  "راجع الأرقام وI am"
+ ],
+ "quiz": [
+  {
+   "q_ar": "إزاي تقول عمرك؟",
+   "options": [
+    "I am nineteen years old.",
+    "I have nineteen years.",
+    "I am nineteen year."
+   ],
+   "answer": "I am nineteen years old."
+  },
+  {
+   "q_ar": "معنى from؟",
+   "options": [
+    "من",
+    "في",
+    "على"
+   ],
+   "answer": "من"
+  },
+  {
+   "q_ar": "معنى hobby؟",
+   "options": [
+    "هواية",
+    "هدف",
+    "شغل"
+   ],
+   "answer": "هواية"
+  },
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "I live in Fayoum.",
+    "I living Fayoum.",
+    "I am live Fayoum."
+   ],
+   "answer": "I live in Fayoum."
+  }
+ ]
+}

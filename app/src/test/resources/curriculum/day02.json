@@ -1,0 +1,131 @@
+{
+ "day": 2,
+ "stage": 1,
+ "title_ar": "أنا عندي: العيلة والبيت",
+ "goals_ar": [
+  "تراجع التحية وI am",
+  "تقول إنت عندك إيه باستخدام I have"
+ ],
+ "vocab": [
+  {
+   "en": "mother",
+   "ar": "أم",
+   "example_en": "I have a mother.",
+   "example_ar": "أنا عندي أم."
+  },
+  {
+   "en": "father",
+   "ar": "أب",
+   "example_en": "My father is at work.",
+   "example_ar": "أبويا في الشغل."
+  },
+  {
+   "en": "brother",
+   "ar": "أخ",
+   "example_en": "I have one brother.",
+   "example_ar": "أنا عندي أخ واحد."
+  },
+  {
+   "en": "sister",
+   "ar": "أخت",
+   "example_en": "I have two sisters.",
+   "example_ar": "أنا عندي أختين."
+  },
+  {
+   "en": "home",
+   "ar": "بيت",
+   "example_en": "I am at home.",
+   "example_ar": "أنا في البيت."
+  },
+  {
+   "en": "phone",
+   "ar": "موبايل",
+   "example_en": "I have a phone.",
+   "example_ar": "أنا عندي موبايل."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "بنقول I have لما نقول إننا عندنا حاجة أو حد.",
+  "why_ar": "عشان تتكلم عن عيلتك وحاجاتك.",
+  "structure": "I have + حاجة",
+  "positive": "I have a brother.",
+  "negative": "I do not have a sister.",
+  "question": "Do you have a phone?",
+  "common_mistake_ar": "متقولش I has. مع I دايما have."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "Hello Ali! Are you at home?",
+   "ar": "مرحبا يا علي! إنت في البيت؟"
+  },
+  {
+   "speaker": "Student",
+   "en": "Yes, I am at home.",
+   "ar": "أيوه، أنا في البيت."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Do you have a brother?",
+   "ar": "عندك أخ؟"
+  },
+  {
+   "speaker": "Student",
+   "en": "Yes, I have one brother.",
+   "ar": "أيوه، عندي أخ واحد."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Nice! Do you have a phone?",
+   "ar": "حلو! عندك موبايل؟"
+  },
+  {
+   "speaker": "Student",
+   "en": "Yes, I have a phone.",
+   "ar": "أيوه، عندي موبايل."
+  }
+ ],
+ "tasks_ar": [
+  "اكتب 3 جمل بـ I have عن عيلتك",
+  "اسأل حد في البيت Do you have a phone?",
+  "راجع كلمات اليوم الأول"
+ ],
+ "quiz": [
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "I have a phone.",
+    "I has a phone.",
+    "I am a phone."
+   ],
+   "answer": "I have a phone."
+  },
+  {
+   "q_ar": "معنى sister؟",
+   "options": [
+    "أخت",
+    "أخ",
+    "أم"
+   ],
+   "answer": "أخت"
+  },
+  {
+   "q_ar": "إزاي تسأل 'عندك أخ؟'",
+   "options": [
+    "Do you have a brother?",
+    "You have brother?",
+    "Are you brother?"
+   ],
+   "answer": "Do you have a brother?"
+  },
+  {
+   "q_ar": "نفي I have a sister؟",
+   "options": [
+    "I do not have a sister.",
+    "I not have a sister.",
+    "I am not have a sister."
+   ],
+   "answer": "I do not have a sister."
+  }
+ ]
+}

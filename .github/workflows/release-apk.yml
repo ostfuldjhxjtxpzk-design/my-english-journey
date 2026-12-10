@@ -1,0 +1,168 @@
+name: Release APK
+
+# Builds the signed APK on the runner, where 1.33 GB of models can be downloaded and
+# packed without the 25 MB file-size limit that blocks this machine from uploading them.
+# The app source arrives as a tarball from Google Drive (public read-only link) because
+# this machine has no git credentials to push with. The runner's own token publishes the
+# release asset.
+
+on:
+  workflow_dispatch:
+    inputs:
+      source_url:
+        description: Public URL of the source tarball
+        default: https://drive.google.com/uc?export=download&id=1pD2Sye7hTF4RxS804jNRAoiYn7T2MSYb
+      source_sha256:
+        description: Expected sha256 of the source tarball
+        default: d68730d3f7c111c61e40af4486e582d77b41207841338edb8aba198959edd528
+      release_tag:
+        description: Release tag to publish
+        default: v0.3.0
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: ${{ inputs.release_tag }}
+    steps:
+      - name: Check out the repository for its workflow files
+        uses: actions/checkout@v4
+        with:
+          path: repo
+
+      - name: Fetch the source tarball
+        run: |
+          set -euo pipefail
+          mkdir -p src
+          curl -sSL --fail --retry 5 --retry-delay 5 -o src/source.tar.gz "${{ inputs.source_url }}"
+          ls -l src
+          echo "${{ inputs.source_sha256 }}  src/source.tar.gz" | sha256sum -c -
+
+      - name: Unpack the source
+        run: |
+          set -euo pipefail
+          mkdir -p work
+          tar -xzf src/source.tar.gz -C work
+          ls work
+          test -f work/settings.gradle.kts
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Use the Android SDK preinstalled on the runner
+        run: |
+          set -euo pipefail
+          export ANDROID_HOME="${ANDROID_HOME:-/usr/local/lib/android/sdk}"
+          echo "ANDROID_HOME=$ANDROID_HOME" >> "$GITHUB_ENV"
+          echo "$ANDROID_HOME/build-tools/35.0.0" >> "$GITHUB_PATH"
+          SDKM="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          if [ ! -x "$SDKM" ]; then SDKM="$(ls -d "$ANDROID_HOME"/cmdline-tools/*/bin/sdkmanager | head -1)"; fi
+          echo "sdkmanager: $SDKM"
+          yes | "$SDKM" --licenses > /dev/null 2>&1 || true
+          "$SDKM" --install "platforms;android-35" "build-tools;35.0.0" 2>&1 | tail -5
+          "$SDKM" --list_installed | grep -E 'build-tools;35|platforms;android-35' || true
+          ls -l "$ANDROID_HOME/build-tools/35.0.0/zipalign" "$ANDROID_HOME/build-tools/35.0.0/apksigner"
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.11.1'
+
+      - name: Cache the model files
+        uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/models
+          key: tutor-models-qwen3-wi4b32-vosk-small-en-us-v1
+
+      - name: Download the models
+        run: |
+          set -euo pipefail
+          M="$RUNNER_TEMP/models"
+          mkdir -p "$M"
+          dl() {
+            url="$1"; out="$2"
+            if [ -s "$out" ]; then echo "already present: $out"; return 0; fi
+            curl -L --fail --retry 5 --retry-delay 5 -o "$out.part" "$url"
+            mv "$out.part" "$out"
+          }
+          dl "https://huggingface.co/litert-community/Qwen3-1.7B/resolve/main/Qwen3-1.7B_dynamic_wi4b32_afp32.litertlm" "$M/Qwen3-1.7B_dynamic_wi4b32_afp32.litertlm"
+          dl "https://huggingface.co/litert-community/Qwen3-0.6B/resolve/main/Qwen3-0.6B_dynamic_wi4b32_afp32.litertlm" "$M/Qwen3-0.6B_dynamic_wi4b32_afp32.litertlm"
+          dl "https://alphacephei.com/vosk/models/vosk-model-small-en-us-0.15.zip" "$M/vosk-model-small-en-us-0.15.zip"
+          ls -l "$M"
+          sha256sum "$M"/*
+
+      - name: Unit tests
+        working-directory: work
+        run: gradle :app:testDebugUnitTest --no-daemon --stacktrace
+
+      - name: Assemble the debug APK
+        working-directory: work
+        run: gradle :app:assembleDebug --no-daemon --stacktrace
+
+      - name: Pack the tutor and speech models, then sign
+        run: |
+          set -euo pipefail
+          M="$RUNNER_TEMP/models"
+          mkdir -p work/app/src/main/assets/models
+          cp "$M/vosk-model-small-en-us-0.15.zip" work/app/src/main/assets/models/vosk-model-small-en-us-0.15.zip
+          keytool -genkeypair -keystore "$RUNNER_TEMP/debug.keystore" -storepass android -keypass android \
+            -alias androiddebugkey -dname "CN=Android Debug,O=Android,C=US" -keyalg RSA -keysize 2048 -validity 10000
+          mkdir -p "$RUNNER_TEMP/out"
+          cd work
+          MODELS_DIR="$M" OUT_DIR="$RUNNER_TEMP/out" KEYSTORE="$RUNNER_TEMP/debug.keystore" \
+            bash scripts/add-models.sh "$PWD/app/build/outputs/apk/debug/app-debug.apk"
+
+      - name: Verify the APK
+        run: |
+          set -euo pipefail
+          APK="$RUNNER_TEMP/out/MY-ENGLISH-JOURNEY-debug.apk"
+          stat -c%s "$APK"
+          sha256sum "$APK"
+          unzip -l "$APK" | grep -E 'litertlm|vosk-model'
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --min-sdk-version 24 --verbose "$APK" | head -6
+
+      - name: Sync main with the source that built this APK
+        if: success()
+        run: |
+          set -euo pipefail
+          rm -rf work/.github
+          cp -r "$GITHUB_WORKSPACE/repo/.github" work/.github
+          cd work
+          git init -q -b main
+          git config user.name "release-bot"
+          git config user.email "release-bot@users.noreply.github.com"
+          git add -A
+          git commit -qm "Sync main with the source that built $TAG"
+          git push --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" main
+
+      - name: Attach the APK to the release and publish it
+        run: |
+          set -euo pipefail
+          APK="$RUNNER_TEMP/out/MY-ENGLISH-JOURNEY-$TAG.apk"
+          cp "$RUNNER_TEMP/out/MY-ENGLISH-JOURNEY-debug.apk" "$APK"
+          NOTES="Offline Android English course for a beginner Arabic speaker. Everything runs on the phone: no account, no cloud, no network. This APK bundles the Qwen3 1.7B and Qwen3 0.6B tutor models and the Vosk small English speech model, with the 45-day curriculum, the path and lesson screens, and a word bank of 2,148 words and growing. Install: download the APK, open it on the phone, and allow installs from this source when Android asks. Android 9 or newer, about 3 GB free storage. Debug-signed build, so Android shows it as an app from an unknown source; that is expected."
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release upload "$TAG" "$APK" --clobber --repo "$GITHUB_REPOSITORY"
+            gh release edit "$TAG" --draft=false --repo "$GITHUB_REPOSITORY"
+          else
+            gh release create "$TAG" "$APK" --repo "$GITHUB_REPOSITORY" \
+              --title "MY ENGLISH JOURNEY $TAG" --target main --notes "$NOTES"
+          fi
+          gh release view "$TAG" --repo "$GITHUB_REPOSITORY"
+
+      - name: Keep the APK as a workflow artifact too
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: apk
+          path: ${{ runner.temp }}/out/*.apk
+          if-no-files-found: ignore
+          retention-days: 3

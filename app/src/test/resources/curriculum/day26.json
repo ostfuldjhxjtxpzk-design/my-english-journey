@@ -1,0 +1,155 @@
+{
+ "day": 26,
+ "stage": 4,
+ "title_ar": "عملت قبل كده؟ Have you ever",
+ "goals_ar": [
+  "تراجع الماضي",
+  "تسأل وتحكي عن تجاربك بـ Have you ever"
+ ],
+ "vocab": [
+  {
+   "en": "ever",
+   "ar": "في أي وقت",
+   "example_en": "Have you ever played chess?",
+   "example_ar": "لعبت شطرنج قبل كده؟"
+  },
+  {
+   "en": "never",
+   "ar": "عمري ما",
+   "example_en": "I have never been to Cairo.",
+   "example_ar": "عمري ما رحت القاهرة."
+  },
+  {
+   "en": "been",
+   "ar": "كان في",
+   "example_en": "I have been to Cairo.",
+   "example_ar": "رحت القاهرة."
+  },
+  {
+   "en": "seen",
+   "ar": "شاف",
+   "example_en": "I have seen this match.",
+   "example_ar": "شفت الماتش ده."
+  },
+  {
+   "en": "tried",
+   "ar": "جرب",
+   "example_en": "I have tried koshary.",
+   "example_ar": "جربت الكشري."
+  },
+  {
+   "en": "before",
+   "ar": "قبل كده",
+   "example_en": "I played it before.",
+   "example_ar": "لعبتها قبل كده."
+  },
+  {
+   "en": "once",
+   "ar": "مرة",
+   "example_en": "I went once.",
+   "example_ar": "رحت مرة."
+  },
+  {
+   "en": "twice",
+   "ar": "مرتين",
+   "example_en": "I played twice.",
+   "example_ar": "لعبت مرتين."
+  },
+  {
+   "en": "experience",
+   "ar": "تجربة",
+   "example_en": "This is a good experience.",
+   "example_ar": "دي تجربة حلوة."
+  },
+  {
+   "en": "first time",
+   "ar": "أول مرة",
+   "example_en": "It is my first time.",
+   "example_ar": "دي أول مرة."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "Have you ever + فعل (التصريف التالت)؟ بنسأل بيها عن تجربة حصلت في أي وقت في حياتك.",
+  "why_ar": "عشان تحكي تجاربك وتسأل غيرك.",
+  "structure": "I have + فعل تصريف تالت",
+  "positive": "I have played chess.",
+  "negative": "I have never been to Cairo.",
+  "question": "Have you ever played chess?",
+  "common_mistake_ar": "متقولش Have you ever went. الصح Have you ever been/gone."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "Have you ever been to Cairo, Mahmoud?",
+   "ar": "رحت القاهرة قبل كده يا محمود؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Yes, I have been there twice.",
+   "ar": "أيوه، رحتها مرتين."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Have you ever played chess online?",
+   "ar": "لعبت شطرنج أونلاين؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Yes, I have.",
+   "ar": "أيوه."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Have you ever made a video in English?",
+   "ar": "عملت فيديو بالإنجليزي قبل كده؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "No, I have never made one. It is my goal.",
+   "ar": "لأ، عمري ما عملت. ده هدفي."
+  }
+ ],
+ "tasks_ar": [
+  "اكتب 4 جمل بـ I have وجملتين بـ I have never",
+  "اسأل Have you ever ...? 3 أسئلة",
+  "راجع الماضي الشاذ"
+ ],
+ "quiz": [
+  {
+   "q_ar": "معنى never؟",
+   "options": [
+    "عمري ما",
+    "دايما",
+    "مرتين"
+   ],
+   "answer": "عمري ما"
+  },
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "I have never been to Cairo.",
+    "I have never went to Cairo.",
+    "I never have been Cairo."
+   ],
+   "answer": "I have never been to Cairo."
+  },
+  {
+   "q_ar": "إزاي تسأل 'جربت الكشري؟'",
+   "options": [
+    "Have you ever tried koshary?",
+    "Did you ever tried koshary?",
+    "You ever try koshary?"
+   ],
+   "answer": "Have you ever tried koshary?"
+  },
+  {
+   "q_ar": "معنى twice؟",
+   "options": [
+    "مرتين",
+    "مرة",
+    "تلات مرات"
+   ],
+   "answer": "مرتين"
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "day": 15,
+ "stage": 3,
+ "title_ar": "بعمل دلوقتي: am/is/are + ing",
+ "goals_ar": [
+  "تراجع want to",
+  "تقول بتعمل إيه دلوقتي"
+ ],
+ "vocab": [
+  {
+   "en": "now",
+   "ar": "دلوقتي",
+   "example_en": "I am playing now.",
+   "example_ar": "بلعب دلوقتي."
+  },
+  {
+   "en": "playing",
+   "ar": "بيلعب دلوقتي",
+   "example_en": "I am playing FIFA.",
+   "example_ar": "بلعب فيفا دلوقتي."
+  },
+  {
+   "en": "watching",
+   "ar": "بيتفرج دلوقتي",
+   "example_en": "I am watching football.",
+   "example_ar": "بتفرج على الكورة."
+  },
+  {
+   "en": "studying",
+   "ar": "بيذاكر دلوقتي",
+   "example_en": "I am studying English.",
+   "example_ar": "بذاكر إنجليزي."
+  },
+  {
+   "en": "eating",
+   "ar": "بياكل دلوقتي",
+   "example_en": "I am eating koshary.",
+   "example_ar": "باكل كشري."
+  },
+  {
+   "en": "drinking",
+   "ar": "بيشرب دلوقتي",
+   "example_en": "He is drinking tea.",
+   "example_ar": "هو بيشرب شاي."
+  },
+  {
+   "en": "talking",
+   "ar": "بيتكلم دلوقتي",
+   "example_en": "She is talking on the phone.",
+   "example_ar": "هي بتتكلم في الموبايل."
+  },
+  {
+   "en": "waiting",
+   "ar": "بيستنى",
+   "example_en": "I am waiting for the microbus.",
+   "example_ar": "مستني الميكروباص."
+  },
+  {
+   "en": "listening",
+   "ar": "بيسمع",
+   "example_en": "I am listening to music.",
+   "example_ar": "بسمع موسيقى."
+  },
+  {
+   "en": "busy",
+   "ar": "مشغول",
+   "example_en": "I am busy now.",
+   "example_ar": "أنا مشغول دلوقتي."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "للي بيحصل دلوقتي بنستخدم am/is/are + الفعل + ing.",
+  "why_ar": "عشان تقول بتعمل إيه في اللحظة دي.",
+  "structure": "am/is/are + فعل + ing",
+  "positive": "I am studying English.",
+  "negative": "I am not playing now.",
+  "question": "Are you studying?",
+  "common_mistake_ar": "متنساش am/is/are. متقولش I studying."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "Izzayak, Mahmoud! What are you doing?",
+   "ar": "إزيك يا محمود! بتعمل إيه؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I am studying English now.",
+   "ar": "بذاكر إنجليزي دلوقتي."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Are you watching football?",
+   "ar": "بتتفرج على الكورة؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "No, I am not watching football. I am busy.",
+   "ar": "لأ، مش بتفرج. أنا مشغول."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "What is your friend doing?",
+   "ar": "وصاحبك بيعمل إيه؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "He is playing FIFA.",
+   "ar": "بيلعب فيفا."
+  }
+ ],
+ "tasks_ar": [
+  "قول 5 جمل بـ I am ... ing عن اللي بتعمله دلوقتي",
+  "اسأل حد What are you doing?",
+  "راجع I want to بـ 3 جمل"
+ ],
+ "quiz": [
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "I am studying.",
+    "I studying.",
+    "I studies now."
+   ],
+   "answer": "I am studying."
+  },
+  {
+   "q_ar": "معنى busy؟",
+   "options": [
+    "مشغول",
+    "مستني",
+    "بيسمع"
+   ],
+   "answer": "مشغول"
+  },
+  {
+   "q_ar": "نفي I am playing؟",
+   "options": [
+    "I am not playing.",
+    "I not playing.",
+    "I do not playing."
+   ],
+   "answer": "I am not playing."
+  },
+  {
+   "q_ar": "إزاي تسأل 'بتذاكر؟'",
+   "options": [
+    "Are you studying?",
+    "You studying?",
+    "Do you studying?"
+   ],
+   "answer": "Are you studying?"
+  }
+ ]
+}

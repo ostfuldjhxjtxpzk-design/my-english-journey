@@ -1,0 +1,155 @@
+{
+ "day": 47,
+ "stage": 7,
+ "title_ar": "لازم: have to وdon't have to",
+ "goals_ar": [
+  "تراجع should",
+  "تقول اللي لازم تعمله واللي مش لازم"
+ ],
+ "vocab": [
+  {
+   "en": "have to",
+   "ar": "لازم",
+   "example_en": "I have to study.",
+   "example_ar": "لازم أذاكر."
+  },
+  {
+   "en": "must",
+   "ar": "لازم (قوي)",
+   "example_en": "You must be careful.",
+   "example_ar": "لازم تاخد بالك."
+  },
+  {
+   "en": "homework",
+   "ar": "واجب",
+   "example_en": "I have homework.",
+   "example_ar": "عندي واجب."
+  },
+  {
+   "en": "deadline",
+   "ar": "ميعاد التسليم",
+   "example_en": "The deadline is tomorrow.",
+   "example_ar": "ميعاد التسليم بكرة."
+  },
+  {
+   "en": "exam",
+   "ar": "امتحان",
+   "example_en": "I have an exam.",
+   "example_ar": "عندي امتحان."
+  },
+  {
+   "en": "prepare",
+   "ar": "يجهز",
+   "example_en": "I have to prepare.",
+   "example_ar": "لازم أجهز."
+  },
+  {
+   "en": "necessary",
+   "ar": "ضروري",
+   "example_en": "It is necessary.",
+   "example_ar": "ده ضروري."
+  },
+  {
+   "en": "free",
+   "ar": "فاضي",
+   "example_en": "I am free today.",
+   "example_ar": "أنا فاضي النهارده."
+  },
+  {
+   "en": "choice",
+   "ar": "اختيار",
+   "example_en": "It is your choice.",
+   "example_ar": "ده اختيارك."
+  },
+  {
+   "en": "schedule",
+   "ar": "جدول",
+   "example_en": "This is my schedule.",
+   "example_ar": "ده جدولي."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "have to + فعل لما حاجة تبقى لازم. don't have to يعني مش لازم.",
+  "why_ar": "عشان تفرق بين اللي لازم واللي اختياري.",
+  "structure": "I have to + فعل",
+  "positive": "I have to study.",
+  "negative": "I don't have to work today.",
+  "question": "Do you have to study tonight?",
+  "common_mistake_ar": "متقولش I must to go. بنقول I must go أو I have to go."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "Can you play FIFA tonight?",
+   "ar": "تقدر تلعب فيفا الليلة؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "No, I have to study. I have an exam.",
+   "ar": "لأ، لازم أذاكر. عندي امتحان."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Do you have to study all night?",
+   "ar": "لازم تذاكر الليل كله؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "No, I don't have to. Only two hours.",
+   "ar": "لأ، مش لازم. ساعتين بس."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Then we can play after that.",
+   "ar": "يبقى نلعب بعد كده."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Sure, I will be free at ten.",
+   "ar": "أكيد، هبقى فاضي الساعة عشرة."
+  }
+ ],
+ "tasks_ar": [
+  "اكتب 4 جمل بـ I have to و2 بـ I don't have to",
+  "اسأل Do you have to ...?",
+  "راجع الفرق بين should وhave to"
+ ],
+ "quiz": [
+  {
+   "q_ar": "معنى have to؟",
+   "options": [
+    "لازم",
+    "ممكن",
+    "ممنوع"
+   ],
+   "answer": "لازم"
+  },
+  {
+   "q_ar": "نفي I have to work؟",
+   "options": [
+    "I don't have to work.",
+    "I haven't to work.",
+    "I don't must work."
+   ],
+   "answer": "I don't have to work."
+  },
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "I have to study.",
+    "I have study.",
+    "I has to study."
+   ],
+   "answer": "I have to study."
+  },
+  {
+   "q_ar": "معنى deadline؟",
+   "options": [
+    "ميعاد التسليم",
+    "واجب",
+    "جدول"
+   ],
+   "answer": "ميعاد التسليم"
+  }
+ ]
+}

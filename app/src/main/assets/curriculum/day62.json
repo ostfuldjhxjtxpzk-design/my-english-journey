@@ -1,0 +1,155 @@
+{
+ "day": 62,
+ "stage": 8,
+ "title_ar": "لو كان: second conditional",
+ "goals_ar": [
+  "تراجع المبني للمجهول",
+  "تتخيل مواقف مش حقيقية"
+ ],
+ "vocab": [
+  {
+   "en": "if I had",
+   "ar": "لو كان عندي",
+   "example_en": "If I had money, I would travel.",
+   "example_ar": "لو كان معايا فلوس كنت سافرت."
+  },
+  {
+   "en": "would",
+   "ar": "كان هـ",
+   "example_en": "I would help you.",
+   "example_ar": "كنت ساعدتك."
+  },
+  {
+   "en": "imagine",
+   "ar": "يتخيل",
+   "example_en": "Imagine you are rich.",
+   "example_ar": "تخيل إنك غني."
+  },
+  {
+   "en": "wish",
+   "ar": "يتمنى",
+   "example_en": "I wish I could swim.",
+   "example_ar": "نفسي أعرف أعوم."
+  },
+  {
+   "en": "hypothetical",
+   "ar": "افتراضي",
+   "example_en": "This is a hypothetical case.",
+   "example_ar": "دي حالة افتراضية."
+  },
+  {
+   "en": "lottery",
+   "ar": "يانصيب",
+   "example_en": "If I won the lottery, I would buy a house.",
+   "example_ar": "لو كسبت اليانصيب كنت اشتريت بيت."
+  },
+  {
+   "en": "abroad",
+   "ar": "بره البلد",
+   "example_en": "I would live abroad.",
+   "example_ar": "كنت عشت بره البلد."
+  },
+  {
+   "en": "dream job",
+   "ar": "وظيفة أحلامي",
+   "example_en": "My dream job is a coach.",
+   "example_ar": "وظيفة أحلامي مدرب."
+  },
+  {
+   "en": "unreal",
+   "ar": "مش حقيقي",
+   "example_en": "This is an unreal situation.",
+   "example_ar": "ده موقف مش حقيقي."
+  },
+  {
+   "en": "situation",
+   "ar": "موقف",
+   "example_en": "This situation is hard.",
+   "example_ar": "الموقف ده صعب."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "If + ماضي بسيط, would + فعل لحاجة مش حقيقية أو مستبعدة.",
+  "why_ar": "عشان تتكلم عن أحلام وتخيلات.",
+  "structure": "If + ماضي, would + فعل",
+  "positive": "If I had money, I would travel.",
+  "negative": "If I were rich, I would not work.",
+  "question": "What would you do if you were rich?",
+  "common_mistake_ar": "متقولش If I would have. بعد if بنستخدم ماضي."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "What would you do if you won the lottery?",
+   "ar": "كنت هتعمل إيه لو كسبت اليانصيب؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "If I won, I would buy a house.",
+   "ar": "لو كسبت كنت اشتريت بيت."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Would you live abroad?",
+   "ar": "كنت هتعيش بره؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "No, I would stay in Egypt.",
+   "ar": "لأ، كنت هفضل في مصر."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "What is your dream job?",
+   "ar": "إيه وظيفة أحلامك؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I wish I could make history videos full time.",
+   "ar": "نفسي أعمل فيديوهات تاريخ طول الوقت."
+  }
+ ],
+ "tasks_ar": [
+  "اكتب 5 جمل If ... would ...",
+  "اسأل What would you do if ...?",
+  "راجع If + will من يوم 50"
+ ],
+ "quiz": [
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "If I had money, I would travel.",
+    "If I would have money, I travel.",
+    "If I have money, I would travel."
+   ],
+   "answer": "If I had money, I would travel."
+  },
+  {
+   "q_ar": "معنى imagine؟",
+   "options": [
+    "يتخيل",
+    "يتمنى",
+    "يشتري"
+   ],
+   "answer": "يتخيل"
+  },
+  {
+   "q_ar": "معنى dream job؟",
+   "options": [
+    "وظيفة أحلامي",
+    "موقف",
+    "يانصيب"
+   ],
+   "answer": "وظيفة أحلامي"
+  },
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "If I were you, I would study.",
+    "If I was you, I will study.",
+    "If I am you, I would study."
+   ],
+   "answer": "If I were you, I would study."
+  }
+ ]
+}

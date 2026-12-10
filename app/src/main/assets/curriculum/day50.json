@@ -1,0 +1,155 @@
+{
+ "day": 50,
+ "stage": 7,
+ "title_ar": "لو حصل كده: if + will",
+ "goals_ar": [
+  "تراجع just وalready",
+  "تقول لو حصل كذا هيحصل كذا"
+ ],
+ "vocab": [
+  {
+   "en": "if",
+   "ar": "لو",
+   "example_en": "If it rains, I will stay home.",
+   "example_ar": "لو مطرت هفضل في البيت."
+  },
+  {
+   "en": "promise",
+   "ar": "وعد",
+   "example_en": "I promise I will study.",
+   "example_ar": "أوعد إني هذاكر."
+  },
+  {
+   "en": "won't",
+   "ar": "مش هـ",
+   "example_en": "I won't be late.",
+   "example_ar": "مش هتأخر."
+  },
+  {
+   "en": "probably",
+   "ar": "غالبا",
+   "example_en": "I will probably win.",
+   "example_ar": "غالبا هكسب."
+  },
+  {
+   "en": "depends",
+   "ar": "يعتمد",
+   "example_en": "It depends.",
+   "example_ar": "ده بيعتمد."
+  },
+  {
+   "en": "practise",
+   "ar": "يتدرب",
+   "example_en": "If I practise, I will improve.",
+   "example_ar": "لو اتدربت هتحسن."
+  },
+  {
+   "en": "pass",
+   "ar": "ينجح",
+   "example_en": "I will pass the exam.",
+   "example_ar": "هنجح في الامتحان."
+  },
+  {
+   "en": "fail",
+   "ar": "يفشل",
+   "example_en": "I will not fail.",
+   "example_ar": "مش هفشل."
+  },
+  {
+   "en": "hard work",
+   "ar": "شغل جاد",
+   "example_en": "Hard work pays off.",
+   "example_ar": "الشغل الجاد بيجيب نتيجة."
+  },
+  {
+   "en": "someday",
+   "ar": "يوم ما",
+   "example_en": "Someday I will speak well.",
+   "example_ar": "يوم ما هتكلم كويس."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "if + حاضر بسيط, will + فعل لحاجة ممكن تحصل في المستقبل.",
+  "why_ar": "عشان تحكي عن احتمالات.",
+  "structure": "If + حاضر, will + فعل",
+  "positive": "If I study, I will pass.",
+  "negative": "If I don't study, I won't pass.",
+  "question": "What will you do if it rains?",
+  "common_mistake_ar": "بعد if متقولش will. If I study، مش If I will study."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "What will you do if you pass the exam?",
+   "ar": "هتعمل إيه لو نجحت في الامتحان؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "If I pass, I will play FIFA all day.",
+   "ar": "لو نجحت هلعب فيفا اليوم كله."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "And if you fail?",
+   "ar": "ولو سقطت؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "If I fail, I will study harder.",
+   "ar": "لو سقطت هذاكر أكتر."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "I think you will pass.",
+   "ar": "أظن هتنجح."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "If I practise every day, I probably will.",
+   "ar": "لو اتدربت كل يوم غالبا هنجح."
+  }
+ ],
+ "tasks_ar": [
+  "اكتب 5 جمل If ... will ...",
+  "اسأل What will you do if ...?",
+  "راجع going to وwill"
+ ],
+ "quiz": [
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "If I study, I will pass.",
+    "If I will study, I pass.",
+    "If I study, I pass will."
+   ],
+   "answer": "If I study, I will pass."
+  },
+  {
+   "q_ar": "معنى probably؟",
+   "options": [
+    "غالبا",
+    "بكرة",
+    "لو"
+   ],
+   "answer": "غالبا"
+  },
+  {
+   "q_ar": "نفي I will go؟",
+   "options": [
+    "I won't go.",
+    "I not will go.",
+    "I don't will go."
+   ],
+   "answer": "I won't go."
+  },
+  {
+   "q_ar": "معنى depends؟",
+   "options": [
+    "يعتمد",
+    "ينجح",
+    "يفشل"
+   ],
+   "answer": "يعتمد"
+  }
+ ]
+}

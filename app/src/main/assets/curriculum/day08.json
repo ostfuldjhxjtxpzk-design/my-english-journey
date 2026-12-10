@@ -1,0 +1,155 @@
+{
+ "day": 8,
+ "stage": 2,
+ "title_ar": "أقدر ومأقدرش: الكورة والشطرنج",
+ "goals_ar": [
+  "تراجع الروتين اليومي",
+  "تقول بتعرف تعمل إيه بـ can"
+ ],
+ "vocab": [
+  {
+   "en": "play",
+   "ar": "يلعب",
+   "example_en": "I play football.",
+   "example_ar": "بلعب كورة."
+  },
+  {
+   "en": "chess",
+   "ar": "شطرنج",
+   "example_en": "I can play chess.",
+   "example_ar": "أعرف ألعب شطرنج."
+  },
+  {
+   "en": "football",
+   "ar": "كورة",
+   "example_en": "I like football.",
+   "example_ar": "بحب الكورة."
+  },
+  {
+   "en": "game",
+   "ar": "لعبة",
+   "example_en": "This is a good game.",
+   "example_ar": "دي لعبة حلوة."
+  },
+  {
+   "en": "win",
+   "ar": "يكسب",
+   "example_en": "I can win this game.",
+   "example_ar": "أقدر أكسب اللعبة دي."
+  },
+  {
+   "en": "lose",
+   "ar": "يخسر",
+   "example_en": "I do not want to lose.",
+   "example_ar": "مش عاوز أخسر."
+  },
+  {
+   "en": "friend",
+   "ar": "صاحب",
+   "example_en": "My friend plays FIFA.",
+   "example_ar": "صاحبي بيلعب فيفا."
+  },
+  {
+   "en": "good",
+   "ar": "كويس",
+   "example_en": "I am good at chess.",
+   "example_ar": "أنا شاطر في الشطرنج."
+  },
+  {
+   "en": "very",
+   "ar": "أوي",
+   "example_en": "I am very tired.",
+   "example_ar": "أنا تعبان أوي."
+  },
+  {
+   "en": "well",
+   "ar": "كويس (حال)",
+   "example_en": "I play well.",
+   "example_ar": "بلعب كويس."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "can معناها أقدر أو أعرف. بنحطها قبل الفعل من غير s.",
+  "why_ar": "عشان تقول بتعرف تعمل إيه.",
+  "structure": "I can + فعل",
+  "positive": "I can play chess.",
+  "negative": "I cannot play tennis.",
+  "question": "Can you play FIFA?",
+  "common_mistake_ar": "متقولش I can to play. بنقول I can play."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "Izzayak, Mahmoud! Can you play chess?",
+   "ar": "إزيك يا محمود! تعرف تلعب شطرنج؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Yes, I can play chess.",
+   "ar": "أيوه، أعرف ألعب شطرنج."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Can you play FIFA too?",
+   "ar": "وتعرف تلعب فيفا كمان؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Yes, I can. I play with my friends.",
+   "ar": "أيوه. بلعب مع صحابي."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Can you win?",
+   "ar": "تعرف تكسب؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Sometimes. I am very good at chess.",
+   "ar": "ساعات. أنا شاطر أوي في الشطرنج."
+  }
+ ],
+ "tasks_ar": [
+  "اكتب 3 جمل بـ I can عن اللي بتعرف تعمله",
+  "اسأل صاحبك Can you play chess?",
+  "راجع روتين اليوم السابع وقول جملتين بـ I wake up وI sleep"
+ ],
+ "quiz": [
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "I can play chess.",
+    "I can to play chess.",
+    "I can plays chess."
+   ],
+   "answer": "I can play chess."
+  },
+  {
+   "q_ar": "معنى win؟",
+   "options": [
+    "يكسب",
+    "يخسر",
+    "يلعب"
+   ],
+   "answer": "يكسب"
+  },
+  {
+   "q_ar": "إزاي تسأل 'تعرف تلعب فيفا؟'",
+   "options": [
+    "Can you play FIFA?",
+    "You can play FIFA are?",
+    "Are you can FIFA?"
+   ],
+   "answer": "Can you play FIFA?"
+  },
+  {
+   "q_ar": "نفي I can play tennis؟",
+   "options": [
+    "I cannot play tennis.",
+    "I not can play tennis.",
+    "I do not can play tennis."
+   ],
+   "answer": "I cannot play tennis."
+  }
+ ]
+}

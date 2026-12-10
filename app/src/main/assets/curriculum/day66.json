@@ -1,0 +1,155 @@
+{
+ "day": 66,
+ "stage": 8,
+ "title_ar": "كنت خلصت قبل: past perfect",
+ "goals_ar": [
+  "تراجع المرحلة الثامنة",
+  "تحكي حاجة حصلت قبل حاجة تانية في الماضي"
+ ],
+ "vocab": [
+  {
+   "en": "had finished",
+   "ar": "كنت خلصت",
+   "example_en": "I had finished before he came.",
+   "example_ar": "كنت خلصت قبل ما يجي."
+  },
+  {
+   "en": "by the time",
+   "ar": "لما",
+   "example_en": "By the time he came, I had left.",
+   "example_ar": "لما جه كنت مشيت."
+  },
+  {
+   "en": "beforehand",
+   "ar": "مقدما",
+   "example_en": "I told him beforehand.",
+   "example_ar": "قلتله مقدما."
+  },
+  {
+   "en": "previously",
+   "ar": "سابقا",
+   "example_en": "I had met him previously.",
+   "example_ar": "كنت قابلته سابقا."
+  },
+  {
+   "en": "afterwards",
+   "ar": "بعد كده",
+   "example_en": "Afterwards, I studied.",
+   "example_ar": "بعد كده ذاكرت."
+  },
+  {
+   "en": "earlier",
+   "ar": "قبل كده",
+   "example_en": "I had met him earlier.",
+   "example_ar": "كنت قابلته قبل كده."
+  },
+  {
+   "en": "arrive",
+   "ar": "يوصل",
+   "example_en": "He arrived at nine.",
+   "example_ar": "وصل الساعة تسعة."
+  },
+  {
+   "en": "missed",
+   "ar": "فاتني",
+   "example_en": "I missed the bus.",
+   "example_ar": "الأتوبيس فاتني."
+  },
+  {
+   "en": "realize",
+   "ar": "يدرك",
+   "example_en": "I realized I was late.",
+   "example_ar": "أدركت إني متأخر."
+  },
+  {
+   "en": "by then",
+   "ar": "بحلول الوقت ده",
+   "example_en": "By then I had finished.",
+   "example_ar": "بحلول الوقت ده كنت خلصت."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "had + تصريف تالت لحاجة حصلت قبل حاجة تانية في الماضي.",
+  "why_ar": "عشان ترتب الأحداث في الماضي.",
+  "structure": "had + تصريف تالت",
+  "positive": "I had finished before he came.",
+  "negative": "I had not eaten before I left.",
+  "question": "Had you finished before he came?",
+  "common_mistake_ar": "متقولش I had finish. لازم تصريف تالت."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "Why were you late yesterday?",
+   "ar": "اتأخرت ليه امبارح؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I missed the bus.",
+   "ar": "الأتوبيس فاتني."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Had you left home early?",
+   "ar": "كنت سبت البيت بدري؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "No, I had not. I had slept late.",
+   "ar": "لأ. كنت نمت متأخر."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "What did you realize?",
+   "ar": "أدركت إيه؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I realized I had forgotten my phone.",
+   "ar": "أدركت إني كنت نسيت موبايلي."
+  }
+ ],
+ "tasks_ar": [
+  "اكتب 5 جمل بـ had + تصريف تالت",
+  "احكي موقف حصل فيه حدثين قبل بعض",
+  "راجع تصريف الأفعال الشاذة"
+ ],
+ "quiz": [
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "I had finished.",
+    "I had finish.",
+    "I have finished before."
+   ],
+   "answer": "I had finished."
+  },
+  {
+   "q_ar": "معنى by the time؟",
+   "options": [
+    "لما",
+    "بعد",
+    "قبل"
+   ],
+   "answer": "لما"
+  },
+  {
+   "q_ar": "معنى realize؟",
+   "options": [
+    "يدرك",
+    "يفوت",
+    "يوصل"
+   ],
+   "answer": "يدرك"
+  },
+  {
+   "q_ar": "نفي I had eaten؟",
+   "options": [
+    "I had not eaten.",
+    "I not had eaten.",
+    "I did not had eaten."
+   ],
+   "answer": "I had not eaten."
+  }
+ ]
+}

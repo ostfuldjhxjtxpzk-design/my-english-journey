@@ -1,0 +1,155 @@
+{
+ "day": 34,
+ "stage": 5,
+ "title_ar": "عند الدكتور أو الصيدلية",
+ "goals_ar": [
+  "تراجع المكالمات",
+  "تقول بتحس بإيه وتطلب دوا"
+ ],
+ "vocab": [
+  {
+   "en": "headache",
+   "ar": "صداع",
+   "example_en": "I have a headache.",
+   "example_ar": "عندي صداع."
+  },
+  {
+   "en": "stomach",
+   "ar": "معدة",
+   "example_en": "My stomach hurts.",
+   "example_ar": "معدتي بتوجعني."
+  },
+  {
+   "en": "fever",
+   "ar": "حرارة",
+   "example_en": "I have a fever.",
+   "example_ar": "عندي حرارة."
+  },
+  {
+   "en": "cough",
+   "ar": "كحة",
+   "example_en": "I have a cough.",
+   "example_ar": "عندي كحة."
+  },
+  {
+   "en": "medicine",
+   "ar": "دوا",
+   "example_en": "I need medicine.",
+   "example_ar": "محتاج دوا."
+  },
+  {
+   "en": "pharmacy",
+   "ar": "صيدلية",
+   "example_en": "Where is the pharmacy?",
+   "example_ar": "الصيدلية فين؟"
+  },
+  {
+   "en": "doctor",
+   "ar": "دكتور",
+   "example_en": "I want to see a doctor.",
+   "example_ar": "عاوز أشوف دكتور."
+  },
+  {
+   "en": "hurt",
+   "ar": "يوجع",
+   "example_en": "My head hurts.",
+   "example_ar": "راسي بتوجعني."
+  },
+  {
+   "en": "sick",
+   "ar": "عيان",
+   "example_en": "I am sick.",
+   "example_ar": "أنا عيان."
+  },
+  {
+   "en": "rest",
+   "ar": "يرتاح",
+   "example_en": "I need to rest.",
+   "example_ar": "محتاج أرتاح."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "I have a + مرض أو My + عضو + hurts لما تقول بتحس بإيه.",
+  "why_ar": "عشان تطلب مساعدة لو تعبت.",
+  "structure": "I have a + مرض / My + عضو + hurts",
+  "positive": "I have a headache.",
+  "negative": "I do not have a fever.",
+  "question": "Do you have a cough?",
+  "common_mistake_ar": "متقولش I am headache. الصح I have a headache."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "What is the problem, Mahmoud?",
+   "ar": "إيه المشكلة يا محمود؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I have a headache and a cough.",
+   "ar": "عندي صداع وكحة."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Do you have a fever?",
+   "ar": "عندك حرارة؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "No, I do not have a fever.",
+   "ar": "لأ، معنديش حرارة."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Take this medicine.",
+   "ar": "خد الدوا ده."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Thank you. I hope I feel better.",
+   "ar": "شكرا. أتمنى أبقى أحسن."
+  }
+ ],
+ "tasks_ar": [
+  "قول 3 جمل بـ I have a ...",
+  "قول My ... hurts لـ 3 أعضاء",
+  "راجع have"
+ ],
+ "quiz": [
+  {
+   "q_ar": "معنى headache؟",
+   "options": [
+    "صداع",
+    "كحة",
+    "حرارة"
+   ],
+   "answer": "صداع"
+  },
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "I have a headache.",
+    "I am headache.",
+    "I has a headache."
+   ],
+   "answer": "I have a headache."
+  },
+  {
+   "q_ar": "معنى pharmacy؟",
+   "options": [
+    "صيدلية",
+    "دكتور",
+    "دوا"
+   ],
+   "answer": "صيدلية"
+  },
+  {
+   "q_ar": "معنى sick؟",
+   "options": [
+    "عيان",
+    "أحسن",
+    "مشغول"
+   ],
+   "answer": "عيان"
+  }
+ ]
+}

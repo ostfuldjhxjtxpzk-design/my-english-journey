@@ -1,0 +1,155 @@
+{
+ "day": 63,
+ "stage": 8,
+ "title_ar": "لازم يكون: استنتاج بـ must وcan't",
+ "goals_ar": [
+  "تراجع second conditional",
+  "تستنتج حاجة من الدلايل"
+ ],
+ "vocab": [
+  {
+   "en": "must be",
+   "ar": "لازم يكون",
+   "example_en": "He must be tired.",
+   "example_ar": "لازم يكون تعبان."
+  },
+  {
+   "en": "can't be",
+   "ar": "مستحيل يكون",
+   "example_en": "He can't be at home.",
+   "example_ar": "مستحيل يكون في البيت."
+  },
+  {
+   "en": "might be",
+   "ar": "يمكن يكون",
+   "example_en": "He might be late.",
+   "example_ar": "يمكن يكون متأخر."
+  },
+  {
+   "en": "clue",
+   "ar": "دليل",
+   "example_en": "This is a clue.",
+   "example_ar": "ده دليل."
+  },
+  {
+   "en": "likely",
+   "ar": "محتمل",
+   "example_en": "He is likely busy.",
+   "example_ar": "هو غالبا مشغول."
+  },
+  {
+   "en": "evidence",
+   "ar": "دليل (قوي)",
+   "example_en": "I have evidence.",
+   "example_ar": "عندي دليل."
+  },
+  {
+   "en": "guess",
+   "ar": "يخمن",
+   "example_en": "Guess the answer.",
+   "example_ar": "خمن الإجابة."
+  },
+  {
+   "en": "obvious",
+   "ar": "واضح",
+   "example_en": "It is obvious.",
+   "example_ar": "ده واضح."
+  },
+  {
+   "en": "seem",
+   "ar": "يبان",
+   "example_en": "He seems tired.",
+   "example_ar": "شكله تعبان."
+  },
+  {
+   "en": "definite",
+   "ar": "أكيد",
+   "example_en": "It is a definite sign.",
+   "example_ar": "دي علامة أكيدة."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "must be لما متأكد، can't be لما شبه مستحيل، might be لما مش متأكد.",
+  "why_ar": "عشان تستنتج وتخمن.",
+  "structure": "must/can't/might + be + صفة",
+  "positive": "He must be tired.",
+  "negative": "He can't be at home.",
+  "question": "Might he be late?",
+  "common_mistake_ar": "متقولش He must tired. لازم be بعد must."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "Omar did not answer his phone.",
+   "ar": "عمر مردش على موبايله."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "He might be busy.",
+   "ar": "يمكن يكون مشغول."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "His shop is closed.",
+   "ar": "محله مقفول."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "He can't be at the shop then.",
+   "ar": "يبقى مستحيل يكون في المحل."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "His lights are on at home.",
+   "ar": "النور مفتوح في بيته."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "He must be at home. He seems tired.",
+   "ar": "لازم يكون في البيت. شكله تعبان."
+  }
+ ],
+ "tasks_ar": [
+  "اكتب 5 جمل بـ must be وcan't be وmight be",
+  "خمن إيه اللي بيعمله صاحبك دلوقتي",
+  "راجع must وcan من أيام فاتت"
+ ],
+ "quiz": [
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "He must be tired.",
+    "He must tired.",
+    "He must is tired."
+   ],
+   "answer": "He must be tired."
+  },
+  {
+   "q_ar": "معنى might؟",
+   "options": [
+    "يمكن",
+    "لازم",
+    "مستحيل"
+   ],
+   "answer": "يمكن"
+  },
+  {
+   "q_ar": "معنى obvious؟",
+   "options": [
+    "واضح",
+    "دليل",
+    "يخمن"
+   ],
+   "answer": "واضح"
+  },
+  {
+   "q_ar": "اختار للتأكيد القوي:",
+   "options": [
+    "must be",
+    "might be",
+    "can be maybe"
+   ],
+   "answer": "must be"
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "day": 14,
+ "stage": 2,
+ "title_ar": "مراجعة الأسبوع وخطتي: want to",
+ "goals_ar": [
+  "تراجع أيام 8 لـ 13",
+  "تقول عاوز تعمل إيه بـ I want to"
+ ],
+ "vocab": [
+  {
+   "en": "want to",
+   "ar": "عاوز",
+   "example_en": "I want to learn English.",
+   "example_ar": "عاوز أتعلم إنجليزي."
+  },
+  {
+   "en": "learn",
+   "ar": "يتعلم",
+   "example_en": "I want to learn new words.",
+   "example_ar": "عاوز أتعلم كلمات جديدة."
+  },
+  {
+   "en": "speak",
+   "ar": "يتكلم",
+   "example_en": "I want to speak English.",
+   "example_ar": "عاوز أتكلم إنجليزي."
+  },
+  {
+   "en": "talk",
+   "ar": "يتكلم مع",
+   "example_en": "I talk with my friends.",
+   "example_ar": "بتكلم مع صحابي."
+  },
+  {
+   "en": "make a video",
+   "ar": "يعمل فيديو",
+   "example_en": "I want to make a video.",
+   "example_ar": "عاوز أعمل فيديو."
+  },
+  {
+   "en": "history",
+   "ar": "تاريخ",
+   "example_en": "I like history.",
+   "example_ar": "بحب التاريخ."
+  },
+  {
+   "en": "story",
+   "ar": "حكاية",
+   "example_en": "This is a good story.",
+   "example_ar": "دي حكاية حلوة."
+  },
+  {
+   "en": "new",
+   "ar": "جديد",
+   "example_en": "I learn a new word.",
+   "example_ar": "بتعلم كلمة جديدة."
+  },
+  {
+   "en": "every week",
+   "ar": "كل أسبوع",
+   "example_en": "I study every week.",
+   "example_ar": "بذاكر كل أسبوع."
+  },
+  {
+   "en": "goal",
+   "ar": "هدف",
+   "example_en": "My goal is to speak English.",
+   "example_ar": "هدفي أتكلم إنجليزي."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "I want to + فعل بتقول عاوز أعمل إيه.",
+  "why_ar": "عشان تتكلم عن خططك وأهدافك.",
+  "structure": "I want to + فعل",
+  "positive": "I want to speak English.",
+  "negative": "I do not want to stop.",
+  "question": "Do you want to play chess?",
+  "common_mistake_ar": "متقولش I want speak. لازم to بعد want."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "Mahmoud, what do you want to do?",
+   "ar": "يا محمود، عاوز تعمل إيه؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I want to speak English.",
+   "ar": "عاوز أتكلم إنجليزي."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Why?",
+   "ar": "ليه؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Because I make videos about history.",
+   "ar": "عشان بعمل فيديوهات عن التاريخ."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Do you want to play chess today?",
+   "ar": "عاوز تلعب شطرنج النهارده؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Yes, I want to play and then study.",
+   "ar": "أيوه، عاوز ألعب وبعدين أذاكر."
+  }
+ ],
+ "tasks_ar": [
+  "اكتب 5 جمل بـ I want to عن أهدافك",
+  "راجع أيام 8 لـ 13 وقول جملة من كل يوم",
+  "اسأل صاحبك Do you want to play chess?"
+ ],
+ "quiz": [
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "I want to speak English.",
+    "I want speak English.",
+    "I wants to speak English."
+   ],
+   "answer": "I want to speak English."
+  },
+  {
+   "q_ar": "معنى goal؟",
+   "options": [
+    "هدف",
+    "حكاية",
+    "تاريخ"
+   ],
+   "answer": "هدف"
+  },
+  {
+   "q_ar": "نفي I want to stop؟",
+   "options": [
+    "I do not want to stop.",
+    "I not want to stop.",
+    "I do not want stop."
+   ],
+   "answer": "I do not want to stop."
+  },
+  {
+   "q_ar": "إزاي تسأل 'عاوز تلعب شطرنج؟'",
+   "options": [
+    "Do you want to play chess?",
+    "You want play chess?",
+    "Do you want play chess?"
+   ],
+   "answer": "Do you want to play chess?"
+  }
+ ]
+}

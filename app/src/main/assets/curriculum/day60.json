@@ -1,0 +1,155 @@
+{
+ "day": 60,
+ "stage": 7,
+ "title_ar": "مراجعة المرحلة السابعة: إجابات طويلة",
+ "goals_ar": [
+  "تراجع أيام 46 لـ 59",
+  "تجاوب بجملتين أو تلاتة بدل جملة واحدة"
+ ],
+ "vocab": [
+  {
+   "en": "elaborate",
+   "ar": "يفصّل",
+   "example_en": "Please elaborate.",
+   "example_ar": "فصّل لو سمحت."
+  },
+  {
+   "en": "in detail",
+   "ar": "بالتفصيل",
+   "example_en": "Tell me in detail.",
+   "example_ar": "قولي بالتفصيل."
+  },
+  {
+   "en": "briefly",
+   "ar": "باختصار",
+   "example_en": "Explain it briefly.",
+   "example_ar": "اشرحها باختصار."
+  },
+  {
+   "en": "in addition",
+   "ar": "بالإضافة",
+   "example_en": "In addition, I play chess.",
+   "example_ar": "بالإضافة لكده، بلعب شطرنج."
+  },
+  {
+   "en": "for instance",
+   "ar": "مثلا",
+   "example_en": "For instance, I read books.",
+   "example_ar": "مثلا بقرا كتب."
+  },
+  {
+   "en": "in conclusion",
+   "ar": "في الخلاصة",
+   "example_en": "In conclusion, I like it.",
+   "example_ar": "في الخلاصة، بحبه."
+  },
+  {
+   "en": "on the other hand",
+   "ar": "من ناحية تانية",
+   "example_en": "On the other hand, it is hard.",
+   "example_ar": "من ناحية تانية هو صعب."
+  },
+  {
+   "en": "as a result",
+   "ar": "نتيجة لكده",
+   "example_en": "As a result, I improved.",
+   "example_ar": "نتيجة لكده اتحسنت."
+  },
+  {
+   "en": "therefore",
+   "ar": "علشان كده",
+   "example_en": "Therefore, I practice.",
+   "example_ar": "علشان كده بتدرب."
+  },
+  {
+   "en": "moreover",
+   "ar": "وكمان",
+   "example_en": "Moreover, it is fun.",
+   "example_ar": "وكمان ممتع."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "ربط الأفكار بكلمات زي In addition وFor instance وAs a result.",
+  "why_ar": "عشان إجابتك تبقى منظمة ومفهومة.",
+  "structure": "فكرة + In addition/For instance/As a result + فكرة",
+  "positive": "I practice every day. As a result, I improve.",
+  "negative": "I do not waste time. Therefore, I improve.",
+  "question": "Can you elaborate?",
+  "common_mistake_ar": "متكتبش كل الجمل من غير ربط. استخدم كلمة ربط بين الأفكار."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "Tell me about your English study, Mahmoud.",
+   "ar": "احكيلي عن مذاكرتك للإنجليزي يا محمود."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I study every day. As a result, I improve.",
+   "ar": "بذاكر كل يوم. نتيجة لكده بتحسن."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Can you elaborate?",
+   "ar": "تقدر تفصّل؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "For instance, I learn ten words and I practice them.",
+   "ar": "مثلا بتعلم عشر كلمات وبتدرب عليهم."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Anything else?",
+   "ar": "حاجة تانية؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "In addition, I talk with my friends in English.",
+   "ar": "بالإضافة لكده، بتكلم مع صحابي بالإنجليزي."
+  }
+ ],
+ "tasks_ar": [
+  "جاوب 3 أسئلة بـ 3 جمل لكل واحد بكلمات ربط",
+  "راجع كلمة من كل يوم من 46 لـ 59",
+  "سجّل إجابة 30 ثانية"
+ ],
+ "quiz": [
+  {
+   "q_ar": "معنى for instance؟",
+   "options": [
+    "مثلا",
+    "في الخلاصة",
+    "وكمان"
+   ],
+   "answer": "مثلا"
+  },
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "As a result, I improved.",
+    "As a result I improve to.",
+    "I result improved."
+   ],
+   "answer": "As a result, I improved."
+  },
+  {
+   "q_ar": "معنى moreover؟",
+   "options": [
+    "وكمان",
+    "علشان كده",
+    "باختصار"
+   ],
+   "answer": "وكمان"
+  },
+  {
+   "q_ar": "معنى briefly؟",
+   "options": [
+    "باختصار",
+    "بالتفصيل",
+    "نتيجة"
+   ],
+   "answer": "باختصار"
+  }
+ ]
+}

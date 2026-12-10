@@ -1,0 +1,155 @@
+{
+ "day": 52,
+ "stage": 7,
+ "title_ar": "مراجعة الأسبوع: أكتر من اللازم too وenough",
+ "goals_ar": [
+  "تراجع أيام 46 لـ 51",
+  "تقول 'أوي' و'كفاية' بشكل صح"
+ ],
+ "vocab": [
+  {
+   "en": "extra",
+   "ar": "زيادة",
+   "example_en": "I need extra time.",
+   "example_ar": "محتاج وقت زيادة."
+  },
+  {
+   "en": "enough",
+   "ar": "كفاية",
+   "example_en": "I have enough time.",
+   "example_ar": "عندي وقت كفاية."
+  },
+  {
+   "en": "not enough",
+   "ar": "مش كفاية",
+   "example_en": "I do not have enough money.",
+   "example_ar": "معنديش فلوس كفاية."
+  },
+  {
+   "en": "too much",
+   "ar": "كتير زيادة",
+   "example_en": "He eats too much.",
+   "example_ar": "هو بياكل كتير زيادة."
+  },
+  {
+   "en": "too many",
+   "ar": "كتير زيادة (معدود)",
+   "example_en": "There are too many people.",
+   "example_ar": "فيه ناس كتير زيادة."
+  },
+  {
+   "en": "expensive",
+   "ar": "غالي",
+   "example_en": "It is too expensive.",
+   "example_ar": "ده غالي أوي."
+  },
+  {
+   "en": "cheap",
+   "ar": "رخيص",
+   "example_en": "This is cheap enough.",
+   "example_ar": "ده رخيص كفاية."
+  },
+  {
+   "en": "tight",
+   "ar": "ضيق",
+   "example_en": "The schedule is tight.",
+   "example_ar": "الجدول ضيق."
+  },
+  {
+   "en": "manage",
+   "ar": "يتصرف",
+   "example_en": "I can manage.",
+   "example_ar": "أقدر أتصرف."
+  },
+  {
+   "en": "balance",
+   "ar": "توازن",
+   "example_en": "I need balance.",
+   "example_ar": "محتاج توازن."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "too قبل الصفة معناها زيادة عن اللازم. enough بعد الصفة معناها كفاية.",
+  "why_ar": "عشان تقول الحاجة كتير أو مش كفاية.",
+  "structure": "too + صفة / صفة + enough",
+  "positive": "It is too expensive.",
+  "negative": "It is not big enough.",
+  "question": "Is it cheap enough?",
+  "common_mistake_ar": "متقولش enough big. الصح big enough."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "Do you have enough time to study?",
+   "ar": "عندك وقت كفاية تذاكر؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "No, I have too much homework.",
+   "ar": "لأ، عندي واجبات كتير زيادة."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "You should rest, Mahmoud.",
+   "ar": "المفروض تريّح يا محمود."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I have to finish first. If I rest, I will be late.",
+   "ar": "لازم أخلص الأول. لو ريحت هتأخر."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Find a balance.",
+   "ar": "دوّر على توازن."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "You are right, I should.",
+   "ar": "معاك حق، المفروض."
+  }
+ ],
+ "tasks_ar": [
+  "اكتب 3 جمل بـ too و3 بـ enough",
+  "راجع جملة من كل يوم من 46 لـ 51",
+  "قول نصيحة لنفسك بـ should"
+ ],
+ "quiz": [
+  {
+   "q_ar": "معنى enough؟",
+   "options": [
+    "كفاية",
+    "زيادة",
+    "قليل"
+   ],
+   "answer": "كفاية"
+  },
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "It is too hot.",
+    "It is enough hot.",
+    "It too is hot."
+   ],
+   "answer": "It is too hot."
+  },
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "big enough",
+    "enough big",
+    "too enough big"
+   ],
+   "answer": "big enough"
+  },
+  {
+   "q_ar": "معنى balance؟",
+   "options": [
+    "توازن",
+    "جدول",
+    "اختيار"
+   ],
+   "answer": "توازن"
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "day": 58,
+ "stage": 7,
+ "title_ar": "بقالي كتير: for وsince",
+ "goals_ar": [
+  "تراجع So do I",
+  "تقول بقالك قد إيه بتعمل حاجة"
+ ],
+ "vocab": [
+  {
+   "en": "for",
+   "ar": "لمدة",
+   "example_en": "I have studied for two hours.",
+   "example_ar": "بذاكر بقالي ساعتين."
+  },
+  {
+   "en": "since",
+   "ar": "من",
+   "example_en": "I have lived here since 2020.",
+   "example_ar": "ساكن هنا من 2020."
+  },
+  {
+   "en": "how long",
+   "ar": "بقالك قد إيه",
+   "example_en": "How long have you studied?",
+   "example_ar": "بقالك قد إيه بتذاكر؟"
+  },
+  {
+   "en": "a long time",
+   "ar": "وقت طويل",
+   "example_en": "I waited for a long time.",
+   "example_ar": "استنيت وقت طويل."
+  },
+  {
+   "en": "all day",
+   "ar": "اليوم كله",
+   "example_en": "I studied all day.",
+   "example_ar": "ذاكرت اليوم كله."
+  },
+  {
+   "en": "lately",
+   "ar": "مؤخرا",
+   "example_en": "I have studied a lot lately.",
+   "example_ar": "ذاكرت كتير مؤخرا."
+  },
+  {
+   "en": "since then",
+   "ar": "من ساعتها",
+   "example_en": "I have played since then.",
+   "example_ar": "بلعب من ساعتها."
+  },
+  {
+   "en": "beginning",
+   "ar": "بداية",
+   "example_en": "I have played since the beginning.",
+   "example_ar": "بلعب من البداية."
+  },
+  {
+   "en": "continue",
+   "ar": "يكمل",
+   "example_en": "I continue to learn.",
+   "example_ar": "بكمل تعلم."
+  },
+  {
+   "en": "progress",
+   "ar": "تقدم",
+   "example_en": "I make progress.",
+   "example_ar": "بحقق تقدم."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "have/has + تصريف تالت + for (مدة) أو since (نقطة بداية).",
+  "why_ar": "عشان تقول بقالك قد إيه بتعمل حاجة.",
+  "structure": "have/has + تصريف تالت + for/since",
+  "positive": "I have studied English for one month.",
+  "negative": "I have not played chess since Monday.",
+  "question": "How long have you studied English?",
+  "common_mistake_ar": "for مع المدة (two hours)، since مع نقطة البداية (Monday)."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "How long have you studied English?",
+   "ar": "بقالك قد إيه بتذاكر إنجليزي؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I have studied English for one month.",
+   "ar": "بقالي شهر."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "How long have you played chess?",
+   "ar": "بقالك قد إيه بتلعب شطرنج؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I have played chess since I was ten.",
+   "ar": "بلعب من وأنا عندي عشر سنين."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Wow, that is a long time.",
+   "ar": "واو، ده وقت طويل."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Yes, and I want to make progress.",
+   "ar": "أيوه، وعاوز أحقق تقدم."
+  }
+ ],
+ "tasks_ar": [
+  "اكتب 4 جمل بـ for و4 بـ since",
+  "اسأل How long have you ...?",
+  "راجع Have you ever من يوم 26"
+ ],
+ "quiz": [
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "for two hours",
+    "since two hours",
+    "for Monday"
+   ],
+   "answer": "for two hours"
+  },
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "since Monday",
+    "for Monday",
+    "since two hours"
+   ],
+   "answer": "since Monday"
+  },
+  {
+   "q_ar": "معنى how long؟",
+   "options": [
+    "بقالك قد إيه",
+    "كل قد إيه",
+    "إمتى"
+   ],
+   "answer": "بقالك قد إيه"
+  },
+  {
+   "q_ar": "معنى progress؟",
+   "options": [
+    "تقدم",
+    "بداية",
+    "مدة"
+   ],
+   "answer": "تقدم"
+  }
+ ]
+}

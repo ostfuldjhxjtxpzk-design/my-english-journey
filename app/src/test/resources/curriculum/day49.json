@@ -1,0 +1,155 @@
+{
+ "day": 49,
+ "stage": 7,
+ "title_ar": "لسه وخلاص: just وalready وyet",
+ "goals_ar": [
+  "تراجع الماضي المستمر",
+  "تقول إيه اللي خلص دلوقتي"
+ ],
+ "vocab": [
+  {
+   "en": "just",
+   "ar": "لسه",
+   "example_en": "I have just finished.",
+   "example_ar": "لسه خلصت."
+  },
+  {
+   "en": "already",
+   "ar": "خلاص",
+   "example_en": "I have already eaten.",
+   "example_ar": "أنا أكلت خلاص."
+  },
+  {
+   "en": "yet",
+   "ar": "لسه (في السؤال والنفي)",
+   "example_en": "I haven't finished yet.",
+   "example_ar": "لسه ماخلصتش."
+  },
+  {
+   "en": "finished",
+   "ar": "خلص",
+   "example_en": "I have finished my homework.",
+   "example_ar": "خلصت الواجب."
+  },
+  {
+   "en": "started",
+   "ar": "بدأ",
+   "example_en": "I have just started.",
+   "example_ar": "لسه بادي."
+  },
+  {
+   "en": "arrived",
+   "ar": "وصل",
+   "example_en": "He has arrived.",
+   "example_ar": "هو وصل."
+  },
+  {
+   "en": "recently",
+   "ar": "مؤخرا",
+   "example_en": "I have recently learned it.",
+   "example_ar": "اتعلمتها مؤخرا."
+  },
+  {
+   "en": "so far",
+   "ar": "لحد دلوقتي",
+   "example_en": "So far, it is easy.",
+   "example_ar": "لحد دلوقتي سهل."
+  },
+  {
+   "en": "done",
+   "ar": "خلاص (منتهي)",
+   "example_en": "I am done.",
+   "example_ar": "أنا خلصت."
+  },
+  {
+   "en": "check",
+   "ar": "يتأكد",
+   "example_en": "Let me check.",
+   "example_ar": "خليني أتأكد."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "have/has + تصريف تالت مع just وalready وyet للحاجات اللي خلصت دلوقتي.",
+  "why_ar": "عشان تحكي اللي خلص من قريب.",
+  "structure": "have/has + just/already/yet + تصريف تالت",
+  "positive": "I have just finished.",
+  "negative": "I haven't finished yet.",
+  "question": "Have you finished yet?",
+  "common_mistake_ar": "already في الإثبات وyet في النفي والسؤال."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "Have you finished your homework yet?",
+   "ar": "خلصت الواجب لسه؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Not yet. I have just started.",
+   "ar": "لسه. أنا لسه بادي."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Have you eaten?",
+   "ar": "أكلت؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Yes, I have already eaten koshary.",
+   "ar": "أيوه، أكلت كشري خلاص."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Great. Let's study.",
+   "ar": "حلو. تعالى نذاكر."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "So far, English is easy.",
+   "ar": "لحد دلوقتي الإنجليزي سهل."
+  }
+ ],
+ "tasks_ar": [
+  "اكتب 3 جمل بـ already و3 بـ yet",
+  "اسأل Have you ... yet?",
+  "راجع Have you ever من يوم 26"
+ ],
+ "quiz": [
+  {
+   "q_ar": "معنى already؟",
+   "options": [
+    "خلاص",
+    "لسه",
+    "مؤخرا"
+   ],
+   "answer": "خلاص"
+  },
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "I haven't finished yet.",
+    "I haven't finished already.",
+    "I not finished yet."
+   ],
+   "answer": "I haven't finished yet."
+  },
+  {
+   "q_ar": "معنى so far؟",
+   "options": [
+    "لحد دلوقتي",
+    "مؤخرا",
+    "فجأة"
+   ],
+   "answer": "لحد دلوقتي"
+  },
+  {
+   "q_ar": "إزاي تسأل 'خلصت لسه؟'",
+   "options": [
+    "Have you finished yet?",
+    "Did you finished yet?",
+    "You have finished yet?"
+   ],
+   "answer": "Have you finished yet?"
+  }
+ ]
+}

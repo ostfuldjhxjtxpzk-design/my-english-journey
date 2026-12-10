@@ -1,0 +1,163 @@
+{
+ "60": {
+  "text": "I study English every day. As a result, I improve. For instance, I learn ten words and practice them. In addition, I talk with my friends in English.",
+  "questions": [
+   {
+    "q_en": "Why does he improve?",
+    "options": [
+     "He practices every day",
+     "He sleeps late",
+     "He plays FIFA"
+    ],
+    "answer": "He practices every day"
+   },
+   {
+    "q_en": "What does he do with ten words?",
+    "options": [
+     "Practices them",
+     "Loses them",
+     "Sells them"
+    ],
+    "answer": "Practices them"
+   }
+  ]
+ },
+ "61": {
+  "text": "Bread is made every day. Phones are sold in the phone shops. English is spoken in some shops. This is local food.",
+  "questions": [
+   {
+    "q_en": "Where are phones sold?",
+    "options": [
+     "In phone shops",
+     "In the park",
+     "At school"
+    ],
+    "answer": "In phone shops"
+   },
+   {
+    "q_en": "What is made every day?",
+    "options": [
+     "Bread",
+     "Phones",
+     "Tea"
+    ],
+    "answer": "Bread"
+   }
+  ]
+ },
+ "62": {
+  "text": "If I won the lottery, I would buy a house. I would not live abroad. I would stay in Egypt. My dream job is to make history videos.",
+  "questions": [
+   {
+    "q_en": "What would he buy?",
+    "options": [
+     "A house",
+     "A car",
+     "A phone"
+    ],
+    "answer": "A house"
+   },
+   {
+    "q_en": "Where would he stay?",
+    "options": [
+     "In Egypt",
+     "Abroad",
+     "In a hotel"
+    ],
+    "answer": "In Egypt"
+   }
+  ]
+ },
+ "63": {
+  "text": "Omar did not answer his phone. He might be busy. His shop is closed, so he can't be at the shop. The lights are on at home, so he must be at home.",
+  "questions": [
+   {
+    "q_en": "Where must Omar be?",
+    "options": [
+     "At home",
+     "At the shop",
+     "At school"
+    ],
+    "answer": "At home"
+   },
+   {
+    "q_en": "Is his shop open?",
+    "options": [
+     "No, it is closed",
+     "Yes, it is open",
+     "It is full"
+    ],
+    "answer": "No, it is closed"
+   }
+  ]
+ },
+ "64": {
+  "text": "When I do not know a word, I look it up in the dictionary. I work out three times a week. I hang out with my friends. We get along very well.",
+  "questions": [
+   {
+    "q_en": "What does he do with a new word?",
+    "options": [
+     "Looks it up",
+     "Forgets it",
+     "Sells it"
+    ],
+    "answer": "Looks it up"
+   },
+   {
+    "q_en": "How often does he work out?",
+    "options": [
+     "Three times a week",
+     "Every day",
+     "Never"
+    ],
+    "answer": "Three times a week"
+   }
+  ]
+ },
+ "65": {
+  "text": "My friend said, let's play FIFA tonight. I said, I see your point, but I'd rather study. To be honest, I have an exam tomorrow. We find a compromise. We play after the exam.",
+  "questions": [
+   {
+    "q_en": "Why does he prefer to study?",
+    "options": [
+     "He has an exam",
+     "He is sleepy",
+     "He is sick"
+    ],
+    "answer": "He has an exam"
+   },
+   {
+    "q_en": "When will they play?",
+    "options": [
+     "After the exam",
+     "Tonight",
+     "Never"
+    ],
+    "answer": "After the exam"
+   }
+  ]
+ },
+ "66": {
+  "text": "I was late yesterday. I missed the bus. I had slept late, so I was late. I realized I had forgotten my phone at home.",
+  "questions": [
+   {
+    "q_en": "Why was he late?",
+    "options": [
+     "He missed the bus",
+     "He was sick",
+     "He was at school"
+    ],
+    "answer": "He missed the bus"
+   },
+   {
+    "q_en": "What had he forgotten?",
+    "options": [
+     "His phone",
+     "His bag",
+     "His key"
+    ],
+    "answer": "His phone"
+   }
+  ]
+ }
+}

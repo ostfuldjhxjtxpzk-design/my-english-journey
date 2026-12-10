@@ -1,0 +1,155 @@
+{
+ "day": 27,
+ "stage": 4,
+ "title_ar": "كل قد إيه؟ always وusually وsometimes",
+ "goals_ar": [
+  "تراجع Have you ever",
+  "تقول بتعمل الحاجة كل قد إيه"
+ ],
+ "vocab": [
+  {
+   "en": "always",
+   "ar": "دايما",
+   "example_en": "I always study at night.",
+   "example_ar": "بذاكر دايما بالليل."
+  },
+  {
+   "en": "usually",
+   "ar": "في العادة",
+   "example_en": "I usually play chess.",
+   "example_ar": "في العادة بلعب شطرنج."
+  },
+  {
+   "en": "often",
+   "ar": "كتير",
+   "example_en": "I often watch football.",
+   "example_ar": "بتفرج على الكورة كتير."
+  },
+  {
+   "en": "sometimes",
+   "ar": "ساعات",
+   "example_en": "Sometimes I play FIFA.",
+   "example_ar": "ساعات بلعب فيفا."
+  },
+  {
+   "en": "rarely",
+   "ar": "نادرا",
+   "example_en": "I rarely eat chicken.",
+   "example_ar": "نادرا باكل فراخ."
+  },
+  {
+   "en": "twice a week",
+   "ar": "مرتين في الأسبوع",
+   "example_en": "I play twice a week.",
+   "example_ar": "بلعب مرتين في الأسبوع."
+  },
+  {
+   "en": "once a week",
+   "ar": "مرة في الأسبوع",
+   "example_en": "I play once a week.",
+   "example_ar": "بلعب مرة في الأسبوع."
+  },
+  {
+   "en": "every morning",
+   "ar": "كل صباح",
+   "example_en": "I study every morning.",
+   "example_ar": "بذاكر كل صباح."
+  },
+  {
+   "en": "weekend",
+   "ar": "الويك إند",
+   "example_en": "I play at the weekend.",
+   "example_ar": "بلعب في الويك إند."
+  },
+  {
+   "en": "how often",
+   "ar": "كل قد إيه",
+   "example_en": "How often do you play?",
+   "example_ar": "بتلعب كل قد إيه؟"
+  }
+ ],
+ "grammar": {
+  "rule_ar": "always وusually وsometimes وnever بنحطهم قبل الفعل وبعد am/is/are.",
+  "why_ar": "عشان تقول عاداتك وإنت بتتكلم.",
+  "structure": "فاعل + always/usually/sometimes/never + فعل",
+  "positive": "I always study at night.",
+  "negative": "I never sleep late.",
+  "question": "How often do you play chess?",
+  "common_mistake_ar": "متقولش I play always. الصح I always play."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "How often do you play chess, Mahmoud?",
+   "ar": "بتلعب شطرنج كل قد إيه؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I usually play every day.",
+   "ar": "في العادة كل يوم."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Do you always win?",
+   "ar": "دايما بتكسب؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "No, sometimes I lose.",
+   "ar": "لأ، ساعات بخسر."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Do you play FIFA too?",
+   "ar": "وبتلعب فيفا كمان؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Yes, I play FIFA at the weekend.",
+   "ar": "أيوه، بلعب فيفا في الويك إند."
+  }
+ ],
+ "tasks_ar": [
+  "اكتب 5 جمل عن عاداتك بـ always وusually وsometimes وnever",
+  "اسأل How often do you ...?",
+  "راجع Have you ever"
+ ],
+ "quiz": [
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "I always study.",
+    "I study always.",
+    "Always I am study."
+   ],
+   "answer": "I always study."
+  },
+  {
+   "q_ar": "معنى sometimes؟",
+   "options": [
+    "ساعات",
+    "دايما",
+    "أبدا"
+   ],
+   "answer": "ساعات"
+  },
+  {
+   "q_ar": "إزاي تسأل 'كل قد إيه؟'",
+   "options": [
+    "How often?",
+    "How much?",
+    "How many?"
+   ],
+   "answer": "How often?"
+  },
+  {
+   "q_ar": "معنى never؟",
+   "options": [
+    "أبدا",
+    "دايما",
+    "كتير"
+   ],
+   "answer": "أبدا"
+  }
+ ]
+}

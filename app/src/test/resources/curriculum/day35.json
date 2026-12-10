@@ -1,0 +1,155 @@
+{
+ "day": 35,
+ "stage": 5,
+ "title_ar": "مراجعة المرحلة الخامسة: موقف كامل",
+ "goals_ar": [
+  "تراجع أيام 29 لـ 34",
+  "تتصرف في يوم كامل بالإنجليزي"
+ ],
+ "vocab": [
+  {
+   "en": "first",
+   "ar": "أول",
+   "example_en": "First, I wake up.",
+   "example_ar": "أولا، بصحى."
+  },
+  {
+   "en": "then",
+   "ar": "بعدين",
+   "example_en": "Then I go to the shop.",
+   "example_ar": "بعدين بروح المحل."
+  },
+  {
+   "en": "after that",
+   "ar": "بعد كده",
+   "example_en": "After that I eat.",
+   "example_ar": "بعد كده باكل."
+  },
+  {
+   "en": "finally",
+   "ar": "في الآخر",
+   "example_en": "Finally, I sleep.",
+   "example_ar": "في الآخر بنام."
+  },
+  {
+   "en": "problem",
+   "ar": "مشكلة",
+   "example_en": "I have a problem.",
+   "example_ar": "عندي مشكلة."
+  },
+  {
+   "en": "solve",
+   "ar": "يحل",
+   "example_en": "Can you help me solve it?",
+   "example_ar": "تقدر تساعدني أحلها؟"
+  },
+  {
+   "en": "help",
+   "ar": "يساعد",
+   "example_en": "Can you help me?",
+   "example_ar": "تقدر تساعدني؟"
+  },
+  {
+   "en": "ready",
+   "ar": "جاهز",
+   "example_en": "Are you ready?",
+   "example_ar": "جاهز؟"
+  },
+  {
+   "en": "understand",
+   "ar": "يفهم",
+   "example_en": "I understand now.",
+   "example_ar": "فهمت دلوقتي."
+  },
+  {
+   "en": "thanks a lot",
+   "ar": "شكرا كتير",
+   "example_en": "Thanks a lot.",
+   "example_ar": "شكرا كتير."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "First وThen وAfter that وFinally بيرتبوا الكلام.",
+  "why_ar": "عشان تحكي موقف كامل بترتيب.",
+  "structure": "First, ... Then, ... Finally, ...",
+  "positive": "First, I went to the shop.",
+  "negative": "Then I did not buy anything.",
+  "question": "What did you do first?",
+  "common_mistake_ar": "متخلطش الترتيب. ابدأ بـ First وخلّص بـ Finally."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "Tell me about your day, Mahmoud.",
+   "ar": "قولي عن يومك يا محمود."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "First, I went to the phone shop.",
+   "ar": "أولا، رحت محل الموبايلات."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Then?",
+   "ar": "وبعدين؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Then I took the microbus and I ate koshary.",
+   "ar": "بعدين ركبت الميكروباص وأكلت كشري."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "And finally?",
+   "ar": "وفي الآخر؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Finally, I studied English at home.",
+   "ar": "في الآخر ذاكرت إنجليزي في البيت."
+  }
+ ],
+ "tasks_ar": [
+  "احكي يومك النهارده بـ First وThen وFinally",
+  "اتدرب على موقف في مطعم وموقف في محل",
+  "راجع كلمة من كل يوم من 29 لـ 34"
+ ],
+ "quiz": [
+  {
+   "q_ar": "معنى finally؟",
+   "options": [
+    "في الآخر",
+    "أولا",
+    "بعدين"
+   ],
+   "answer": "في الآخر"
+  },
+  {
+   "q_ar": "اختار الترتيب الصح:",
+   "options": [
+    "First, then, finally",
+    "Finally, first, then",
+    "Then, finally, first"
+   ],
+   "answer": "First, then, finally"
+  },
+  {
+   "q_ar": "معنى solve؟",
+   "options": [
+    "يحل",
+    "يساعد",
+    "يفهم"
+   ],
+   "answer": "يحل"
+  },
+  {
+   "q_ar": "معنى thanks a lot؟",
+   "options": [
+    "شكرا كتير",
+    "لو سمحت",
+    "مع السلامة"
+   ],
+   "answer": "شكرا كتير"
+  }
+ ]
+}

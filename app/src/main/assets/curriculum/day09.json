@@ -1,0 +1,155 @@
+{
+ "day": 9,
+ "stage": 2,
+ "title_ar": "هو وهي: بتوصف صاحبك",
+ "goals_ar": [
+  "تراجع can",
+  "توصف حد بـ He is وShe is"
+ ],
+ "vocab": [
+  {
+   "en": "he",
+   "ar": "هو",
+   "example_en": "He is my friend.",
+   "example_ar": "هو صاحبي."
+  },
+  {
+   "en": "she",
+   "ar": "هي",
+   "example_en": "She is my sister.",
+   "example_ar": "هي أختي."
+  },
+  {
+   "en": "tall",
+   "ar": "طويل",
+   "example_en": "He is tall.",
+   "example_ar": "هو طويل."
+  },
+  {
+   "en": "short",
+   "ar": "قصير",
+   "example_en": "My brother is short.",
+   "example_ar": "أخويا قصير."
+  },
+  {
+   "en": "funny",
+   "ar": "بيضحّك",
+   "example_en": "He is very funny.",
+   "example_ar": "هو بيضحّك أوي."
+  },
+  {
+   "en": "kind",
+   "ar": "طيب",
+   "example_en": "She is kind.",
+   "example_ar": "هي طيبة."
+  },
+  {
+   "en": "strong",
+   "ar": "قوي",
+   "example_en": "He is strong.",
+   "example_ar": "هو قوي."
+  },
+  {
+   "en": "young",
+   "ar": "صغير في السن",
+   "example_en": "My sister is young.",
+   "example_ar": "أختي صغيرة."
+  },
+  {
+   "en": "old",
+   "ar": "كبير في السن",
+   "example_en": "My father is old.",
+   "example_ar": "أبويا كبير في السن."
+  },
+  {
+   "en": "student",
+   "ar": "طالب",
+   "example_en": "He is a student.",
+   "example_ar": "هو طالب."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "للمذكر بنقول He is وللمؤنث She is.",
+  "why_ar": "عشان توصف حد غيرك.",
+  "structure": "He/She is + صفة",
+  "positive": "He is tall.",
+  "negative": "She is not tall.",
+  "question": "Is he your friend?",
+  "common_mistake_ar": "متقولش He am أو She are. مع he وshe بنقول is."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "Mahmoud, who is he?",
+   "ar": "يا محمود، ده مين؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "He is my friend Omar.",
+   "ar": "ده صاحبي عمر."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Is he tall?",
+   "ar": "هو طويل؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Yes, he is tall and very funny.",
+   "ar": "أيوه، طويل وبيضحّك أوي."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "And she?",
+   "ar": "وهي؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "She is my sister. She is kind.",
+   "ar": "دي أختي. هي طيبة."
+  }
+ ],
+ "tasks_ar": [
+  "وصف 3 من صحابك أو عيلتك بـ He is أو She is",
+  "اسأل Is he tall? عن حد تعرفه",
+  "قول 3 جمل بـ I can من اليوم الماضي"
+ ],
+ "quiz": [
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "She is kind.",
+    "She are kind.",
+    "She am kind."
+   ],
+   "answer": "She is kind."
+  },
+  {
+   "q_ar": "معنى funny؟",
+   "options": [
+    "بيضحّك",
+    "طويل",
+    "قوي"
+   ],
+   "answer": "بيضحّك"
+  },
+  {
+   "q_ar": "إزاي تسأل 'هو صاحبك؟'",
+   "options": [
+    "Is he your friend?",
+    "He is your friend?",
+    "Are he friend?"
+   ],
+   "answer": "Is he your friend?"
+  },
+  {
+   "q_ar": "نفي He is tall؟",
+   "options": [
+    "He is not tall.",
+    "He not is tall.",
+    "He no tall."
+   ],
+   "answer": "He is not tall."
+  }
+ ]
+}

@@ -1,0 +1,367 @@
+{
+ "batch": 14,
+ "batch_size": 40,
+ "cumulative_count": 2068,
+ "words": [
+  {
+   "en": "recently",
+   "ar": "مؤخراً / من قريب",
+   "pos": "adverb",
+   "category": "وقت",
+   "level": 2,
+   "example_en": "We moved to this street recently.",
+   "example_ar": "إحنا نقلنا للشارع ده من قريب."
+  },
+  {
+   "en": "vote",
+   "ar": "يصوّت (وكاسم: صوت في تصويت)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "We can vote on the movie.",
+   "example_ar": "ممكن نصوّت على الفيلم."
+  },
+  {
+   "en": "likely",
+   "ar": "محتمل / غالباً",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "It is likely to rain soon.",
+   "example_ar": "محتمل الدنيا تمطر قريب."
+  },
+  {
+   "en": "finally",
+   "ar": "أخيراً",
+   "pos": "adverb",
+   "category": "وقت",
+   "level": 2,
+   "example_en": "The long bus ride finally ended.",
+   "example_ar": "مشوار الأتوبيس الطويل خلص أخيراً."
+  },
+  {
+   "en": "former",
+   "ar": "سابق / قديم",
+   "pos": "adjective",
+   "category": "صفات",
+   "level": 2,
+   "example_en": "He is a former team player.",
+   "example_ar": "هو لاعب سابق في الفريق."
+  },
+  {
+   "en": "particularly",
+   "ar": "خصوصاً / بالذات",
+   "pos": "adverb",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "I particularly like sweet mango juice.",
+   "example_ar": "بحب عصير المانجا المسكر بالذات."
+  },
+  {
+   "en": "leader",
+   "ar": "قائد / رئيس (فريق)",
+   "pos": "noun",
+   "category": "ناس",
+   "level": 2,
+   "example_en": "She is our new team leader.",
+   "example_ar": "هي قائدة الفريق الجديدة بتاعتنا."
+  },
+  {
+   "en": "manage",
+   "ar": "يدير (شغل) / يقدر يتصرف",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "She will manage the small shop.",
+   "example_ar": "هي هتدير المحل الصغير."
+  },
+  {
+   "en": "reach",
+   "ar": "يوصل لـ (مكان) / يطول (حاجة)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "We will reach home very soon.",
+   "example_ar": "هنوصل البيت قريب أوي."
+  },
+  {
+   "en": "moment",
+   "ar": "لحظة",
+   "pos": "noun",
+   "category": "وقت",
+   "level": 2,
+   "example_en": "Wait just a moment, please.",
+   "example_ar": "استنى لحظة واحدة، لو سمحت."
+  },
+  {
+   "en": "attack",
+   "ar": "يهجم على (وكاسم: هجوم)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Cats often attack small moving toys.",
+   "example_ar": "القطط دايماً بتهجم على اللعب اللي بتتحرك."
+  },
+  {
+   "en": "produce",
+   "ar": "ينتج",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "These trees produce sweet apples.",
+   "example_ar": "الشجر ده بينتج تفاح مسكر."
+  },
+  {
+   "en": "expect",
+   "ar": "يتوقع / يستنى",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "I expect rain later today.",
+   "example_ar": "متوقع الدنيا تمطر النهارده بعد شوية."
+  },
+  {
+   "en": "measure",
+   "ar": "يقيس (وكاسم: مقياس)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Let us measure the kitchen table.",
+   "example_ar": "يلا نقيس ترابيزة المطبخ."
+  },
+  {
+   "en": "bear",
+   "ar": "يتحمل (وكاسم: دب)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "I cannot bear the hot weather.",
+   "example_ar": "مش قادر أستحمل الجو الحر ده."
+  },
+  {
+   "en": "fight",
+   "ar": "يتخانق / يحارب (وكاسم: خناقة)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "The two cats often fight outside.",
+   "example_ar": "القطتين دول دايماً بيتخانقوا بره."
+  },
+  {
+   "en": "remain",
+   "ar": "يفضل / يتبقى",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Please remain in your seat.",
+   "example_ar": "لو سمحت افضل في مكانك."
+  },
+  {
+   "en": "toward",
+   "ar": "ناحية / في اتجاه",
+   "pos": "preposition",
+   "category": "حروف جر",
+   "level": 2,
+   "example_en": "Walk toward the big blue door.",
+   "example_ar": "امشي ناحية الباب الأزرق الكبير."
+  },
+  {
+   "en": "contain",
+   "ar": "يحتوي على / فيه",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "These boxes contain old family photos.",
+   "example_ar": "الصناديق دي فيها صور عيلة قديمة."
+  },
+  {
+   "en": "happen",
+   "ar": "يحصل",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Good things happen every day.",
+   "example_ar": "حاجات حلوة بتحصل كل يوم."
+  },
+  {
+   "en": "spend",
+   "ar": "يصرف (فلوس) / يقضي (وقت)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "I spend time with my family.",
+   "example_ar": "بقضي وقت مع عيلتي."
+  },
+  {
+   "en": "represent",
+   "ar": "يمثّل",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Red stars represent the five teams.",
+   "example_ar": "النجوم الحمرا بتمثّل الخمس فرق."
+  },
+  {
+   "en": "exist",
+   "ar": "يكون موجود / يعيش",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Does that old shop still exist?",
+   "example_ar": "المحل القديم ده لسه موجود؟"
+  },
+  {
+   "en": "kill",
+   "ar": "يقتل / يموّت",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Too much water can kill plants.",
+   "example_ar": "المية الكتير ممكن تموّت الزرع."
+  },
+  {
+   "en": "describe",
+   "ar": "يوصف",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Can you describe your new bag?",
+   "example_ar": "ممكن توصف شنطتك الجديدة؟"
+  },
+  {
+   "en": "concern",
+   "ar": "يهم / يخص (وكاسم: قلق)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "This problem does not concern me.",
+   "example_ar": "المشكلة دي ما تهمنيش."
+  },
+  {
+   "en": "affect",
+   "ar": "يأثر على",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Cold weather can affect my sleep.",
+   "example_ar": "الجو البرد ممكن يأثر على نومي."
+  },
+  {
+   "en": "kid",
+   "ar": "طفل / عيّل (وكفعل: يهزر)",
+   "pos": "noun",
+   "category": "ناس",
+   "level": 2,
+   "example_en": "The little kid likes ice cream.",
+   "example_ar": "الطفل الصغير بيحب الآيس كريم."
+  },
+  {
+   "en": "raise",
+   "ar": "يرفع (حاجة) / يربي (أولاد)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Please raise your hand to speak.",
+   "example_ar": "لو سمحت ارفع إيدك عشان تتكلم."
+  },
+  {
+   "en": "decide",
+   "ar": "يقرر",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Please decide what you want.",
+   "example_ar": "لو سمحت قرر إنت عايز إيه."
+  },
+  {
+   "en": "teach",
+   "ar": "يعلم / يدرّس",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Can you teach me to swim?",
+   "example_ar": "ممكن تعلمني أعوم؟"
+  },
+  {
+   "en": "regard",
+   "ar": "يعتبر (وكاسم: احترام)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "I regard him as a friend.",
+   "example_ar": "أنا بعتبره صاحبي."
+  },
+  {
+   "en": "mention",
+   "ar": "يذكر / يجيب سيرة",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Did she mention her new job?",
+   "example_ar": "هي جابت سيرة شغلها الجديد؟"
+  },
+  {
+   "en": "realize",
+   "ar": "يدرك / ياخد باله",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "I did not realize the time.",
+   "example_ar": "ما خدتش بالي من الوقت."
+  },
+  {
+   "en": "lie",
+   "ar": "يكدب (أو يتمدد / ينام)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Do not lie to your mom.",
+   "example_ar": "ما تكدبش على مامتك."
+  },
+  {
+   "en": "suppose",
+   "ar": "يفترض / يفتكر",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "I suppose we can go now.",
+   "example_ar": "أفتكر نقدر نمشي دلوقتي."
+  },
+  {
+   "en": "involve",
+   "ar": "يشمل / يتضمن",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "The job will involve some travel.",
+   "example_ar": "الشغل ده هيبقى فيه شوية سفر."
+  },
+  {
+   "en": "relate",
+   "ar": "يتعلق بـ / يتفهم",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "These two stories relate to music.",
+   "example_ar": "الحكايتين دول ليهم علاقة بالمزيكا."
+  },
+  {
+   "en": "accord",
+   "ar": "اتفاق / توافق",
+   "pos": "noun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "The two teams are in accord.",
+   "example_ar": "الفريقين متفقين مع بعض."
+  },
+  {
+   "en": "pause",
+   "ar": "يوقف شوية (وكاسم: وقفة قصيرة)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Please pause the movie for me.",
+   "example_ar": "لو سمحت وقّف الفيلم شوية عشاني."
+  }
+ ]
+}

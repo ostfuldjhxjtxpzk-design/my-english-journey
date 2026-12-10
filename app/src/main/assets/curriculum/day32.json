@@ -1,0 +1,155 @@
+{
+ "day": 32,
+ "stage": 5,
+ "title_ar": "في الميكروباص",
+ "goals_ar": [
+  "تراجع الاتجاهات",
+  "تتعامل مع الأجرة والمواصلات"
+ ],
+ "vocab": [
+  {
+   "en": "fare",
+   "ar": "أجرة",
+   "example_en": "How much is the fare?",
+   "example_ar": "الأجرة كام؟"
+  },
+  {
+   "en": "driver",
+   "ar": "سواق",
+   "example_en": "Excuse me, driver.",
+   "example_ar": "لو سمحت يا سواق."
+  },
+  {
+   "en": "stop",
+   "ar": "يوقف",
+   "example_en": "Please stop here.",
+   "example_ar": "وقف هنا لو سمحت."
+  },
+  {
+   "en": "seat",
+   "ar": "كرسي",
+   "example_en": "Is this seat free?",
+   "example_ar": "الكرسي ده فاضي؟"
+  },
+  {
+   "en": "full",
+   "ar": "مليان",
+   "example_en": "The microbus is full.",
+   "example_ar": "الميكروباص مليان."
+  },
+  {
+   "en": "change",
+   "ar": "الباقي",
+   "example_en": "Do you have change?",
+   "example_ar": "معاك فكة؟"
+  },
+  {
+   "en": "pay",
+   "ar": "يدفع",
+   "example_en": "I want to pay.",
+   "example_ar": "عاوز أدفع."
+  },
+  {
+   "en": "get off",
+   "ar": "ينزل",
+   "example_en": "I want to get off here.",
+   "example_ar": "عاوز أنزل هنا."
+  },
+  {
+   "en": "get on",
+   "ar": "يركب",
+   "example_en": "Where can I get on?",
+   "example_ar": "أركب منين؟"
+  },
+  {
+   "en": "next stop",
+   "ar": "الموقف الجاي",
+   "example_en": "The next stop is mine.",
+   "example_ar": "الموقف الجاي بتاعي."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "I want to + فعل لما تطلب حاجة من السواق.",
+  "why_ar": "عشان تتصرف في الميكروباص بسهولة.",
+  "structure": "I want to + فعل",
+  "positive": "I want to get off here.",
+  "negative": "I do not want to pay now.",
+  "question": "Where can I get on?",
+  "common_mistake_ar": "متقولش I want get off. لازم to."
+ },
+ "dialogue": [
+  {
+   "speaker": "Mahmoud",
+   "en": "Excuse me, how much is the fare?",
+   "ar": "لو سمحت، الأجرة كام؟"
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Ten pounds.",
+   "ar": "عشرة جنيه."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Do you have change? I have only twenty.",
+   "ar": "معاك فكة؟ معايا عشرين بس."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Yes, here you are.",
+   "ar": "أيوه، اتفضل."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I want to get off at the next stop.",
+   "ar": "عاوز أنزل في الموقف الجاي."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Okay.",
+   "ar": "تمام."
+  }
+ ],
+ "tasks_ar": [
+  "اتدرب على I want to get off here وPlease stop here",
+  "اسأل How much is the fare?",
+  "راجع want to"
+ ],
+ "quiz": [
+  {
+   "q_ar": "معنى fare؟",
+   "options": [
+    "أجرة",
+    "فكة",
+    "سواق"
+   ],
+   "answer": "أجرة"
+  },
+  {
+   "q_ar": "معنى get off؟",
+   "options": [
+    "ينزل",
+    "يركب",
+    "يدفع"
+   ],
+   "answer": "ينزل"
+  },
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "I want to get off here.",
+    "I want get off here.",
+    "I wants to get off here."
+   ],
+   "answer": "I want to get off here."
+  },
+  {
+   "q_ar": "معنى change (فلوس)؟",
+   "options": [
+    "الباقي/فكة",
+    "أجرة",
+    "مليان"
+   ],
+   "answer": "الباقي/فكة"
+  }
+ ]
+}

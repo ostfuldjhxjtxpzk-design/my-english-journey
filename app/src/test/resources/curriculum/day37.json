@@ -1,0 +1,155 @@
+{
+ "day": 37,
+ "stage": 6,
+ "title_ar": "تحدي 2: احكي عن عيلتك",
+ "goals_ar": [
+  "تراجع تعريف النفس",
+  "تتكلم عن 4 أفراد من عيلتك"
+ ],
+ "vocab": [
+  {
+   "en": "family",
+   "ar": "عيلة",
+   "example_en": "I love my family.",
+   "example_ar": "بحب عيلتي."
+  },
+  {
+   "en": "parents",
+   "ar": "الوالدين",
+   "example_en": "My parents are kind.",
+   "example_ar": "والديا طيبين."
+  },
+  {
+   "en": "grandmother",
+   "ar": "جدة",
+   "example_en": "My grandmother lives near.",
+   "example_ar": "جدتي ساكنة قريب."
+  },
+  {
+   "en": "uncle",
+   "ar": "عم أو خال",
+   "example_en": "My uncle works in Cairo.",
+   "example_ar": "عمي بيشتغل في القاهرة."
+  },
+  {
+   "en": "cousin",
+   "ar": "ابن عم أو خال",
+   "example_en": "My cousin plays football.",
+   "example_ar": "ابن عمي بيلعب كورة."
+  },
+  {
+   "en": "older",
+   "ar": "أكبر",
+   "example_en": "My brother is older than me.",
+   "example_ar": "أخويا أكبر مني."
+  },
+  {
+   "en": "younger",
+   "ar": "أصغر",
+   "example_en": "My sister is younger.",
+   "example_ar": "أختي أصغر."
+  },
+  {
+   "en": "married",
+   "ar": "متجوز",
+   "example_en": "My brother is married.",
+   "example_ar": "أخويا متجوز."
+  },
+  {
+   "en": "sibling",
+   "ar": "أخ أو أخت",
+   "example_en": "I have one sibling.",
+   "example_ar": "عندي أخ أو أخت واحد."
+  },
+  {
+   "en": "proud",
+   "ar": "فخور",
+   "example_en": "I am proud of my family.",
+   "example_ar": "أنا فخور بعيلتي."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "My + فرد + is + صفة / has + حاجة. بنستخدم s مع he وshe.",
+  "why_ar": "عشان تحكي عن ناس تعرفهم.",
+  "structure": "My + فرد + is/has/likes",
+  "positive": "My brother likes football.",
+  "negative": "My sister does not like chess.",
+  "question": "Does your brother play FIFA?",
+  "common_mistake_ar": "متنساش s: My brother likes، مش My brother like."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "Challenge: tell me about your family.",
+   "ar": "تحدي: احكيلي عن عيلتك."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "I have a mother, a father, and a brother.",
+   "ar": "عندي أم وأب وأخ."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "My brother is older than me. He works in Cairo.",
+   "ar": "أخويا أكبر مني. بيشتغل في القاهرة."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "My mother cooks delicious rice.",
+   "ar": "أمي بتطبخ رز حلو أوي."
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "We eat together on Friday.",
+   "ar": "بناكل مع بعض يوم الجمعة."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Nice family!",
+   "ar": "عيلة حلوة!"
+  }
+ ],
+ "tasks_ar": [
+  "اتكلم عن 4 أفراد من عيلتك بـ He/She + فعل + s",
+  "اسأل Does your brother play FIFA?",
+  "راجع الأيام 9 و10"
+ ],
+ "quiz": [
+  {
+   "q_ar": "معنى older؟",
+   "options": [
+    "أكبر",
+    "أصغر",
+    "أطول"
+   ],
+   "answer": "أكبر"
+  },
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "My brother likes football.",
+    "My brother like football.",
+    "My brother is like football."
+   ],
+   "answer": "My brother likes football."
+  },
+  {
+   "q_ar": "معنى cousin؟",
+   "options": [
+    "ابن عم أو خال",
+    "جدة",
+    "أخ"
+   ],
+   "answer": "ابن عم أو خال"
+  },
+  {
+   "q_ar": "معنى proud؟",
+   "options": [
+    "فخور",
+    "متجوز",
+    "أصغر"
+   ],
+   "answer": "فخور"
+  }
+ ]
+}

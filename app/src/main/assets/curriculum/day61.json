@@ -1,0 +1,155 @@
+{
+ "day": 61,
+ "stage": 8,
+ "title_ar": "بيتعمل: المبني للمجهول",
+ "goals_ar": [
+  "تراجع المرحلة السابعة",
+  "تقول إن حاجة بتتعمل من غير ما تذكر مين"
+ ],
+ "vocab": [
+  {
+   "en": "is made",
+   "ar": "بيتعمل",
+   "example_en": "Bread is made every day.",
+   "example_ar": "العيش بيتعمل كل يوم."
+  },
+  {
+   "en": "are sold",
+   "ar": "بتتباع",
+   "example_en": "Phones are sold here.",
+   "example_ar": "الموبايلات بتتباع هنا."
+  },
+  {
+   "en": "was built",
+   "ar": "اتبنى",
+   "example_en": "This house was built long ago.",
+   "example_ar": "البيت ده اتبنى من زمان."
+  },
+  {
+   "en": "is called",
+   "ar": "اسمه",
+   "example_en": "This game is called chess.",
+   "example_ar": "اللعبة دي اسمها شطرنج."
+  },
+  {
+   "en": "is used",
+   "ar": "بيستخدم",
+   "example_en": "This app is used every day.",
+   "example_ar": "التطبيق ده بيستخدم كل يوم."
+  },
+  {
+   "en": "is spoken",
+   "ar": "بيتكلم",
+   "example_en": "English is spoken here.",
+   "example_ar": "بيتكلم إنجليزي هنا."
+  },
+  {
+   "en": "product",
+   "ar": "منتج",
+   "example_en": "This product is good.",
+   "example_ar": "المنتج ده كويس."
+  },
+  {
+   "en": "factory",
+   "ar": "مصنع",
+   "example_en": "The factory is near.",
+   "example_ar": "المصنع قريب."
+  },
+  {
+   "en": "produce",
+   "ar": "يصنّع",
+   "example_en": "They produce bread.",
+   "example_ar": "هما بيصنعوا عيش."
+  },
+  {
+   "en": "local",
+   "ar": "محلي",
+   "example_en": "This is local food.",
+   "example_ar": "ده أكل محلي."
+  }
+ ],
+ "grammar": {
+  "rule_ar": "is/are/was/were + تصريف تالت لما الفاعل مش مهم.",
+  "why_ar": "عشان توصف حاجة بتتعمل من غير ما تقول مين عملها.",
+  "structure": "is/are/was/were + تصريف تالت",
+  "positive": "Bread is made every day.",
+  "negative": "Phones are not sold here.",
+  "question": "Is English spoken here?",
+  "common_mistake_ar": "متقولش Bread makes. الصح Bread is made."
+ },
+ "dialogue": [
+  {
+   "speaker": "Tutor",
+   "en": "What do people eat here?",
+   "ar": "الناس بتاكل إيه هنا؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "Local food. Bread is made every day.",
+   "ar": "أكل محلي. العيش بيتعمل كل يوم."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Where are phones sold?",
+   "ar": "الموبايلات بتتباع فين؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "They are sold in the phone shops.",
+   "ar": "بتتباع في محلات الموبايلات."
+  },
+  {
+   "speaker": "Tutor",
+   "en": "Is English spoken here?",
+   "ar": "بيتكلم إنجليزي هنا؟"
+  },
+  {
+   "speaker": "Mahmoud",
+   "en": "A little. It is used in some shops.",
+   "ar": "شوية. بيستخدم في بعض المحلات."
+  }
+ ],
+ "tasks_ar": [
+  "اكتب 5 جمل مبنية للمجهول عن مدينتك",
+  "اسأل Is ... made here?",
+  "راجع الماضي الشاذ"
+ ],
+ "quiz": [
+  {
+   "q_ar": "اختار الصح:",
+   "options": [
+    "Bread is made every day.",
+    "Bread makes every day.",
+    "Bread is make every day."
+   ],
+   "answer": "Bread is made every day."
+  },
+  {
+   "q_ar": "معنى local؟",
+   "options": [
+    "محلي",
+    "منتج",
+    "مصنع"
+   ],
+   "answer": "محلي"
+  },
+  {
+   "q_ar": "معنى was built؟",
+   "options": [
+    "اتبنى",
+    "بيبني",
+    "هيبني"
+   ],
+   "answer": "اتبنى"
+  },
+  {
+   "q_ar": "نفي Phones are sold؟",
+   "options": [
+    "Phones are not sold.",
+    "Phones not sold.",
+    "Phones do not sold."
+   ],
+   "answer": "Phones are not sold."
+  }
+ ]
+}

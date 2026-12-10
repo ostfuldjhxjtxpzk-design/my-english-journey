@@ -1,0 +1,367 @@
+{
+ "batch": 15,
+ "batch_size": 40,
+ "cumulative_count": 2108,
+ "words": [
+  {
+   "en": "guy",
+   "ar": "شاب (أو راجل)",
+   "pos": "noun",
+   "category": "ناس",
+   "level": 2,
+   "example_en": "That guy is my new neighbor.",
+   "example_ar": "الشاب ده جاري الجديد."
+  },
+  {
+   "en": "fit",
+   "ar": "يناسب في المقاس (أو رياضي)",
+   "pos": "verb",
+   "category": "لبس",
+   "level": 2,
+   "example_en": "These shoes do not fit me.",
+   "example_ar": "الجزمة دي مش على مقاسي."
+  },
+  {
+   "en": "election",
+   "ar": "انتخاب",
+   "pos": "noun",
+   "category": "مدرسة",
+   "level": 2,
+   "example_en": "Our school has a class election.",
+   "example_ar": "مدرستنا فيها انتخاب للفصل."
+  },
+  {
+   "en": "identify",
+   "ar": "يحدد (أو يعرف نوع)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Can you identify this bird?",
+   "example_ar": "تقدر تعرف نوع الطائر ده؟"
+  },
+  {
+   "en": "movement",
+   "ar": "حركة",
+   "pos": "noun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "I saw a movement behind the tree.",
+   "example_ar": "شفت حركة ورا الشجرة."
+  },
+  {
+   "en": "advantage",
+   "ar": "ميزة",
+   "pos": "noun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "Being tall is a big advantage.",
+   "example_ar": "إنك تكون طويل دي ميزة كبيرة."
+  },
+  {
+   "en": "interview",
+   "ar": "مقابلة شغل (أو حوار)",
+   "pos": "noun",
+   "category": "شغل",
+   "level": 2,
+   "example_en": "I have a job interview today.",
+   "example_ar": "عندي مقابلة شغل النهاردة."
+  },
+  {
+   "en": "clearly",
+   "ar": "بوضوح",
+   "pos": "adverb",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "Please speak clearly so I understand.",
+   "example_ar": "لو سمحت اتكلم بوضوح عشان أفهم."
+  },
+  {
+   "en": "behavior",
+   "ar": "تصرف (أو سلوك)",
+   "pos": "noun",
+   "category": "ناس",
+   "level": 2,
+   "example_en": "His good behavior made us happy.",
+   "example_ar": "تصرفه الكويس فرحنا."
+  },
+  {
+   "en": "gain",
+   "ar": "يكسب (أو يزيد)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "You will gain experience at work.",
+   "example_ar": "هتكسب خبرة في الشغل."
+  },
+  {
+   "en": "lack",
+   "ar": "نقص",
+   "pos": "noun",
+   "category": "كميات",
+   "level": 2,
+   "example_en": "Plants die from lack of water.",
+   "example_ar": "الزرع بيموت من نقص المية."
+  },
+  {
+   "en": "whatever",
+   "ar": "أي حاجة",
+   "pos": "pronoun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "You can eat whatever you want.",
+   "example_ar": "تقدر تاكل أي حاجة عايزها."
+  },
+  {
+   "en": "nearly",
+   "ar": "تقريباً",
+   "pos": "adverb",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "It is nearly time for dinner.",
+   "example_ar": "تقريباً جه وقت العشا."
+  },
+  {
+   "en": "cent",
+   "ar": "سنت",
+   "pos": "noun",
+   "category": "تسوق",
+   "level": 2,
+   "example_en": "I do not have one cent.",
+   "example_ar": "معيش ولا سنت واحد."
+  },
+  {
+   "en": "fail",
+   "ar": "يفشل (أو يسقط في امتحان)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Study hard so you do not fail.",
+   "example_ar": "ذاكر كويس عشان ما تسقطش."
+  },
+  {
+   "en": "aim",
+   "ar": "هدف (أو ينشن)",
+   "pos": "noun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "My aim is to run fast.",
+   "example_ar": "هدفي إني أجري بسرعة."
+  },
+  {
+   "en": "despite",
+   "ar": "بالرغم من",
+   "pos": "preposition",
+   "category": "حروف جر",
+   "level": 2,
+   "example_en": "We walked home despite the rain.",
+   "example_ar": "روحنا مشي بالرغم من المطرة."
+  },
+  {
+   "en": "fear",
+   "ar": "خوف (أو يخاف)",
+   "pos": "noun",
+   "category": "مشاعر",
+   "level": 2,
+   "example_en": "She has no fear of dogs.",
+   "example_ar": "هي ما عندهاش خوف من الكلاب."
+  },
+  {
+   "en": "achieve",
+   "ar": "يحقق",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Work hard to achieve your goals.",
+   "example_ar": "اشتغل بجد عشان تحقق أهدافك."
+  },
+  {
+   "en": "indeed",
+   "ar": "فعلاً",
+   "pos": "adverb",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "The test was hard indeed.",
+   "example_ar": "الامتحان كان صعب فعلاً."
+  },
+  {
+   "en": "influence",
+   "ar": "تأثير (أو يأثر)",
+   "pos": "noun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "Good friends have a strong influence.",
+   "example_ar": "الصحاب الكويسين ليهم تأثير قوي."
+  },
+  {
+   "en": "attempt",
+   "ar": "محاولة (أو يحاول)",
+   "pos": "noun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "That was a good first attempt.",
+   "example_ar": "دي كانت أول محاولة كويسة."
+  },
+  {
+   "en": "establish",
+   "ar": "يأسس",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "They want to establish a company.",
+   "example_ar": "هما عايزين يأسسوا شركة."
+  },
+  {
+   "en": "occur",
+   "ar": "يحصل",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Accidents often occur on wet roads.",
+   "example_ar": "الحوادث غالباً بتحصل على الطرق المبلولة."
+  },
+  {
+   "en": "trouble",
+   "ar": "مشكلة (أو تعب)",
+   "pos": "noun",
+   "category": "أساسيات",
+   "level": 2,
+   "example_en": "We had trouble finding your house.",
+   "example_ar": "واجهنا مشكلة عشان نلاقي بيتك."
+  },
+  {
+   "en": "indicate",
+   "ar": "يبين (أو يشير لـ)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Dark clouds indicate rain is coming.",
+   "example_ar": "السحب الغامقة بتبين إن المطر جاي."
+  },
+  {
+   "en": "wonder",
+   "ar": "يتساءل (أو يستغرب)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "I wonder how this works.",
+   "example_ar": "أنا مستغرب ده بيشتغل إزاي."
+  },
+  {
+   "en": "relation",
+   "ar": "علاقة",
+   "pos": "noun",
+   "category": "ناس",
+   "level": 2,
+   "example_en": "The two ideas have no relation.",
+   "example_ar": "الفكرتين مالهمش علاقة ببعض."
+  },
+  {
+   "en": "mile",
+   "ar": "ميل",
+   "pos": "noun",
+   "category": "كميات",
+   "level": 2,
+   "example_en": "The store is one mile away.",
+   "example_ar": "المحل على بعد ميل واحد."
+  },
+  {
+   "en": "attend",
+   "ar": "يحضر",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "I will attend the meeting tomorrow.",
+   "example_ar": "أنا هحضر الاجتماع بكرة."
+  },
+  {
+   "en": "treat",
+   "ar": "يعامل (أو يعالج)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Always treat animals with kindness.",
+   "example_ar": "دايماً عامل الحيوانات بلطف."
+  },
+  {
+   "en": "strike",
+   "ar": "يضرب (أو يخبط)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Lightning can strike tall trees.",
+   "example_ar": "البرق ممكن يضرب الشجر العالي."
+  },
+  {
+   "en": "prove",
+   "ar": "يثبت",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Can you prove that is true?",
+   "example_ar": "تقدر تثبت إن ده صح؟"
+  },
+  {
+   "en": "promise",
+   "ar": "يوعد (أو وعد)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "I promise to call you tonight.",
+   "example_ar": "أوعدك إني هكلمك بالليل."
+  },
+  {
+   "en": "skill",
+   "ar": "مهارة",
+   "pos": "noun",
+   "category": "شغل",
+   "level": 2,
+   "example_en": "Cooking is a very useful skill.",
+   "example_ar": "الطبخ مهارة مفيدة جداً."
+  },
+  {
+   "en": "recognize",
+   "ar": "يتعرف على (أو يفتكر شكل)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "I did not recognize him today.",
+   "example_ar": "أنا ما عرفتوش النهاردة."
+  },
+  {
+   "en": "introduce",
+   "ar": "يقدم حد (أو يبدأ حاجة جديدة)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Let me introduce my best friend.",
+   "example_ar": "خليني أعرفك على أعز صاحبي."
+  },
+  {
+   "en": "depend",
+   "ar": "يعتمد على (أو على حسب)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Children depend on their parents.",
+   "example_ar": "الأطفال بيعتمدوا على أهاليهم."
+  },
+  {
+   "en": "argue",
+   "ar": "يجادل (أو يتخانق بالكلام)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Please do not argue with me.",
+   "example_ar": "لو سمحت ما تجادلش معايا."
+  },
+  {
+   "en": "organize",
+   "ar": "ينظم (أو يرتب)",
+   "pos": "verb",
+   "category": "أفعال",
+   "level": 2,
+   "example_en": "Help me organize these books please.",
+   "example_ar": "ساعدني أرتب الكتب دي لو سمحت."
+  }
+ ]
+}
